@@ -15,17 +15,21 @@ into the tables.
 | `audit/results/` | The human audit verdicts (and colour labels) that define the 573 relation / 471 retrieval episodes reported in the paper. |
 | `scene_selection.json` | Scene inventory used to choose the twelve suite scenes. |
 | `cache/*.tar.gz` | Responses of the hosted models, keyed by request hash (about 25,000 entries). With them, re-judging the OpenEQA predictions and re-answering from the original memories make no API calls. |
-| `memories_index.tar.gz` | The queryable index (layout, object nodes, build report) of all 340 built scenes: the 287 VSI-Bench memories and the additional OpenEQA scenes. |
+| `memories.tar.gz` | The memories of all 340 built scenes (the 287 VSI-Bench scenes and the additional OpenEQA scenes) without geometry or images: layout, object nodes, per-view captions, 2D detection boxes and build reports. About 10 MB unpacked. |
 
 Notes
 
 - Three OpenEQA ablation rows (`openeqa_ours_nodesc`, `openeqa_ours_layer1`, and
   `openeqa_ours_evidence_k8` with memory text) were run when 320 of the 953 questions had a
   built memory; their files hold those 320. All other rows hold 953.
-- The memory index is enough to inspect the memories and to recompute the footprint
-  statistics. Re-answering questions exactly as in the paper also needs each scene's point
-  cloud, sparse points and caption files, which are too large for this repository; rebuild
-  them with `pipeline/build_scene.sh`.
+- `memories.tar.gz` holds everything a memory stores as text. Unpack it anywhere and inspect a
+  scene with `python benchmarks/openeqa/serialize_memory.py <dir>/memories/<scene>`. It
+  deliberately omits what is reconstructed from the benchmark videos (the point cloud, the
+  sparse points and the frames), because those datasets may not be redistributed. Two kinds
+  of answers read that geometry (the point-based room-area estimate and first-appearance
+  evidence), so re-answering exactly as in the paper needs a rebuild with
+  `pipeline/build_scene.sh`; do not unpack this archive into `work/scenes/`, where it would
+  be mistaken for complete builds.
 - The suite ground truth and audit files are annotations derived from ScanNet scenes (scene
   ids, object labels and box coordinates). They contain no ScanNet images or geometry; the
   ScanNet Terms of Use still govern the underlying data.
