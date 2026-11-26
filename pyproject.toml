@@ -16,3 +16,8 @@ packages = ["spatialmem"]
 [tool.ruff]
 line-length = 110
 extend-exclude = ["third_party"]
+
+[tool.pytest.ini_options]
+# only this repository's tests; the third-party submodules ship their own
+testpaths = ["tests", "benchmarks/vsi_bench"]
+norecursedirs = ["third_party", "work", "data", "results", "checkpoints"]

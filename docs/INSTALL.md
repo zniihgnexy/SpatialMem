@@ -121,7 +121,7 @@ To use local folders instead of the Hugging Face cache, set `SPATIALLM_MODEL`,
 cp .env.example .env            # add OPENROUTER_API_KEY if you will run benchmarks
 python3 -m spatialmem.paths     # prints every resolved path
 python3 -m spatialmem.paths --check
-tests/run_cpu_tests.sh          # path config, VSI-Bench scorer, memory geometry
+tests/run_cpu_tests.sh          # path config, VSI-Bench scorer, memory geometry (or: pytest -q)
 ```
 
 All paths default to folders inside the repository (`data/`, `work/`, `checkpoints/`,
