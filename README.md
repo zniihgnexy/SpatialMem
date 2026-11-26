@@ -1,67 +1,153 @@
-# SpatialMem
+<h1 align="center">SpatialMem</h1>
 
-**SpatialMem: Metric-Aligned Long-Horizon Video Memory for Language Grounding and QA** (WACV 2027)
+<p align="center">
+  <b>Metric-Aligned Long-Horizon Video Memory for Language Grounding and QA</b><br>
+  WACV 2027
+</p>
 
-Xinyi Zheng\*, Yunze Liu, Chi-Hao Wu, Fan Zhang, Hao Zheng, Wenqi Zhou, Walterio W. Mayol-Cuevas, Junxiao Shen†
-University of Bristol · Memories.ai Research
+<p align="center">
+  Xinyi Zheng*, Yunze Liu, Chi-Hao Wu, Fan Zhang, Hao Zheng, Wenqi Zhou,
+  Walterio W. Mayol-Cuevas, Junxiao Shen†<br>
+  University of Bristol · Memories.ai Research
+</p>
 
-SpatialMem turns a casually recorded RGB video of an indoor scene into a persistent, queryable
-3D memory. It reconstructs the scene in an upright metric frame, detects the structural anchors
-(walls, doors, windows), attaches open-vocabulary object nodes to them with evidence frames and
-two layers of text, and answers spatial questions from that memory instead of from raw frames.
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#reproducing-the-paper">Reproduce the paper</a> ·
+  <a href="docs/INSTALL.md">Install</a> ·
+  <a href="docs/DATA.md">Data</a> ·
+  <a href="docs/MEMORY_FORMAT.md">Memory format</a> ·
+  <a href="#citation">Citation</a>
+</p>
 
-This repository contains the memory-construction pipeline and the code for every evaluation in
-the paper: VSI-Bench, OpenEQA (episodic memory, ScanNet split), the 12-scene ScanNet suite with
-its ConceptGraphs and matched-input baselines, and the casual egocentric captures.
+<p align="center">
+  <img src="assets/demo/spatialmem_demo.gif" width="800"
+       alt="A room-tour video is rebuilt as a metric 3D room with walls, doors and windows; 77 objects are placed back into it; a question is answered from the frames the memory selects.">
+</p>
+<p align="center"><sub>
+  Every panel, number and answer above is the real output for one VSI-Bench video
+  (ScanNet <code>scene0645_00</code>).
+  <a href="assets/demo/spatialmem_demo.mp4">Full-resolution video</a>
+</sub></p>
+
+SpatialMem turns a casually recorded RGB video of a room into a **persistent, queryable 3D
+memory**. It rebuilds the room upright and in metres, finds the structural anchors (walls,
+doors, windows), puts every object back into the room with its real size and place, and keeps
+the frames and descriptions that support each of them. Questions are then answered from that
+memory, not from a fresh pass over the video.
+
+- **No special sensors.** Poses, depth and scale come from RGB alone; no dataset pose, depth or
+  calibration enters the construction.
+- **Metric and structured.** Objects hang off named anchors in one upright frame, so
+  "how large", "how far", "left of the window" and "how many" are computed, not guessed.
+- **Small.** The queryable index is about 14 KB per scene (around 60 nodes); building it takes
+  a median of two minutes on one GPU and makes no API calls.
+- **Grounded.** Every answer links back to 3D anchors and the frames that show them, and the
+  memory can hand a vision-language model the few frames worth looking at.
+
+## One video, end to end
+
+<p align="center">
+  <img src="assets/figures/real_example.jpg" width="100%"
+       alt="The pipeline applied to a real capture: video frames, the rebuilt room with walls, doors and windows, per-view detection and description, objects placed in the room, and three uses of the memory.">
+</p>
+
+The top row is construction: **(1)** frames sampled from the walk-through, **(2)** the room
+rebuilt with its walls, doors, window and the path the camera took, **(3)** each object found
+in the frames that see it and described, **(4)** every object lifted back into the room.
+The bottom row is what the memory then holds and does. For the question *"What is between the
+two beds?"* it retrieves the frames linked to the beds, and the model answers *"a nightstand
+with a lamp on it"*. Given the memory as text only, the same model says *"sofa"*; given eight
+uniformly sampled frames, it replies that the images do not show what is between the beds.
+Room area, object counts and egocentric directions are read off the geometry directly.
 
 ## How it works
 
-```
-RGB video
-  │  [1] sample ~64 frames                      ffmpeg
-  │  [2] poses, depth, sparse points            VGGT (feed-forward; optional bundle adjustment)
-  │  [3] upright metric frame                   floor-plane fit + 2.5 m ceiling-height prior
-  │  [4] Level-1 anchors + coarse boxes         SpatialLM (walls, doors, windows, furniture)
-  │  [5] Level-2 objects, Level-3 descriptions  GroundingDINO → SAM → Describe Anything
-  │  [6] open-vocabulary object nodes           GroundingDINO sweep lifted to 3D, multi-view fused
-  ▼
-scene memory  (a directory; the queryable index is ~14 KB per scene)
-  ├─ deterministic metric geometry: sizes, distances, room area, counts, directions
-  ├─ text serialisation for an LLM
-  └─ evidence-frame retrieval: the memory picks which frames a VLM should look at
+<p align="center">
+  <img src="assets/figures/pipeline_overview.png" width="100%"
+       alt="Schematic of the pipeline: capture, recover camera and depth, alignment and metric scaling, spatial memory construction, object retrieval, navigation.">
+</p>
+
+| Stage | What happens | Built on |
+|---|---|---|
+| 1 · Frames | about 64 frames sampled uniformly from the video | ffmpeg |
+| 2 · Geometry | camera poses, depth and a point cloud from RGB | [VGGT](https://github.com/facebookresearch/vggt) |
+| 3 · Metric frame | floor plane fitted, scene turned upright, scale set by a 2.5 m ceiling-height prior | this repository |
+| 4 · Anchors | walls, doors, windows and coarse furniture boxes | [SpatialLM](https://github.com/manycore-research/SpatialLM) |
+| 5 · Objects | detected per view, masked, described, linked to evidence frames | [GroundingDINO](https://github.com/IDEA-Research/GroundingDINO), [SAM](https://huggingface.co/facebook/sam-vit-huge), [Describe Anything](https://github.com/NVlabs/describe-anything) |
+| 6 · Object nodes | open-vocabulary detections lifted to 3D and fused across views | this repository |
+
+The geometry stage only has to deliver poses and a point cloud, so it is swappable; every
+number in the paper uses VGGT. The guidance (navigation) use shown at the right of the
+schematic is a qualitative demonstration in the paper and is not part of this release.
+
+<table>
+<tr>
+<td width="44%" valign="top">
+  <img src="assets/figures/memory_tree.png" alt="Tree-structured scene memory with structural anchors, objects and two-layer descriptions.">
+</td>
+<td valign="top">
+
+**The memory is a tree, not a bag of frames.**
+
+- **Level 1 — structure.** Walls, doors and windows as oriented planes and boxes. They are
+  the anchors everything else is attached to, and they prune the search for any query.
+- **Level 2 — objects.** 3D boxes with their supporting views: coarse furniture from the
+  layout model, plus open-vocabulary nodes lifted from 2D detections.
+- **Level 3 — descriptions.** Per-view text tied to a frame, and scene-level text that
+  keeps only what recurs across views.
+
+Because the frame is upright and metric, vertical relations (*on*, *above*, *below*) are
+evaluated once in 3D, and distances, sizes and areas are plain geometry.
+A built scene is a directory of text, JSON and crops with no database behind it;
+[docs/MEMORY_FORMAT.md](docs/MEMORY_FORMAT.md) describes every file.
+
+```python
+from spatialmem import spatial_memory as sm
+
+mem = sm.SceneMemory("work/scenes/my_room")
+mem.count(["chair"])          # how many
+mem.room_area()               # floor area, m²
+a, b = mem.instances(["sofa"])[0], mem.instances(["table"])[0]
+sm.surface_distance(a, b)     # metres
 ```
 
-Construction is offline and makes no API calls. Steps 1–5 take a median of 118 s per scene
-on one RTX A6000. Answering reads only the memory.
+</td>
+</tr>
+</table>
 
-## Repository layout
+## What the memory is good for, and where it is not
 
-```
-spatialmem/              shared library
-  paths.py               every path, configurable by environment variable or .env
-  spatial_memory.py      memory loader + deterministic metric geometry (no GPU, no LLM)
-  semantics.py           open-vocabulary label matching
-  llm_client.py          cached OpenAI-compatible client (OpenRouter by default)
-pipeline/                memory construction
-  build_scene.sh         video → memory, the one command to run
-  vggt_to_colmap.py  point_cloud_align.py  inverse_align.py  convert_txt.py
-  retrieve_objects.py  sweep_scene.py  sweep_vocab.json
-benchmarks/
-  vsi_bench/             answer from memory, official scorer, frame baseline, CIs
-  openeqa/               text memory, evidence-frame retrieval, frame baselines, LLM-Match
-  scannet_suite/         annotation-derived ground truth, answering, scoring, audit pages
-    conceptgraphs/       ConceptGraphs baseline (posed RGB-D)
-    rgbd/                SpatialMem-RGBD, the matched-input variant
-  egocentric/            self-recorded captures: ground truth, verifier page, baselines
-tools/queue/             multi-GPU job queue for building hundreds of scenes
-tools/export_memory_index.py   copy the few-KB queryable index out of a build tree
-results/                 the paper's stored predictions, suite ground truth and LLM caches
-third_party/             git submodules: the upstream projects at the revisions we used
-setup/                   third-party checkouts, checkpoints, benchmark downloads
-envs/                    package versions of the environments used for the paper
-tests/                   CPU-only checks (no data, GPU or API key needed)
-docs/                    INSTALL · DATA · REPRODUCE · MEMORY_FORMAT
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/figures/results_dark.png">
+    <img src="assets/figures/results_light.png" width="100%"
+         alt="Three result panels: VSI-Bench score per task for SpatialMem, LLaVA-Video-7B and SpatialMem without object nodes; OpenEQA LLM-Match against the number of frames for memory-selected and uniformly sampled frames; ScanNet-suite parent accuracy and retrieval success for ConceptGraphs and the two SpatialMem variants.">
+  </picture>
+</p>
+
+- **VSI-Bench** (288 videos, 5,130 questions, RGB only). 37.5 overall against 35.7 for a
+  same-size frame-based model run through the same scorer. The intervals overlap, so this is
+  a different task profile rather than a better average: the margin sits where a metric memory
+  should earn it (room size 41.4 against 24.4), and counting is well behind, limited by how
+  many objects the memory covers. Adding the open-vocabulary object nodes is worth +3.0.
+- **OpenEQA, episodic memory** (953 questions). Serialised to text, the memory scores below
+  the no-frames control (35.1 against 44.5): text alone is not enough for open-vocabulary
+  questions. Used to **choose the evidence frames**, it matches uniform sampling at eight
+  frames and pulls ahead as the budget tightens, with every answer tied to 3D evidence.
+- **ScanNet suite** (12 scenes, official annotations). With matched input, the anchor
+  hierarchy names the correct structural parent of a retrieved object in 24 % of queries;
+  an open-vocabulary 3D scene graph essentially cannot (1 %). ConceptGraphs finds more
+  objects outright, so this is a capability difference, not an overall win.
+
+| Evaluation | Result | Code |
+|---|---|---|
+| VSI-Bench | 37.5 overall (34.5 without object nodes; LLaVA-Video-7B re-run 35.7) | [`benchmarks/vsi_bench/`](benchmarks/vsi_bench) |
+| OpenEQA EM-EQA, ScanNet | 62.0 with 8 memory-selected frames vs 61.6 uniform; 52.7 vs 50.0 at 2 frames | [`benchmarks/openeqa/`](benchmarks/openeqa) |
+| ScanNet suite | parent accuracy 0.24 (matched input) vs 0.01 for ConceptGraphs | [`benchmarks/scannet_suite/`](benchmarks/scannet_suite) |
+
+The figure is drawn by `tools/make_readme_figures.py` from the stored prediction files in
+[`results/`](results), which is also where every number above can be recomputed from.
 
 ## Quick start
 
@@ -92,6 +178,20 @@ python benchmarks/openeqa/serialize_memory.py work/scenes/my_room
 Step 5 prints the memory the way a language model sees it: room extent, anchors, and every
 object with its metric position, size, supporting anchor and description.
 
+```
+Spatial memory of one indoor scene (scene0207_02), built from RGB video only. Coordinates are metric, z is up.
+Room floor area about 28.5 m^2, ceiling height about 2.9 m.
+Structural layer: 18 walls, 3 doors, 2 windows.
+  door_0: at (3.9, -1.5) m, width 1.2 m, height 2.3 m
+Object layer: 100 nodes.
+  sofa (id bbox_0): centre (-0.4, -1.1, 0.4) m, size 259x156x88 cm, against wall_5
+      description: A dark brown, upholstered sofa with a plush backrest and seat cushions, ...
+  mini fridge (id sweep_31): centre (3.9, -1.9, 0.5) m, size 41x79x104 cm, against wall_3, seen in 2 views
+```
+
+For a good capture, walk the room once, slowly, and let the floor and part of the ceiling
+come into view. If you know the real ceiling height, pass it with `CEILING_HEIGHT=2.7`.
+
 ## Reproducing the paper
 
 **Without a GPU, a dataset or an API key.** The prediction files behind every table are in
@@ -117,14 +217,37 @@ python benchmarks/vsi_bench/answer_from_memory.py --scenes all --llm-fallback \
     --workers 16 --out work/outputs/vsi_memory_answers_v2.jsonl --score
 ```
 
-| Evaluation | Result | Entry point |
-|---|---|---|
-| VSI-Bench, 288 videos / 5,130 questions | 37.5 overall (34.5 without the detection sweep; LLaVA-Video-7B re-run 35.7) | `benchmarks/vsi_bench/` |
-| OpenEQA EM-EQA, ScanNet, 953 questions | 62.0 with 8 memory-selected frames vs 61.6 uniform; 52.7 vs 50.0 at 2 frames | `benchmarks/openeqa/` |
-| ScanNet suite, 12 scenes | parent accuracy 0.24 (matched input) vs 0.01 for ConceptGraphs | `benchmarks/scannet_suite/` |
+Scoring is deterministic and answering is deterministic given the memories and the cached
+model responses; building is not bit-reproducible (the layout model samples), so a rebuilt
+memory differs slightly from ours.
 
-Scores are from the stored prediction files in `results/`; `docs/REPRODUCE.md` lists every
-table with its command and the numbers to expect.
+## Repository layout
+
+```
+spatialmem/              shared library
+  paths.py               every path, configurable by environment variable or .env
+  spatial_memory.py      memory loader + deterministic metric geometry (no GPU, no LLM)
+  semantics.py           open-vocabulary label matching
+  llm_client.py          cached OpenAI-compatible client (OpenRouter by default)
+pipeline/                memory construction
+  build_scene.sh         video → memory, the one command to run
+  vggt_to_colmap.py  point_cloud_align.py  inverse_align.py  convert_txt.py
+  retrieve_objects.py  sweep_scene.py  sweep_vocab.json
+benchmarks/
+  vsi_bench/             answer from memory, official scorer, frame baseline, CIs
+  openeqa/               text memory, evidence-frame retrieval, frame baselines, LLM-Match
+  scannet_suite/         annotation-derived ground truth, answering, scoring, audit pages
+    conceptgraphs/       ConceptGraphs baseline (posed RGB-D)
+    rgbd/                SpatialMem-RGBD, the matched-input variant
+  egocentric/            self-recorded captures: ground truth, verifier page, baselines
+tools/                   multi-GPU job queue, memory export, README figures
+results/                 the paper's stored predictions, suite ground truth and LLM caches
+third_party/             git submodules: the upstream projects at the revisions we used
+setup/                   third-party checkouts, checkpoints, benchmark downloads
+envs/                    package versions of the environments used for the paper
+tests/                   CPU-only checks (no data, GPU or API key needed)
+docs/                    INSTALL · DATA · REPRODUCE · MEMORY_FORMAT
+```
 
 ## Documentation
 
@@ -132,6 +255,7 @@ table with its command and the numbers to expect.
 - [docs/DATA.md](docs/DATA.md) — where each dataset comes from and where to put it
 - [docs/REPRODUCE.md](docs/REPRODUCE.md) — every table of the paper, step by step
 - [docs/MEMORY_FORMAT.md](docs/MEMORY_FORMAT.md) — what a built scene contains
+- [results/README.md](results/README.md) — the stored predictions and caches
 - [third_party/README.md](third_party/README.md) — pinned commits and licences of what we build on
 
 ## Citation

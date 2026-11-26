@@ -25,6 +25,7 @@ __pycache__/
 *.safetensors
 *.ply
 *.mp4
+!assets/demo/*.mp4
 *.npy
 *.npz
 *.log
