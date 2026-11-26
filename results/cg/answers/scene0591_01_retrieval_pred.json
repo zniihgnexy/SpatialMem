@@ -1,0 +1,631 @@
+[
+ {
+  "query": "Find the backpack against the wall.",
+  "target_label": "backpack",
+  "query_kind": "against_wall",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -1.4046,
+   -1.5472,
+   0.0785
+  ],
+  "pred_label": "backpack",
+  "dist_to_gt_m": 0.161,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the backpack near the chair.",
+  "target_label": "backpack",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -1.4046,
+   -1.5472,
+   0.0785
+  ],
+  "pred_label": "backpack",
+  "dist_to_gt_m": 0.161,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the backpack.",
+  "target_label": "backpack",
+  "query_kind": "label_unique",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -1.4046,
+   -1.5472,
+   0.0785
+  ],
+  "pred_label": "backpack",
+  "dist_to_gt_m": 0.161,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the cabinet near the legs.",
+  "target_label": "cabinet",
+  "query_kind": "near_object",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   -1.2132,
+   2.314,
+   0.9893
+  ],
+  "pred_label": "cabinet",
+  "dist_to_gt_m": 2.414,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the cabinet near the pillow.",
+  "target_label": "cabinet",
+  "query_kind": "near_object",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   1.1658,
+   2.257,
+   1.0371
+  ],
+  "pred_label": "cabinet",
+  "dist_to_gt_m": 0.112,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the cabinet near the trash can.",
+  "target_label": "cabinet",
+  "query_kind": "near_object",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   -1.2132,
+   2.314,
+   0.9893
+  ],
+  "pred_label": "cabinet",
+  "dist_to_gt_m": 1.05,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the chair near the backpack.",
+  "target_label": "chair",
+  "query_kind": "near_object",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   -0.916,
+   -1.1233,
+   0.5098
+  ],
+  "pred_label": "chair",
+  "dist_to_gt_m": 0.21,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the chair near the mouse.",
+  "target_label": "chair",
+  "query_kind": "near_object",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   0.9306,
+   -1.3259,
+   0.6605
+  ],
+  "pred_label": "chair",
+  "dist_to_gt_m": 0.231,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the chair near the plant.",
+  "target_label": "chair",
+  "query_kind": "near_object",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   0.9306,
+   -1.3259,
+   0.6605
+  ],
+  "pred_label": "chair",
+  "dist_to_gt_m": 0.231,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the chair near the telephone.",
+  "target_label": "chair",
+  "query_kind": "near_object",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   -0.916,
+   -1.1233,
+   0.5098
+  ],
+  "pred_label": "chair",
+  "dist_to_gt_m": 1.804,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the couch against the wall.",
+  "target_label": "couch",
+  "query_kind": "against_wall",
+  "match_mode": "exact/single",
+  "pred_center": [
+   1.1763,
+   1.0703,
+   0.4642
+  ],
+  "pred_label": "couch",
+  "dist_to_gt_m": 0.081,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the couch near the legs.",
+  "target_label": "couch",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   1.1763,
+   1.0703,
+   0.4642
+  ],
+  "pred_label": "couch",
+  "dist_to_gt_m": 0.081,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the couch.",
+  "target_label": "couch",
+  "query_kind": "label_unique",
+  "match_mode": "exact/single",
+  "pred_center": [
+   1.1763,
+   1.0703,
+   0.4642
+  ],
+  "pred_label": "couch",
+  "dist_to_gt_m": 0.081,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the desk near the backpack.",
+  "target_label": "desk",
+  "query_kind": "near_object",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   -0.4149,
+   -1.3139,
+   0.7213
+  ],
+  "pred_label": "desk",
+  "dist_to_gt_m": 0.207,
+  "sr_obj": true,
+  "parent_gt": "window",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the file cabinet near the backpack.",
+  "target_label": "file cabinet",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.2994,
+   -0.4257,
+   0.8675
+  ],
+  "pred_label": "computer tower",
+  "dist_to_gt_m": 1.823,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the file cabinet near the mouse.",
+  "target_label": "file cabinet",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.2994,
+   -0.4257,
+   0.8675
+  ],
+  "pred_label": "computer tower",
+  "dist_to_gt_m": 0.715,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the keyboard near the plant.",
+  "target_label": "keyboard",
+  "query_kind": "near_object",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   -0.342,
+   -1.1106,
+   0.7116
+  ],
+  "pred_label": "keyboard",
+  "dist_to_gt_m": 0.91,
+  "sr_obj": false,
+  "parent_gt": "window",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the legs against the wall.",
+  "target_label": "legs",
+  "query_kind": "against_wall",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.9315,
+   -1.5961,
+   0.291
+  ],
+  "pred_label": "cabinet",
+  "dist_to_gt_m": 4.107,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the legs near the cabinet.",
+  "target_label": "legs",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.9315,
+   -1.5961,
+   0.291
+  ],
+  "pred_label": "cabinet",
+  "dist_to_gt_m": 4.107,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the legs.",
+  "target_label": "legs",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.9315,
+   -1.5961,
+   0.291
+  ],
+  "pred_label": "cabinet",
+  "dist_to_gt_m": 4.107,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the monitor near the plant.",
+  "target_label": "monitor",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.1783,
+   -1.5857,
+   0.8892
+  ],
+  "pred_label": "tv",
+  "dist_to_gt_m": 0.045,
+  "sr_obj": true,
+  "parent_gt": "window",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the mouse near the chair.",
+  "target_label": "mouse",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.9315,
+   -1.5961,
+   0.291
+  ],
+  "pred_label": "cabinet",
+  "dist_to_gt_m": 1.507,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the mouse near the desk.",
+  "target_label": "mouse",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.9315,
+   -1.5961,
+   0.291
+  ],
+  "pred_label": "cabinet",
+  "dist_to_gt_m": 1.507,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the mouse.",
+  "target_label": "mouse",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.9315,
+   -1.5961,
+   0.291
+  ],
+  "pred_label": "cabinet",
+  "dist_to_gt_m": 1.507,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the pillow near the cabinet.",
+  "target_label": "pillow",
+  "query_kind": "near_object",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   1.0838,
+   1.4073,
+   0.486
+  ],
+  "pred_label": "pillow",
+  "dist_to_gt_m": 0.075,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the plant near the trash can.",
+  "target_label": "plant",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   1.2734,
+   -2.3166,
+   1.0805
+  ],
+  "pred_label": "potted plant",
+  "dist_to_gt_m": 0.154,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the shelf near the monitor.",
+  "target_label": "shelf",
+  "query_kind": "near_object",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   -0.4371,
+   -2.4439,
+   0.8497
+  ],
+  "pred_label": "shelf",
+  "dist_to_gt_m": 2.56,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the telephone against the wall.",
+  "target_label": "telephone",
+  "query_kind": "against_wall",
+  "match_mode": "exact/wall_proxy",
+  "pred_center": [
+   -0.6178,
+   -2.1591,
+   0.7301
+  ],
+  "pred_label": "telephone",
+  "dist_to_gt_m": 0.687,
+  "sr_obj": false,
+  "parent_gt": "window",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the telephone near the window.",
+  "target_label": "telephone",
+  "query_kind": "near_anchor",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   -0.6178,
+   -2.1591,
+   0.7301
+  ],
+  "pred_label": "telephone",
+  "dist_to_gt_m": 0.687,
+  "sr_obj": false,
+  "parent_gt": "window",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the telephone.",
+  "target_label": "telephone",
+  "query_kind": "label_unique",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   -0.6178,
+   -2.1591,
+   0.7301
+  ],
+  "pred_label": "telephone",
+  "dist_to_gt_m": 0.687,
+  "sr_obj": false,
+  "parent_gt": "window",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the trash can near the chair.",
+  "target_label": "trash can",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.2994,
+   -0.4257,
+   0.8675
+  ],
+  "pred_label": "computer tower",
+  "dist_to_gt_m": 2.274,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the trash can near the plant.",
+  "target_label": "trash can",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.2994,
+   -0.4257,
+   0.8675
+  ],
+  "pred_label": "computer tower",
+  "dist_to_gt_m": 2.274,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the trash can near the cabinet.",
+  "target_label": "trash can",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.2994,
+   -0.4257,
+   0.8675
+  ],
+  "pred_label": "computer tower",
+  "dist_to_gt_m": 2.745,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the trash can near the shelf.",
+  "target_label": "trash can",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.2994,
+   -0.4257,
+   0.8675
+  ],
+  "pred_label": "computer tower",
+  "dist_to_gt_m": 2.745,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the whiteboard against the wall.",
+  "target_label": "whiteboard",
+  "query_kind": "against_wall",
+  "match_mode": "exact/wall_proxy",
+  "pred_center": [
+   1.5758,
+   1.3956,
+   1.4055
+  ],
+  "pred_label": "whiteboard",
+  "dist_to_gt_m": 0.475,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the whiteboard near the couch.",
+  "target_label": "whiteboard",
+  "query_kind": "near_object",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   1.5996,
+   0.8899,
+   1.4772
+  ],
+  "pred_label": "whiteboard",
+  "dist_to_gt_m": 0.126,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the whiteboard.",
+  "target_label": "whiteboard",
+  "query_kind": "label_unique",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   1.5996,
+   0.8899,
+   1.4772
+  ],
+  "pred_label": "whiteboard",
+  "dist_to_gt_m": 0.126,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ }
+]

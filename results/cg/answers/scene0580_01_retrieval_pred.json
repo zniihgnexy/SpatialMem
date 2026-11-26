@@ -1,0 +1,903 @@
+[
+ {
+  "query": "Find the backpack near the bed.",
+  "target_label": "backpack",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.6997,
+   -1.3108,
+   0.4129
+  ],
+  "pred_label": "backpack",
+  "dist_to_gt_m": 2.145,
+  "sr_obj": false,
+  "parent_gt": "door",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the backpack near the door.",
+  "target_label": "backpack",
+  "query_kind": "near_anchor",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.6997,
+   -1.3108,
+   0.4129
+  ],
+  "pred_label": "backpack",
+  "dist_to_gt_m": 2.145,
+  "sr_obj": false,
+  "parent_gt": "door",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the backpack near the lamp.",
+  "target_label": "backpack",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.6997,
+   -1.3108,
+   0.4129
+  ],
+  "pred_label": "backpack",
+  "dist_to_gt_m": 2.145,
+  "sr_obj": false,
+  "parent_gt": "door",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the backpack near the chair.",
+  "target_label": "backpack",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.6997,
+   -1.3108,
+   0.4129
+  ],
+  "pred_label": "backpack",
+  "dist_to_gt_m": 0.021,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the backpack near the curtain.",
+  "target_label": "backpack",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.6997,
+   -1.3108,
+   0.4129
+  ],
+  "pred_label": "backpack",
+  "dist_to_gt_m": 0.021,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the backpack near the table.",
+  "target_label": "backpack",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.6997,
+   -1.3108,
+   0.4129
+  ],
+  "pred_label": "backpack",
+  "dist_to_gt_m": 0.021,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the bed near the backpack.",
+  "target_label": "bed",
+  "query_kind": "near_object",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   0.3714,
+   -0.4556,
+   0.4338
+  ],
+  "pred_label": "bed",
+  "dist_to_gt_m": 0.098,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the bed near the ceiling fan.",
+  "target_label": "bed",
+  "query_kind": "near_object",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   0.3714,
+   -0.4556,
+   0.4338
+  ],
+  "pred_label": "bed",
+  "dist_to_gt_m": 0.098,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the bed.",
+  "target_label": "bed",
+  "query_kind": "label_unique",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   0.3714,
+   -0.4556,
+   0.4338
+  ],
+  "pred_label": "bed",
+  "dist_to_gt_m": 0.098,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the bookshelf against the wall.",
+  "target_label": "bookshelf",
+  "query_kind": "against_wall",
+  "match_mode": "exact/wall_proxy",
+  "pred_center": [
+   -0.9715,
+   1.054,
+   0.8552
+  ],
+  "pred_label": "bookshelf",
+  "dist_to_gt_m": 0.038,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the bookshelf near the hat.",
+  "target_label": "bookshelf",
+  "query_kind": "near_object",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   -1.0,
+   1.0065,
+   0.8063
+  ],
+  "pred_label": "bookshelf",
+  "dist_to_gt_m": 0.061,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the bookshelf.",
+  "target_label": "bookshelf",
+  "query_kind": "label_unique",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   -1.0,
+   1.0065,
+   0.8063
+  ],
+  "pred_label": "bookshelf",
+  "dist_to_gt_m": 0.061,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the cabinet against the wall.",
+  "target_label": "cabinet",
+  "query_kind": "against_wall",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -1.0,
+   1.0065,
+   0.8063
+  ],
+  "pred_label": "bookshelf",
+  "dist_to_gt_m": 1.221,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the cabinet near the hat.",
+  "target_label": "cabinet",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -1.0,
+   1.0065,
+   0.8063
+  ],
+  "pred_label": "bookshelf",
+  "dist_to_gt_m": 1.221,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the cabinet.",
+  "target_label": "cabinet",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -1.0,
+   1.0065,
+   0.8063
+  ],
+  "pred_label": "bookshelf",
+  "dist_to_gt_m": 1.221,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the ceiling fan near the bed.",
+  "target_label": "ceiling fan",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.1691,
+   -0.0221,
+   2.3887
+  ],
+  "pred_label": "fan",
+  "dist_to_gt_m": 0.237,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the ceiling fan near the pillow.",
+  "target_label": "ceiling fan",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.1691,
+   -0.0221,
+   2.3887
+  ],
+  "pred_label": "fan",
+  "dist_to_gt_m": 0.237,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the ceiling fan.",
+  "target_label": "ceiling fan",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.1691,
+   -0.0221,
+   2.3887
+  ],
+  "pred_label": "fan",
+  "dist_to_gt_m": 0.237,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the chair against the wall.",
+  "target_label": "chair",
+  "query_kind": "against_wall",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.7064,
+   -1.2091,
+   0.1999
+  ],
+  "pred_label": "chair",
+  "dist_to_gt_m": 0.029,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the chair near the window.",
+  "target_label": "chair",
+  "query_kind": "near_anchor",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.7064,
+   -1.2091,
+   0.1999
+  ],
+  "pred_label": "chair",
+  "dist_to_gt_m": 0.029,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the chair.",
+  "target_label": "chair",
+  "query_kind": "label_unique",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.7064,
+   -1.2091,
+   0.1999
+  ],
+  "pred_label": "chair",
+  "dist_to_gt_m": 0.029,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the curtain against the wall.",
+  "target_label": "curtain",
+  "query_kind": "against_wall",
+  "match_mode": "exact/wall_proxy",
+  "pred_center": [
+   -0.8954,
+   -0.4926,
+   0.8051
+  ],
+  "pred_label": "curtain",
+  "dist_to_gt_m": 0.175,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the curtain near the window.",
+  "target_label": "curtain",
+  "query_kind": "near_anchor",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   -0.8954,
+   -0.4926,
+   0.8051
+  ],
+  "pred_label": "curtain",
+  "dist_to_gt_m": 0.175,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the curtain.",
+  "target_label": "curtain",
+  "query_kind": "label_unique",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   -0.8954,
+   -0.4926,
+   0.8051
+  ],
+  "pred_label": "curtain",
+  "dist_to_gt_m": 0.175,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the hat against the wall.",
+  "target_label": "hat",
+  "query_kind": "against_wall",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.6997,
+   -1.3108,
+   0.4129
+  ],
+  "pred_label": "backpack",
+  "dist_to_gt_m": 2.641,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the hat near the bookshelf.",
+  "target_label": "hat",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.6997,
+   -1.3108,
+   0.4129
+  ],
+  "pred_label": "backpack",
+  "dist_to_gt_m": 2.641,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the hat.",
+  "target_label": "hat",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.6997,
+   -1.3108,
+   0.4129
+  ],
+  "pred_label": "backpack",
+  "dist_to_gt_m": 2.641,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the jar against the wall.",
+  "target_label": "jar",
+  "query_kind": "against_wall",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -1.0,
+   1.0065,
+   0.8063
+  ],
+  "pred_label": "bookshelf",
+  "dist_to_gt_m": 0.5,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the jar near the bookshelf.",
+  "target_label": "jar",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -1.0,
+   1.0065,
+   0.8063
+  ],
+  "pred_label": "bookshelf",
+  "dist_to_gt_m": 0.5,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the jar.",
+  "target_label": "jar",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -1.0,
+   1.0065,
+   0.8063
+  ],
+  "pred_label": "bookshelf",
+  "dist_to_gt_m": 0.5,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the lamp against the wall.",
+  "target_label": "lamp",
+  "query_kind": "against_wall",
+  "match_mode": "exact/wall_proxy",
+  "pred_center": [
+   0.875,
+   3.4843,
+   1.2318
+  ],
+  "pred_label": "lamp",
+  "dist_to_gt_m": 4.761,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the lamp near the backpack.",
+  "target_label": "lamp",
+  "query_kind": "near_object",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   0.0896,
+   -0.1788,
+   2.3384
+  ],
+  "pred_label": "lamp",
+  "dist_to_gt_m": 2.188,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the lamp.",
+  "target_label": "lamp",
+  "query_kind": "label_unique",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   1.3974,
+   -1.3271,
+   0.6972
+  ],
+  "pred_label": "lamp",
+  "dist_to_gt_m": 0.22,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the mirror against the wall.",
+  "target_label": "mirror",
+  "query_kind": "against_wall",
+  "match_mode": "exact/single",
+  "pred_center": [
+   0.3963,
+   1.2765,
+   1.3279
+  ],
+  "pred_label": "mirror",
+  "dist_to_gt_m": 0.316,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the mirror near the cabinet.",
+  "target_label": "mirror",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   0.3963,
+   1.2765,
+   1.3279
+  ],
+  "pred_label": "mirror",
+  "dist_to_gt_m": 0.316,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the mirror.",
+  "target_label": "mirror",
+  "query_kind": "label_unique",
+  "match_mode": "exact/single",
+  "pred_center": [
+   0.3963,
+   1.2765,
+   1.3279
+  ],
+  "pred_label": "mirror",
+  "dist_to_gt_m": 0.316,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the nightstand against the wall.",
+  "target_label": "nightstand",
+  "query_kind": "against_wall",
+  "match_mode": "exact/single",
+  "pred_center": [
+   1.3506,
+   -1.1159,
+   0.2919
+  ],
+  "pred_label": "nightstand",
+  "dist_to_gt_m": 0.107,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "door",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the nightstand near the backpack.",
+  "target_label": "nightstand",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   1.3506,
+   -1.1159,
+   0.2919
+  ],
+  "pred_label": "nightstand",
+  "dist_to_gt_m": 0.107,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "door",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the nightstand.",
+  "target_label": "nightstand",
+  "query_kind": "label_unique",
+  "match_mode": "exact/single",
+  "pred_center": [
+   1.3506,
+   -1.1159,
+   0.2919
+  ],
+  "pred_label": "nightstand",
+  "dist_to_gt_m": 0.107,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "door",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the paper bag against the wall.",
+  "target_label": "paper bag",
+  "query_kind": "against_wall",
+  "match_mode": "exact/wall_proxy",
+  "pred_center": [
+   1.0171,
+   1.3358,
+   0.4202
+  ],
+  "pred_label": "paper bag",
+  "dist_to_gt_m": 0.065,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "door",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the paper bag near the door.",
+  "target_label": "paper bag",
+  "query_kind": "near_anchor",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   1.0171,
+   1.3358,
+   0.4202
+  ],
+  "pred_label": "paper bag",
+  "dist_to_gt_m": 0.065,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "door",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the paper bag.",
+  "target_label": "paper bag",
+  "query_kind": "label_unique",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   0.2468,
+   1.0307,
+   0.8417
+  ],
+  "pred_label": "paper bag",
+  "dist_to_gt_m": 0.938,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the pillow near the shoes.",
+  "target_label": "pillow",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.3714,
+   -0.4556,
+   0.4338
+  ],
+  "pred_label": "bed",
+  "dist_to_gt_m": 0.772,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the pillow near the chair.",
+  "target_label": "pillow",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.3714,
+   -0.4556,
+   0.4338
+  ],
+  "pred_label": "bed",
+  "dist_to_gt_m": 0.714,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the shoes against the wall.",
+  "target_label": "shoes",
+  "query_kind": "against_wall",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.7064,
+   -1.2091,
+   0.1999
+  ],
+  "pred_label": "chair",
+  "dist_to_gt_m": 2.37,
+  "sr_obj": false,
+  "parent_gt": "door",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the shoes near the door.",
+  "target_label": "shoes",
+  "query_kind": "near_anchor",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.7064,
+   -1.2091,
+   0.1999
+  ],
+  "pred_label": "chair",
+  "dist_to_gt_m": 2.37,
+  "sr_obj": false,
+  "parent_gt": "door",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the shoes.",
+  "target_label": "shoes",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.7064,
+   -1.2091,
+   0.1999
+  ],
+  "pred_label": "chair",
+  "dist_to_gt_m": 2.37,
+  "sr_obj": false,
+  "parent_gt": "door",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the table against the wall.",
+  "target_label": "table",
+  "query_kind": "against_wall",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.0765,
+   0.9852,
+   0.4252
+  ],
+  "pred_label": "desk",
+  "dist_to_gt_m": 1.717,
+  "sr_obj": false,
+  "parent_gt": "window",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the table near the window.",
+  "target_label": "table",
+  "query_kind": "near_anchor",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.0765,
+   0.9852,
+   0.4252
+  ],
+  "pred_label": "desk",
+  "dist_to_gt_m": 1.717,
+  "sr_obj": false,
+  "parent_gt": "window",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the table.",
+  "target_label": "table",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.0765,
+   0.9852,
+   0.4252
+  ],
+  "pred_label": "desk",
+  "dist_to_gt_m": 1.717,
+  "sr_obj": false,
+  "parent_gt": "window",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the trash can against the wall.",
+  "target_label": "trash can",
+  "query_kind": "against_wall",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -1.0,
+   1.0065,
+   0.8063
+  ],
+  "pred_label": "bookshelf",
+  "dist_to_gt_m": 0.875,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the trash can near the bookshelf.",
+  "target_label": "trash can",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -1.0,
+   1.0065,
+   0.8063
+  ],
+  "pred_label": "bookshelf",
+  "dist_to_gt_m": 0.875,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the trash can.",
+  "target_label": "trash can",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -1.0,
+   1.0065,
+   0.8063
+  ],
+  "pred_label": "bookshelf",
+  "dist_to_gt_m": 0.875,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ }
+]

@@ -1,0 +1,782 @@
+[
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "box",
+    "A_label": "box",
+    "B": "window#2",
+    "B_label": "window (the one near the box)",
+    "relation_gt": "near",
+    "query": "Is the box near the window (the one near the box)?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the box is near the window (the one near the box).",
+    "probe_type": "positive",
+    "dist_m": 0.64,
+    "margin_m": 0.564,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "box",
+    "B_raw_label": "window",
+    "A_objectId": 9,
+    "B_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        9,
+        5
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "mailbox",
+    "A_label": "mailbox",
+    "B": "door",
+    "B_label": "door",
+    "relation_gt": "near",
+    "query": "Is the mailbox near the door?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the mailbox is near the door.",
+    "probe_type": "positive",
+    "dist_m": 0.84,
+    "margin_m": 0.356,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "mailbox",
+    "B_raw_label": "door",
+    "A_objectId": 16,
+    "B_objectId": 27,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        16,
+        27
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "cabinet#3",
+    "A_label": "cabinet (the one near the window)",
+    "B": "paper_cutter",
+    "B_label": "paper cutter",
+    "relation_gt": "on",
+    "query": "Is the cabinet (the one near the window) on the paper cutter?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the cabinet (the one near the window) is not on the paper cutter.",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 0.608,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "cabinet",
+    "B_raw_label": "paper cutter",
+    "A_objectId": 17,
+    "B_objectId": 6,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        17,
+        6
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "backpack",
+    "A_label": "backpack",
+    "B": "couch",
+    "B_label": "couch",
+    "relation_gt": "near",
+    "query": "Is the backpack near the couch?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the backpack is near the couch.",
+    "probe_type": "positive",
+    "dist_m": 0.36,
+    "margin_m": 0.84,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "backpack",
+    "B_raw_label": "couch",
+    "A_objectId": 26,
+    "B_objectId": 24,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        26,
+        24
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "cabinet#2",
+    "A_label": "cabinet (the one near the mailboxes)",
+    "B": "mailboxes",
+    "B_label": "mailboxes",
+    "relation_gt": "above",
+    "query": "Is the cabinet (the one near the mailboxes) above the mailboxes?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the cabinet (the one near the mailboxes) is not above the mailboxes.",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 2.349,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "cabinet",
+    "B_raw_label": "mailboxes",
+    "A_objectId": 12,
+    "B_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        12,
+        19
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "box",
+    "A_label": "box",
+    "B": "window#2",
+    "B_label": "window (the one near the box)",
+    "relation_gt": "above",
+    "query": "Is the box above the window (the one near the box)?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the box is not above the window (the one near the box).",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 1.86,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "box",
+    "B_raw_label": "window",
+    "A_objectId": 9,
+    "B_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        9,
+        5
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "fan",
+    "A_label": "fan",
+    "B": "printer",
+    "B_label": "printer",
+    "relation_gt": "on",
+    "query": "Is the fan on the printer?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the fan is not on the printer.",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 1.076,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "fan",
+    "B_raw_label": "printer",
+    "A_objectId": 32,
+    "B_objectId": 22,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        32,
+        22
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "paper_cutter",
+    "A_label": "paper cutter",
+    "B": "trash_can#2",
+    "B_label": "trash can (the one near the paper cutter)",
+    "relation_gt": "near",
+    "query": "Is the paper cutter near the trash can (the one near the paper cutter)?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the paper cutter is near the trash can (the one near the paper cutter).",
+    "probe_type": "positive",
+    "dist_m": 0.53,
+    "margin_m": 0.667,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "paper cutter",
+    "B_raw_label": "trash can",
+    "A_objectId": 6,
+    "B_objectId": 25,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        6,
+        25
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "cabinet#2",
+    "A_label": "cabinet (the one near the mailboxes)",
+    "B": "mailboxes",
+    "B_label": "mailboxes",
+    "relation_gt": "near",
+    "query": "Is the cabinet (the one near the mailboxes) near the mailboxes?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the cabinet (the one near the mailboxes) is near the mailboxes.",
+    "probe_type": "positive",
+    "dist_m": 0.03,
+    "margin_m": 1.175,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "cabinet",
+    "B_raw_label": "mailboxes",
+    "A_objectId": 12,
+    "B_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        12,
+        19
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "printer",
+    "A_label": "printer",
+    "B": "trash_can#2",
+    "B_label": "trash can (the one near the paper cutter)",
+    "relation_gt": "below",
+    "query": "Is the printer below the trash can (the one near the paper cutter)?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the printer is not below the trash can (the one near the paper cutter).",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 0.947,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "printer",
+    "B_raw_label": "trash can",
+    "A_objectId": 22,
+    "B_objectId": 25,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        22,
+        25
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "backpack",
+    "A_label": "backpack",
+    "B": "couch",
+    "B_label": "couch",
+    "relation_gt": "below",
+    "query": "Is the backpack below the couch?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the backpack is not below the couch.",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 0.552,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "backpack",
+    "B_raw_label": "couch",
+    "A_objectId": 26,
+    "B_objectId": 24,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        26,
+        24
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "cabinet#3",
+    "A_label": "cabinet (the one near the window)",
+    "B": "paper_cutter",
+    "B_label": "paper cutter",
+    "relation_gt": "near",
+    "query": "Is the cabinet (the one near the window) near the paper cutter?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the cabinet (the one near the window) is near the paper cutter.",
+    "probe_type": "positive",
+    "dist_m": 0.66,
+    "margin_m": 0.543,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "cabinet",
+    "B_raw_label": "paper cutter",
+    "A_objectId": 17,
+    "B_objectId": 6,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        17,
+        6
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "cabinet#3",
+    "A_label": "cabinet (the one near the window)",
+    "B": "window#2",
+    "B_label": "window (the one near the box)",
+    "relation_gt": "above",
+    "query": "Is the cabinet (the one near the window) above the window (the one near the box)?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the cabinet (the one near the window) is not above the window (the one near the box).",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 1.901,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "cabinet",
+    "B_raw_label": "window",
+    "A_objectId": 17,
+    "B_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        17,
+        5
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "cabinet#3",
+    "A_label": "cabinet (the one near the window)",
+    "B": "window#2",
+    "B_label": "window (the one near the box)",
+    "relation_gt": "near",
+    "query": "Is the cabinet (the one near the window) near the window (the one near the box)?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the cabinet (the one near the window) is near the window (the one near the box).",
+    "probe_type": "positive",
+    "dist_m": 0.75,
+    "margin_m": 0.448,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "cabinet",
+    "B_raw_label": "window",
+    "A_objectId": 17,
+    "B_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        17,
+        5
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "trash_can#1",
+    "A_label": "trash can (the one near the box)",
+    "B": "window#2",
+    "B_label": "window (the one near the box)",
+    "relation_gt": "above",
+    "query": "Is the trash can (the one near the box) above the window (the one near the box)?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the trash can (the one near the box) is not above the window (the one near the box).",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 1.875,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "trash can",
+    "B_raw_label": "window",
+    "A_objectId": 8,
+    "B_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        8,
+        5
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "bulletin_board",
+    "A_label": "bulletin board",
+    "B": "table",
+    "B_label": "table",
+    "relation_gt": "near",
+    "query": "Is the bulletin board near the table?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the bulletin board is near the table.",
+    "probe_type": "positive",
+    "dist_m": 0.84,
+    "margin_m": 0.357,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "bulletin board",
+    "B_raw_label": "table",
+    "A_objectId": 13,
+    "B_objectId": 15,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        13,
+        15
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "backpack",
+    "A_label": "backpack",
+    "B": "couch",
+    "B_label": "couch",
+    "relation_gt": "above",
+    "query": "Is the backpack above the couch?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the backpack is not above the couch.",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 0.543,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "backpack",
+    "B_raw_label": "couch",
+    "A_objectId": 26,
+    "B_objectId": 24,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        26,
+        24
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "doorframe",
+    "A_label": "doorframe",
+    "B": "door",
+    "B_label": "door",
+    "relation_gt": "near",
+    "query": "Is the doorframe near the door?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the doorframe is near the door.",
+    "probe_type": "positive",
+    "dist_m": 0.74,
+    "margin_m": 0.46,
+    "needs_verify": false,
+    "answerable_scannet200": false,
+    "A_raw_label": "doorframe",
+    "B_raw_label": "door",
+    "A_objectId": 28,
+    "B_objectId": 27,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        28,
+        27
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "paper_cutter",
+    "A_label": "paper cutter",
+    "B": "trash_can#2",
+    "B_label": "trash can (the one near the paper cutter)",
+    "relation_gt": "above",
+    "query": "Is the paper cutter above the trash can (the one near the paper cutter)?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the paper cutter is not above the trash can (the one near the paper cutter).",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 0.602,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "paper cutter",
+    "B_raw_label": "trash can",
+    "A_objectId": 6,
+    "B_objectId": 25,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        6,
+        25
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "fan",
+    "A_label": "fan",
+    "B": "printer",
+    "B_label": "printer",
+    "relation_gt": "near",
+    "query": "Is the fan near the printer?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the fan is near the printer.",
+    "probe_type": "positive",
+    "dist_m": 0.84,
+    "margin_m": 0.357,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "fan",
+    "B_raw_label": "printer",
+    "A_objectId": 32,
+    "B_objectId": 22,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        32,
+        22
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "box",
+    "A_label": "box",
+    "B": "trash_can#1",
+    "B_label": "trash can (the one near the box)",
+    "relation_gt": "near",
+    "query": "Is the box near the trash can (the one near the box)?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the box is near the trash can (the one near the box).",
+    "probe_type": "positive",
+    "dist_m": 0.3,
+    "margin_m": 0.898,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "box",
+    "B_raw_label": "trash can",
+    "A_objectId": 9,
+    "B_objectId": 8,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        9,
+        8
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "box",
+    "A_label": "box",
+    "B": "trash_can#1",
+    "B_label": "trash can (the one near the box)",
+    "relation_gt": "above",
+    "query": "Is the box above the trash can (the one near the box)?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the box is not above the trash can (the one near the box).",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 0.628,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "box",
+    "B_raw_label": "trash can",
+    "A_objectId": 9,
+    "B_objectId": 8,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        9,
+        8
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "cabinet#2",
+    "A_label": "cabinet (the one near the mailboxes)",
+    "B": "mailboxes",
+    "B_label": "mailboxes",
+    "relation_gt": "on",
+    "query": "Is the cabinet (the one near the mailboxes) on the mailboxes?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the cabinet (the one near the mailboxes) is not on the mailboxes.",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 1.849,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "cabinet",
+    "B_raw_label": "mailboxes",
+    "A_objectId": 12,
+    "B_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        12,
+        19
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "trash_can#1",
+    "A_label": "trash can (the one near the box)",
+    "B": "window#2",
+    "B_label": "window (the one near the box)",
+    "relation_gt": "near",
+    "query": "Is the trash can (the one near the box) near the window (the one near the box)?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the trash can (the one near the box) is near the window (the one near the box).",
+    "probe_type": "positive",
+    "dist_m": 0.85,
+    "margin_m": 0.352,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "trash can",
+    "B_raw_label": "window",
+    "A_objectId": 8,
+    "B_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        8,
+        5
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "doorframe",
+    "A_label": "doorframe",
+    "B": "door",
+    "B_label": "door",
+    "relation_gt": "above",
+    "query": "Is the doorframe above the door?",
+    "answer_gt": "no",
+    "gt_answer": "No \u2014 the doorframe is not above the door.",
+    "probe_type": "hard_negative_wrong_predicate",
+    "dist_m": null,
+    "margin_m": 1.74,
+    "needs_verify": false,
+    "answerable_scannet200": false,
+    "A_raw_label": "doorframe",
+    "B_raw_label": "door",
+    "A_objectId": 28,
+    "B_objectId": 27,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        28,
+        27
+      ]
+    }
+  },
+  {
+    "task": "relation",
+    "scene": "scene0593_00",
+    "A": "printer",
+    "A_label": "printer",
+    "B": "trash_can#2",
+    "B_label": "trash can (the one near the paper cutter)",
+    "relation_gt": "near",
+    "query": "Is the printer near the trash can (the one near the paper cutter)?",
+    "answer_gt": "yes",
+    "gt_answer": "Yes \u2014 the printer is near the trash can (the one near the paper cutter).",
+    "probe_type": "positive",
+    "dist_m": 0.94,
+    "margin_m": 0.259,
+    "needs_verify": false,
+    "answerable_scannet200": true,
+    "A_raw_label": "printer",
+    "B_raw_label": "trash can",
+    "A_objectId": 22,
+    "B_objectId": 25,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0593_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0593_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        22,
+        25
+      ]
+    }
+  }
+]

@@ -1,0 +1,74 @@
+{
+ "n_records": 953,
+ "n_scored": 950,
+ "n_unparsed": 3,
+ "overall": 72.13,
+ "overall_ci": [
+  70.05,
+  74.32
+ ],
+ "by_category": {
+  "object recognition": {
+   "n": 137,
+   "score": 74.82,
+   "ci": [
+    69.34,
+    80.29
+   ]
+  },
+  "attribute recognition": {
+   "n": 146,
+   "score": 78.94,
+   "ci": [
+    73.46,
+    84.08
+   ]
+  },
+  "object state recognition": {
+   "n": 142,
+   "score": 86.27,
+   "ci": [
+    80.63,
+    91.2
+   ]
+  },
+  "object localization": {
+   "n": 141,
+   "score": 55.85,
+   "ci": [
+    50.18,
+    61.17
+   ]
+  },
+  "spatial understanding": {
+   "n": 133,
+   "score": 61.47,
+   "ci": [
+    54.51,
+    68.42
+   ]
+  },
+  "functional reasoning": {
+   "n": 128,
+   "score": 73.24,
+   "ci": [
+    68.75,
+    77.73
+   ]
+  },
+  "world knowledge": {
+   "n": 123,
+   "score": 73.78,
+   "ci": [
+    68.29,
+    78.86
+   ]
+  }
+ },
+ "macro_over_categories": 72.05,
+ "judge": "openai/gpt-4o",
+ "predictions": "openeqa_frames_gemini25flash_k50.jsonl",
+ "variant": "frames_k50",
+ "answer_model": "google/gemini-2.5-flash",
+ "n_scenes": 79
+}

@@ -1,0 +1,309 @@
+{
+ "scene0580_01|rel|backpack#1|shoes|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the backpack (the one near the door) near the shoes?",
+  "gt": "Yes — the backpack (the one near the door) is near the shoes."
+ },
+ "scene0580_01|rel|chair|curtain|on": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the chair on the curtain?",
+  "gt": "No — the chair is not on the curtain."
+ },
+ "scene0580_01|rel|curtain|table|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the curtain near the table?",
+  "gt": "Yes — the curtain is near the table."
+ },
+ "scene0580_01|rel|backpack#1|lamp|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the backpack (the one near the door) near the lamp?",
+  "gt": "Yes — the backpack (the one near the door) is near the lamp."
+ },
+ "scene0580_01|rel|curtain|window|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the curtain near the window?",
+  "gt": "Yes — the curtain is near the window."
+ },
+ "scene0580_01|rel|backpack#1|nightstand|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the backpack (the one near the door) near the nightstand?",
+  "gt": "Yes — the backpack (the one near the door) is near the nightstand."
+ },
+ "scene0580_01|rel|backpack#2|table|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the backpack (the one near the chair) near the table?",
+  "gt": "Yes — the backpack (the one near the chair) is near the table."
+ },
+ "scene0580_01|rel|backpack#1|paper_bag|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the backpack (the one near the door) near the paper bag?",
+  "gt": "No — the backpack (the one near the door) is not near the paper bag."
+ },
+ "scene0580_01|rel|bed|ceiling_fan|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the bed near the ceiling fan?",
+  "gt": "Yes — the bed is near the ceiling fan."
+ },
+ "scene0580_01|rel|backpack#2|curtain|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the backpack (the one near the chair) near the curtain?",
+  "gt": "Yes — the backpack (the one near the chair) is near the curtain."
+ },
+ "scene0580_01|rel|chair|lamp|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the chair near the lamp?",
+  "gt": "No — the chair is not near the lamp."
+ },
+ "scene0580_01|rel|jar|paper_bag|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the jar near the paper bag?",
+  "gt": "No — the jar is not near the paper bag."
+ },
+ "scene0580_01|rel|nightstand|pillow#1|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the nightstand near the pillow (the one near the shoes)?",
+  "gt": "Yes — the nightstand is near the pillow (the one near the shoes)."
+ },
+ "scene0580_01|rel|bookshelf|trash_can|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the bookshelf near the trash can?",
+  "gt": "Yes — the bookshelf is near the trash can."
+ },
+ "scene0580_01|rel|cabinet|table|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the cabinet near the table?",
+  "gt": "No — the cabinet is not near the table."
+ },
+ "scene0580_01|rel|cabinet|curtain|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the cabinet near the curtain?",
+  "gt": "No — the cabinet is not near the curtain."
+ },
+ "scene0580_01|rel|pillow#1|table|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the pillow (the one near the shoes) near the table?",
+  "gt": "No — the pillow (the one near the shoes) is not near the table."
+ },
+ "scene0580_01|rel|bookshelf|jar|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the bookshelf near the jar?",
+  "gt": "Yes — the bookshelf is near the jar."
+ },
+ "scene0580_01|rel|jar|trash_can|below": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the jar below the trash can?",
+  "gt": "No — the jar is not below the trash can."
+ },
+ "scene0580_01|ret|bed": {
+  "verdict": "no",
+  "corr": "wrong/ambiguous",
+  "query": "Find the bed.",
+  "gt": "scene0580_01 -> room -> wall#1 -> bed"
+ },
+ "scene0580_01|ret|bookshelf": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the bookshelf near the hat.",
+  "gt": "scene0580_01 -> room -> wall#2 -> bookshelf"
+ },
+ "scene0580_01|ret|cabinet": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the cabinet against the wall.",
+  "gt": "scene0580_01 -> room -> wall#3 -> cabinet"
+ },
+ "scene0580_01|ret|ceiling_fan": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the ceiling fan.",
+  "gt": "scene0580_01 -> room -> wall#2 -> ceiling_fan"
+ },
+ "scene0580_01|ret|chair": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the chair near the window.",
+  "gt": "scene0580_01 -> room -> wall#1 -> chair"
+ },
+ "scene0580_01|ret|hat": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the hat against the wall.",
+  "gt": "scene0580_01 -> room -> wall#3 -> hat"
+ },
+ "scene0580_01|ret|lamp": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the lamp against the wall.",
+  "gt": "scene0580_01 -> room -> wall#1 -> lamp"
+ },
+ "scene0580_01|ret|mirror": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the mirror.",
+  "gt": "scene0580_01 -> room -> wall#3 -> mirror"
+ },
+ "scene0580_01|ret|nightstand": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the nightstand near the backpack.",
+  "gt": "scene0580_01 -> room -> wall#1 -> nightstand"
+ },
+ "scene0580_01|ret|shoes": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the shoes.",
+  "gt": "scene0580_01 -> room -> door#1 -> shoes"
+ },
+ "scene0580_01|desc|backpack#1": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the backpack?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: door#1 (0.0 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0580_01|desc|backpack#2": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the backpack?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0580_01|desc|bed": {
+  "verdict": "skip",
+  "corr": "no projectable frame",
+  "query": "What color is the bed?",
+  "gt": "color=[] loc=['nearest anchor: wall#1 (0.0 m)']",
+  "color": []
+ },
+ "scene0580_01|desc|bookshelf": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the bookshelf?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#2 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0580_01|desc|cabinet": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the cabinet?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#3 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0580_01|desc|ceiling_fan": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the ceiling fan?",
+  "gt": "color=[] loc=['nearest anchor: wall#2 (0.59 m)']",
+  "color": [
+   "white"
+  ]
+ },
+ "scene0580_01|desc|chair": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the chair?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0580_01|desc|curtain": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the curtain?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#2 (0.0 m)']",
+  "color": [
+   "white"
+  ]
+ },
+ "scene0580_01|desc|hat": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the hat?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#3 (0.0 m)']",
+  "color": [
+   "white"
+  ]
+ },
+ "scene0580_01|desc|jar": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the jar?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#3 (0.0 m)']",
+  "color": [
+   "orange"
+  ]
+ },
+ "scene0580_01|desc|lamp": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the lamp?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "red"
+  ]
+ },
+ "scene0580_01|desc|mirror": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the mirror?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#3 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0580_01|desc|nightstand": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the nightstand?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0580_01|desc|paper_bag": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the paper bag?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#3 (0.0 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0580_01|desc|pillow#1": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the pillow?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.06 m)']",
+  "color": [
+   "gray"
+  ]
+ }
+}

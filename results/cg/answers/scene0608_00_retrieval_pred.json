@@ -1,0 +1,852 @@
+[
+ {
+  "query": "Find the banner against the wall.",
+  "target_label": "banner",
+  "query_kind": "against_wall",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.4202,
+   0.6838,
+   0.3454
+  ],
+  "pred_label": "cup",
+  "dist_to_gt_m": 2.997,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the banner near the window.",
+  "target_label": "banner",
+  "query_kind": "near_anchor",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.4202,
+   0.6838,
+   0.3454
+  ],
+  "pred_label": "cup",
+  "dist_to_gt_m": 2.997,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the banner.",
+  "target_label": "banner",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.4202,
+   0.6838,
+   0.3454
+  ],
+  "pred_label": "cup",
+  "dist_to_gt_m": 2.997,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the beanbag chair near the bike lock.",
+  "target_label": "beanbag chair",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.4327,
+   -0.9671,
+   -0.0116
+  ],
+  "pred_label": "bag",
+  "dist_to_gt_m": 0.076,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the beanbag chair near the coffee table.",
+  "target_label": "beanbag chair",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.4327,
+   -0.9671,
+   -0.0116
+  ],
+  "pred_label": "bag",
+  "dist_to_gt_m": 0.076,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the beanbag chair.",
+  "target_label": "beanbag chair",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.4327,
+   -0.9671,
+   -0.0116
+  ],
+  "pred_label": "bag",
+  "dist_to_gt_m": 0.076,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the bike lock near the beanbag chair.",
+  "target_label": "bike lock",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.2739,
+   -1.8361,
+   0.3445
+  ],
+  "pred_label": "tissue box",
+  "dist_to_gt_m": 1.909,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the bike lock near the table.",
+  "target_label": "bike lock",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.2739,
+   -1.8361,
+   0.3445
+  ],
+  "pred_label": "tissue box",
+  "dist_to_gt_m": 1.909,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the bike lock.",
+  "target_label": "bike lock",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.2739,
+   -1.8361,
+   0.3445
+  ],
+  "pred_label": "tissue box",
+  "dist_to_gt_m": 1.909,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the clock against the wall.",
+  "target_label": "clock",
+  "query_kind": "against_wall",
+  "match_mode": "clip/single",
+  "pred_center": [
+   1.9585,
+   0.1212,
+   1.6941
+  ],
+  "pred_label": "picture",
+  "dist_to_gt_m": 4.583,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the clock near the plant.",
+  "target_label": "clock",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   1.9585,
+   0.1212,
+   1.6941
+  ],
+  "pred_label": "picture",
+  "dist_to_gt_m": 4.583,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the clock.",
+  "target_label": "clock",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   1.9585,
+   0.1212,
+   1.6941
+  ],
+  "pred_label": "picture",
+  "dist_to_gt_m": 4.583,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the coffee table against the wall.",
+  "target_label": "coffee table",
+  "query_kind": "against_wall",
+  "match_mode": "exact/wall_proxy",
+  "pred_center": [
+   0.2143,
+   -1.7122,
+   0.1874
+  ],
+  "pred_label": "coffee table",
+  "dist_to_gt_m": 0.116,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the coffee table near the window.",
+  "target_label": "coffee table",
+  "query_kind": "near_anchor",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   0.2143,
+   -1.7122,
+   0.1874
+  ],
+  "pred_label": "coffee table",
+  "dist_to_gt_m": 0.116,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the coffee table.",
+  "target_label": "coffee table",
+  "query_kind": "label_unique",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   0.5754,
+   0.4466,
+   0.0965
+  ],
+  "pred_label": "coffee table",
+  "dist_to_gt_m": 2.178,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the couch against the wall.",
+  "target_label": "couch",
+  "query_kind": "against_wall",
+  "match_mode": "exact/wall_proxy",
+  "pred_center": [
+   1.4478,
+   0.8135,
+   0.5185
+  ],
+  "pred_label": "couch",
+  "dist_to_gt_m": 0.099,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the couch near the picture.",
+  "target_label": "couch",
+  "query_kind": "near_object",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   1.4478,
+   0.8135,
+   0.5185
+  ],
+  "pred_label": "couch",
+  "dist_to_gt_m": 0.099,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the couch.",
+  "target_label": "couch",
+  "query_kind": "label_unique",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   1.4478,
+   0.8135,
+   0.5185
+  ],
+  "pred_label": "couch",
+  "dist_to_gt_m": 0.099,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the curtain against the wall.",
+  "target_label": "curtain",
+  "query_kind": "against_wall",
+  "match_mode": "clip/single",
+  "pred_center": [
+   1.3286,
+   -1.3576,
+   1.6631
+  ],
+  "pred_label": "potted plant",
+  "dist_to_gt_m": 1.535,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the curtain near the window.",
+  "target_label": "curtain",
+  "query_kind": "near_anchor",
+  "match_mode": "clip/single",
+  "pred_center": [
+   1.3286,
+   -1.3576,
+   1.6631
+  ],
+  "pred_label": "potted plant",
+  "dist_to_gt_m": 1.535,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the curtain.",
+  "target_label": "curtain",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   1.3286,
+   -1.3576,
+   1.6631
+  ],
+  "pred_label": "potted plant",
+  "dist_to_gt_m": 1.535,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the end table against the wall.",
+  "target_label": "end table",
+  "query_kind": "against_wall",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -1.0286,
+   1.387,
+   0.4229
+  ],
+  "pred_label": "end table",
+  "dist_to_gt_m": 0.193,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the end table near the lamp.",
+  "target_label": "end table",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -1.0286,
+   1.387,
+   0.4229
+  ],
+  "pred_label": "end table",
+  "dist_to_gt_m": 0.193,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the end table.",
+  "target_label": "end table",
+  "query_kind": "label_unique",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -1.0286,
+   1.387,
+   0.4229
+  ],
+  "pred_label": "end table",
+  "dist_to_gt_m": 0.193,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the guitar near the banner.",
+  "target_label": "guitar",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.479,
+   -1.2613,
+   0.3561
+  ],
+  "pred_label": "guitar",
+  "dist_to_gt_m": 0.079,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the guitar near the beanbag chair.",
+  "target_label": "guitar",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.479,
+   -1.2613,
+   0.3561
+  ],
+  "pred_label": "guitar",
+  "dist_to_gt_m": 0.079,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the guitar.",
+  "target_label": "guitar",
+  "query_kind": "label_unique",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.479,
+   -1.2613,
+   0.3561
+  ],
+  "pred_label": "guitar",
+  "dist_to_gt_m": 0.079,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the keyboard piano against the wall.",
+  "target_label": "keyboard piano",
+  "query_kind": "against_wall",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.6004,
+   -1.9361,
+   0.9141
+  ],
+  "pred_label": "lamp",
+  "dist_to_gt_m": 0.477,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the keyboard piano near the banner.",
+  "target_label": "keyboard piano",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.6004,
+   -1.9361,
+   0.9141
+  ],
+  "pred_label": "lamp",
+  "dist_to_gt_m": 0.477,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the keyboard piano.",
+  "target_label": "keyboard piano",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -0.6004,
+   -1.9361,
+   0.9141
+  ],
+  "pred_label": "lamp",
+  "dist_to_gt_m": 0.477,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the lamp against the wall.",
+  "target_label": "lamp",
+  "query_kind": "against_wall",
+  "match_mode": "exact/wall_proxy",
+  "pred_center": [
+   -0.6004,
+   -1.9361,
+   0.9141
+  ],
+  "pred_label": "lamp",
+  "dist_to_gt_m": 3.675,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the lamp near the end table.",
+  "target_label": "lamp",
+  "query_kind": "near_object",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   -1.2619,
+   1.6715,
+   0.9252
+  ],
+  "pred_label": "lamp",
+  "dist_to_gt_m": 0.12,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the lamp.",
+  "target_label": "lamp",
+  "query_kind": "label_unique",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   -0.6004,
+   -1.9361,
+   0.9141
+  ],
+  "pred_label": "lamp",
+  "dist_to_gt_m": 3.675,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the picture near the couch.",
+  "target_label": "picture",
+  "query_kind": "near_object",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   1.9566,
+   1.4697,
+   1.4726
+  ],
+  "pred_label": "picture",
+  "dist_to_gt_m": 1.382,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the picture near the pillow.",
+  "target_label": "picture",
+  "query_kind": "near_object",
+  "match_mode": "exact/hint_anchor",
+  "pred_center": [
+   1.9566,
+   1.4697,
+   1.4726
+  ],
+  "pred_label": "picture",
+  "dist_to_gt_m": 1.382,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the plant near the tv stand.",
+  "target_label": "plant",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.4617,
+   -2.0737,
+   0.8375
+  ],
+  "pred_label": "window",
+  "dist_to_gt_m": 1.304,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the plant near the clock.",
+  "target_label": "plant",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.4617,
+   -2.0737,
+   0.8375
+  ],
+  "pred_label": "window",
+  "dist_to_gt_m": 1.776,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the recliner chair against the wall.",
+  "target_label": "recliner chair",
+  "query_kind": "against_wall",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -1.1933,
+   -1.612,
+   1.0843
+  ],
+  "pred_label": "potted plant",
+  "dist_to_gt_m": 1.092,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the recliner chair near the guitar.",
+  "target_label": "recliner chair",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -1.1933,
+   -1.612,
+   1.0843
+  ],
+  "pred_label": "potted plant",
+  "dist_to_gt_m": 1.092,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the recliner chair.",
+  "target_label": "recliner chair",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   -1.1933,
+   -1.612,
+   1.0843
+  ],
+  "pred_label": "potted plant",
+  "dist_to_gt_m": 1.092,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the sofa chair against the wall.",
+  "target_label": "sofa chair",
+  "query_kind": "against_wall",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.9922,
+   0.6866,
+   0.4414
+  ],
+  "pred_label": "sofa chair",
+  "dist_to_gt_m": 0.135,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the sofa chair near the ottoman.",
+  "target_label": "sofa chair",
+  "query_kind": "near_object",
+  "match_mode": "exact/single",
+  "pred_center": [
+   -0.9922,
+   0.6866,
+   0.4414
+  ],
+  "pred_label": "sofa chair",
+  "dist_to_gt_m": 1.393,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the table near the bike lock.",
+  "target_label": "table",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.5754,
+   0.4466,
+   0.0965
+  ],
+  "pred_label": "coffee table",
+  "dist_to_gt_m": 0.318,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the table.",
+  "target_label": "table",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.5754,
+   0.4466,
+   0.0965
+  ],
+  "pred_label": "coffee table",
+  "dist_to_gt_m": 0.318,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the tv near the beanbag chair.",
+  "target_label": "tv",
+  "query_kind": "near_object",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   1.1871,
+   -1.1943,
+   1.1135
+  ],
+  "pred_label": "tv",
+  "dist_to_gt_m": 0.038,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the tv near the plant.",
+  "target_label": "tv",
+  "query_kind": "near_object",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   1.1871,
+   -1.1943,
+   1.1135
+  ],
+  "pred_label": "tv",
+  "dist_to_gt_m": 0.038,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the tv.",
+  "target_label": "tv",
+  "query_kind": "label_unique",
+  "match_mode": "exact/most_detected",
+  "pred_center": [
+   1.1871,
+   -1.1943,
+   1.1135
+  ],
+  "pred_label": "tv",
+  "dist_to_gt_m": 0.038,
+  "sr_obj": true,
+  "parent_gt": "wall",
+  "parent_pred": "window",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the tv stand near the beanbag chair.",
+  "target_label": "tv stand",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.5754,
+   0.4466,
+   0.0965
+  ],
+  "pred_label": "coffee table",
+  "dist_to_gt_m": 1.762,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the tv stand near the plant.",
+  "target_label": "tv stand",
+  "query_kind": "near_object",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.5754,
+   0.4466,
+   0.0965
+  ],
+  "pred_label": "coffee table",
+  "dist_to_gt_m": 1.762,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ },
+ {
+  "query": "Find the tv stand.",
+  "target_label": "tv stand",
+  "query_kind": "label_unique",
+  "match_mode": "clip/single",
+  "pred_center": [
+   0.5754,
+   0.4466,
+   0.0965
+  ],
+  "pred_label": "coffee table",
+  "dist_to_gt_m": 1.762,
+  "sr_obj": false,
+  "parent_gt": "wall",
+  "parent_pred": "room",
+  "parent_correct": false
+ }
+]

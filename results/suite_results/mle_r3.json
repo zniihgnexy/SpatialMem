@@ -1,0 +1,78 @@
+{
+ "mle": {
+  "spatialmem_rgb": {
+   "n_episodes_kept": 471,
+   "n_answered_with_distance": 392,
+   "median_m": 2.136,
+   "median_ci": [
+    1.907,
+    2.319
+   ],
+   "mean_m": 2.312,
+   "mean_ci": [
+    2.139,
+    2.475
+   ]
+  },
+  "spatialmem_rgbd": {
+   "n_episodes_kept": 471,
+   "n_answered_with_distance": 431,
+   "median_m": 1.736,
+   "median_ci": [
+    1.589,
+    1.931
+   ],
+   "mean_m": 1.89,
+   "mean_ci": [
+    1.746,
+    2.025
+   ]
+  },
+  "conceptgraphs": {
+   "n_episodes_kept": 471,
+   "n_answered_with_distance": 471,
+   "median_m": 1.031,
+   "median_ci": [
+    0.727,
+    1.221
+   ],
+   "mean_m": 1.476,
+   "mean_ci": [
+    1.358,
+    1.604
+   ]
+  }
+ },
+ "r_at_3": {
+  "spatialmem_rgb": {
+   "n_episodes": 471,
+   "top1_agreement": 1.0,
+   "top1_mismatch_keys": [],
+   "r_at_3@0.5m": 0.217,
+   "r_at_3@0.5m_ci": [
+    0.18,
+    0.255
+   ],
+   "r_at_3@1.0m": 0.318,
+   "r_at_3@1.0m_ci": [
+    0.278,
+    0.361
+   ]
+  },
+  "spatialmem_rgbd": {
+   "n_episodes": 471,
+   "top1_agreement": 1.0,
+   "top1_mismatch_keys": [],
+   "r_at_3@0.5m": 0.399,
+   "r_at_3@0.5m_ci": [
+    0.355,
+    0.442
+   ],
+   "r_at_3@1.0m": 0.497,
+   "r_at_3@1.0m_ci": [
+    0.45,
+    0.544
+   ]
+  }
+ }
+}

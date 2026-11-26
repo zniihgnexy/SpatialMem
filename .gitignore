@@ -1,0 +1,35 @@
+# local configuration and secrets
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+*.key
+
+# everything the code downloads or produces
+/data/
+/work/
+/checkpoints/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.venv/
+
+# weights, point clouds, media, logs
+*.pth
+*.pt
+*.safetensors
+*.ply
+*.mp4
+*.npy
+*.npz
+*.log
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/

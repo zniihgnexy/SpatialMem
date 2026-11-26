@@ -1,0 +1,170 @@
+{
+ "SpatialMem": {
+  "obj_appearance_order": {
+   "mean": 41.1,
+   "lo": 37.22,
+   "hi": 45.15,
+   "n": 618
+  },
+  "object_abs_distance": {
+   "mean": 27.52,
+   "lo": 25.07,
+   "hi": 29.81,
+   "n": 834
+  },
+  "object_counting": {
+   "mean": 24.85,
+   "lo": 21.88,
+   "hi": 27.86,
+   "n": 565
+  },
+  "object_rel_direction": {
+   "mean": 44.53,
+   "lo": 41.4,
+   "hi": 47.79,
+   "n": 968
+  },
+  "object_rel_distance": {
+   "mean": 36.06,
+   "lo": 32.25,
+   "hi": 39.44,
+   "n": 710
+  },
+  "object_size_estimation": {
+   "mean": 52.09,
+   "lo": 49.78,
+   "hi": 54.36,
+   "n": 951
+  },
+  "room_size_estimation": {
+   "mean": 41.39,
+   "lo": 37.35,
+   "hi": 45.33,
+   "n": 287
+  },
+  "route_planning": {
+   "mean": 32.47,
+   "lo": 26.29,
+   "hi": 39.69,
+   "n": 194
+  },
+  "overall": {
+   "mean": 37.5,
+   "lo": 36.1,
+   "hi": 38.82,
+   "n": 5127
+  }
+ },
+ "SpatialMem w/o sweep": {
+  "obj_appearance_order": {
+   "mean": 28.48,
+   "lo": 25.08,
+   "hi": 32.2,
+   "n": 618
+  },
+  "object_abs_distance": {
+   "mean": 28.91,
+   "lo": 26.45,
+   "hi": 31.22,
+   "n": 834
+  },
+  "object_counting": {
+   "mean": 13.91,
+   "lo": 11.49,
+   "hi": 16.44,
+   "n": 565
+  },
+  "object_rel_direction": {
+   "mean": 44.52,
+   "lo": 41.38,
+   "hi": 47.63,
+   "n": 968
+  },
+  "object_rel_distance": {
+   "mean": 32.54,
+   "lo": 29.44,
+   "hi": 36.2,
+   "n": 710
+  },
+  "object_size_estimation": {
+   "mean": 54.51,
+   "lo": 52.4,
+   "hi": 56.97,
+   "n": 951
+  },
+  "room_size_estimation": {
+   "mean": 41.39,
+   "lo": 37.42,
+   "hi": 45.61,
+   "n": 287
+  },
+  "route_planning": {
+   "mean": 31.44,
+   "lo": 24.74,
+   "hi": 38.14,
+   "n": 194
+  },
+  "overall": {
+   "mean": 34.46,
+   "lo": 33.15,
+   "hi": 35.72,
+   "n": 5127
+  }
+ },
+ "LLaVA-Video-7B (ours)": {
+  "obj_appearance_order": {
+   "mean": 31.07,
+   "lo": 27.02,
+   "hi": 34.63,
+   "n": 618
+  },
+  "object_abs_distance": {
+   "mean": 13.87,
+   "lo": 12.13,
+   "hi": 15.67,
+   "n": 834
+  },
+  "object_counting": {
+   "mean": 48.6,
+   "lo": 45.19,
+   "hi": 51.98,
+   "n": 565
+  },
+  "object_rel_direction": {
+   "mean": 42.56,
+   "lo": 39.28,
+   "hi": 45.77,
+   "n": 968
+  },
+  "object_rel_distance": {
+   "mean": 43.94,
+   "lo": 40.0,
+   "hi": 47.75,
+   "n": 710
+  },
+  "object_size_estimation": {
+   "mean": 47.59,
+   "lo": 45.35,
+   "hi": 49.72,
+   "n": 953
+  },
+  "room_size_estimation": {
+   "mean": 24.44,
+   "lo": 20.52,
+   "hi": 28.4,
+   "n": 288
+  },
+  "route_planning": {
+   "mean": 33.51,
+   "lo": 27.32,
+   "hi": 40.21,
+   "n": 194
+  },
+  "overall": {
+   "mean": 35.7,
+   "lo": 34.25,
+   "hi": 37.01,
+   "n": 5130
+  }
+ }
+}

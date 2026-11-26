@@ -1,0 +1,305 @@
+{
+ "scene0643_00|rel|doorframe|shelf#3|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the doorframe near the shelf (the one near the door)?",
+  "gt": "Yes — the doorframe is near the shelf (the one near the door)."
+ },
+ "scene0643_00|rel|chair#4|tissue_box|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the chair (the one near the tissue box) near the tissue box?",
+  "gt": "Yes — the chair (the one near the tissue box) is near the tissue box."
+ },
+ "scene0643_00|rel|shelf#3|window|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the shelf (the one near the door) near the window?",
+  "gt": "Yes — the shelf (the one near the door) is near the window."
+ },
+ "scene0643_00|rel|bag|bookshelf|above": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the bag above the bookshelf?",
+  "gt": "No — the bag is not above the bookshelf."
+ },
+ "scene0643_00|rel|book#1|shelf#1|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the book (the one near the keyboard) near the shelf (the one near the keyboard)?",
+  "gt": "Yes — the book (the one near the keyboard) is near the shelf (the one near the keyboard)."
+ },
+ "scene0643_00|rel|desk#1|monitor#2|below": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the desk (the one near the bag) below the monitor (the one near the bag)?",
+  "gt": "Yes — the desk (the one near the bag) is below the monitor (the one near the bag)."
+ },
+ "scene0643_00|rel|desk#1|messenger_bag|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the desk (the one near the bag) near the messenger bag?",
+  "gt": "No — the desk (the one near the bag) is not near the messenger bag."
+ },
+ "scene0643_00|rel|messenger_bag|whiteboard|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the messenger bag near the whiteboard?",
+  "gt": "No — the messenger bag is not near the whiteboard."
+ },
+ "scene0643_00|rel|keyboard|monitor#2|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the keyboard near the monitor (the one near the bag)?",
+  "gt": "No — the keyboard is not near the monitor (the one near the bag)."
+ },
+ "scene0643_00|rel|box|tissue_box|above": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the box above the tissue box?",
+  "gt": "No — the box is not above the tissue box."
+ },
+ "scene0643_00|rel|book#1|messenger_bag|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the book (the one near the keyboard) near the messenger bag?",
+  "gt": "Yes — the book (the one near the keyboard) is near the messenger bag."
+ },
+ "scene0643_00|rel|bookshelf|monitor#2|below": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the bookshelf below the monitor (the one near the bag)?",
+  "gt": "No — the bookshelf is not below the monitor (the one near the bag)."
+ },
+ "scene0643_00|rel|mini_fridge|telephone|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the mini fridge near the telephone?",
+  "gt": "Yes — the mini fridge is near the telephone."
+ },
+ "scene0643_00|rel|bag|shelf#1|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the bag near the shelf (the one near the keyboard)?",
+  "gt": "No — the bag is not near the shelf (the one near the keyboard)."
+ },
+ "scene0643_00|rel|box|tissue_box|below": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the box below the tissue box?",
+  "gt": "No — the box is not below the tissue box."
+ },
+ "scene0643_00|rel|bag|bookshelf|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the bag near the bookshelf?",
+  "gt": "Yes — the bag is near the bookshelf."
+ },
+ "scene0643_00|rel|messenger_bag|shelf#1|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the messenger bag near the shelf (the one near the keyboard)?",
+  "gt": "Yes — the messenger bag is near the shelf (the one near the keyboard)."
+ },
+ "scene0643_00|rel|bookshelf|messenger_bag|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the bookshelf near the messenger bag?",
+  "gt": "No — the bookshelf is not near the messenger bag."
+ },
+ "scene0643_00|rel|shelf#3|table|above": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the shelf (the one near the door) above the table?",
+  "gt": "No — the shelf (the one near the door) is not above the table."
+ },
+ "scene0643_00|rel|book#3|keyboard|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the book (the one near the bag) near the keyboard?",
+  "gt": "No — the book (the one near the bag) is not near the keyboard."
+ },
+ "scene0643_00|ret|bag": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the bag.",
+  "gt": "scene0643_00 -> room -> wall#2 -> bag"
+ },
+ "scene0643_00|ret|bookshelf": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the bookshelf against the wall.",
+  "gt": "scene0643_00 -> room -> wall#2 -> bookshelf"
+ },
+ "scene0643_00|ret|box": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the box near the door.",
+  "gt": "scene0643_00 -> room -> door -> box"
+ },
+ "scene0643_00|ret|doorframe": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the doorframe.",
+  "gt": "scene0643_00 -> room -> door -> doorframe"
+ },
+ "scene0643_00|ret|keyboard": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the keyboard against the wall.",
+  "gt": "scene0643_00 -> room -> wall#4 -> keyboard"
+ },
+ "scene0643_00|ret|monitor#2": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the monitor near the book.",
+  "gt": "scene0643_00 -> room -> wall#2 -> monitor#2"
+ },
+ "scene0643_00|ret|telephone": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the telephone near the book.",
+  "gt": "scene0643_00 -> room -> wall#4 -> telephone"
+ },
+ "scene0643_00|ret|whiteboard": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the whiteboard near the desk.",
+  "gt": "scene0643_00 -> room -> wall#3 -> whiteboard"
+ },
+ "scene0643_00|desc|bag": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the bag?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#2 (0.31 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0643_00|desc|book#1": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the book?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#4 (0.43 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0643_00|desc|book#2": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the book?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#4 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0643_00|desc|book#3": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the book?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#2 (0.34 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0643_00|desc|bookshelf": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the bookshelf?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#2 (0.0 m)']",
+  "color": [
+   "white"
+  ]
+ },
+ "scene0643_00|desc|box": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the box?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: door (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0643_00|desc|chair#1": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the chair?",
+  "gt": "color=[] loc=['nearest anchor: wall#6 (0.38 m)']",
+  "color": [
+   "blue"
+  ]
+ },
+ "scene0643_00|desc|chair#2": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the chair?",
+  "gt": "color=[] loc=['nearest anchor: door (0.07 m)']",
+  "color": [
+   "gray"
+  ]
+ },
+ "scene0643_00|desc|chair#3": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the chair?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#2 (0.17 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0643_00|desc|chair#4": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the chair?",
+  "gt": "color=[] loc=['nearest anchor: wall#2 (0.31 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0643_00|desc|chair#5": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the chair?",
+  "gt": "color=[] loc=['nearest anchor: wall#2 (0.41 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0643_00|desc|desk#1": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the desk?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#2 (0.0 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0643_00|desc|desk#2": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the desk?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#3 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0643_00|desc|desk#3": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the desk?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#2 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0643_00|desc|desk#4": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the desk?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#4 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ }
+}

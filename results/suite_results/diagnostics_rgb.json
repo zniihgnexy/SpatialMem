@@ -1,0 +1,226 @@
+{
+ "memory": "RGB video",
+ "n_retrieval": 471,
+ "registration": {
+  "scene0207_02": {
+   "n_pairs": 8,
+   "n_inliers": 4,
+   "source": "pairs+refit",
+   "scale": 1.258,
+   "yaw_deg": 120.7,
+   "median_residual_m": 1.115
+  },
+  "scene0645_00": {
+   "n_pairs": 8,
+   "n_inliers": 5,
+   "source": "obb+refit",
+   "scale": 1.1262,
+   "yaw_deg": 173.1,
+   "median_residual_m": 0.408
+  },
+  "scene0591_01": {
+   "n_pairs": 3,
+   "n_inliers": 2,
+   "source": "pairs",
+   "scale": 1.3667,
+   "yaw_deg": 83.5,
+   "median_residual_m": 0.43
+  },
+  "scene0608_00": {
+   "n_pairs": 4,
+   "n_inliers": 3,
+   "source": "pairs+refit",
+   "scale": 1.0895,
+   "yaw_deg": -150.4,
+   "median_residual_m": 0.27
+  },
+  "scene0643_00": {
+   "n_pairs": 5,
+   "n_inliers": 2,
+   "source": "pairs",
+   "scale": 1.0045,
+   "yaw_deg": 150.5,
+   "median_residual_m": 2.136
+  },
+  "scene0697_01": {
+   "n_pairs": 2,
+   "n_inliers": 2,
+   "source": "pairs",
+   "scale": 0.9229,
+   "yaw_deg": -73.4,
+   "median_residual_m": 0.44
+  },
+  "scene0353_00": {
+   "n_pairs": 5,
+   "n_inliers": 2,
+   "source": "pairs",
+   "scale": 1.0611,
+   "yaw_deg": -80.0,
+   "median_residual_m": 1.885
+  },
+  "scene0580_01": {
+   "n_pairs": 7,
+   "n_inliers": 5,
+   "source": "pairs+refit",
+   "scale": 1.1218,
+   "yaw_deg": 100.7,
+   "median_residual_m": 0.425
+  },
+  "scene0653_00": {
+   "n_pairs": 1,
+   "n_inliers": 1,
+   "source": "obb",
+   "scale": 1.1447,
+   "yaw_deg": 180.0,
+   "median_residual_m": 0.598
+  },
+  "scene0426_00": {
+   "n_pairs": 5,
+   "n_inliers": 3,
+   "source": "pairs+refit",
+   "scale": 0.847,
+   "yaw_deg": 21.2,
+   "median_residual_m": 0.152
+  },
+  "scene0593_00": {
+   "n_pairs": 2,
+   "n_inliers": 2,
+   "source": "pairs",
+   "scale": 1.3438,
+   "yaw_deg": -65.7,
+   "median_residual_m": 0.082
+  },
+  "scene0231_00": {
+   "n_pairs": 2,
+   "n_inliers": 0,
+   "source": "obb",
+   "scale": 1.0417,
+   "yaw_deg": 0.0,
+   "median_residual_m": 5.139
+  }
+ },
+ "ablation": {
+  "full": {
+   "sr05": [
+    0.1762208067940552,
+    0.14437367303609341,
+    0.21443736730360935,
+    471
+   ],
+   "sr10": [
+    0.2356687898089172,
+    0.20169851380042464,
+    0.2760084925690021,
+    471
+   ],
+   "parent": [
+    0.14861995753715498,
+    0.11889596602972399,
+    0.18259023354564755,
+    471
+   ]
+  },
+  "no_walls": {
+   "sr05": [
+    0.1762208067940552,
+    0.14437367303609341,
+    0.21443736730360935,
+    471
+   ],
+   "sr10": [
+    0.2356687898089172,
+    0.20169851380042464,
+    0.2760084925690021,
+    471
+   ],
+   "parent": [
+    0.01910828025477707,
+    0.008492569002123142,
+    0.03184713375796178,
+    471
+   ]
+  },
+  "flat": {
+   "sr05": [
+    0.1762208067940552,
+    0.14437367303609341,
+    0.21443736730360935,
+    471
+   ],
+   "sr10": [
+    0.2356687898089172,
+    0.20169851380042464,
+    0.2760084925690021,
+    471
+   ],
+   "parent": [
+    0.0,
+    0.0,
+    0.0,
+    471
+   ]
+  }
+ },
+ "per_scene": {
+  "scene0207_02": {
+   "n": 33,
+   "sr05": 0.121,
+   "median_dist_m": 3.063
+  },
+  "scene0645_00": {
+   "n": 31,
+   "sr05": 0.29,
+   "median_dist_m": 2.88
+  },
+  "scene0591_01": {
+   "n": 30,
+   "sr05": 0.2,
+   "median_dist_m": 1.406
+  },
+  "scene0608_00": {
+   "n": 33,
+   "sr05": 0.061,
+   "median_dist_m": 2.892
+  },
+  "scene0643_00": {
+   "n": 40,
+   "sr05": 0.15,
+   "median_dist_m": 2.163
+  },
+  "scene0697_01": {
+   "n": 26,
+   "sr05": 0.154,
+   "median_dist_m": 1.93
+  },
+  "scene0353_00": {
+   "n": 34,
+   "sr05": 0.206,
+   "median_dist_m": 1.786
+  },
+  "scene0580_01": {
+   "n": 33,
+   "sr05": 0.273,
+   "median_dist_m": 1.594
+  },
+  "scene0653_00": {
+   "n": 30,
+   "sr05": 0.4,
+   "median_dist_m": 1.304
+  },
+  "scene0426_00": {
+   "n": 27,
+   "sr05": 0.481,
+   "median_dist_m": 0.731
+  },
+  "scene0593_00": {
+   "n": 39,
+   "sr05": 0.282,
+   "median_dist_m": 1.907
+  },
+  "scene0231_00": {
+   "n": 36,
+   "sr05": 0.0,
+   "median_dist_m": 4.191
+  }
+ }
+}

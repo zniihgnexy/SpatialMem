@@ -1,0 +1,58 @@
+{
+ "Q1 shortest": {
+  "n_scenes": 71,
+  "duration_range_s": [
+   21.7,
+   56.5
+  ],
+  "overall": 31.18,
+  "ci": [
+   27.06,
+   35.87
+  ],
+  "entity_resolved": 0.574,
+  "n_questions": 798
+ },
+ "Q2": {
+  "n_scenes": 71,
+  "duration_range_s": [
+   56.6,
+   80.8
+  ],
+  "overall": 35.93,
+  "ci": [
+   32.9,
+   38.91
+  ],
+  "entity_resolved": 0.614,
+  "n_questions": 1035
+ },
+ "Q3": {
+  "n_scenes": 71,
+  "duration_range_s": [
+   81.6,
+   120.2
+  ],
+  "overall": 38.15,
+  "ci": [
+   35.29,
+   41.01
+  ],
+  "entity_resolved": 0.588,
+  "n_questions": 1235
+ },
+ "Q4 longest": {
+  "n_scenes": 74,
+  "duration_range_s": [
+   120.2,
+   433.7
+  ],
+  "overall": 40.35,
+  "ci": [
+   37.85,
+   42.83
+  ],
+  "entity_resolved": 0.523,
+  "n_questions": 2059
+ }
+}

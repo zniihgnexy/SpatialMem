@@ -1,0 +1,764 @@
+[
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "backpack#1",
+  "label": "backpack",
+  "color_gt": [
+   "black"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: door#1 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    1.3138,
+    -0.6106,
+    0.1781
+   ],
+   "size": [
+    0.4026,
+    0.418,
+    0.4009
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 8,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    8
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "backpack#2",
+  "label": "backpack",
+  "color_gt": [
+   "black"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#1 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    -0.7095,
+    -1.3298,
+    0.4107
+   ],
+   "size": [
+    0.3694,
+    0.3816,
+    0.3398
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 16,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    16
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "bed",
+  "label": "bed",
+  "color_gt": [],
+  "attribute": null,
+  "needs_human_label": true,
+  "loc_gt": [
+   "nearest anchor: wall#1 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    0.4626,
+    -0.4363,
+    0.4042
+   ],
+   "size": [
+    1.5468,
+    2.2477,
+    1.005
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 0,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    0
+   ]
+  }
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "bookshelf",
+  "label": "bookshelf",
+  "color_gt": [
+   "brown"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#2 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    -1.0022,
+    1.061,
+    0.8345
+   ],
+   "size": [
+    0.4456,
+    0.6502,
+    2.0184
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 2,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    2
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "cabinet",
+  "label": "cabinet",
+  "color_gt": [
+   "brown"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#3 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    0.1415,
+    1.1594,
+    0.3997
+   ],
+   "size": [
+    1.5506,
+    0.5418,
+    1.0446
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 4,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    4
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "ceiling_fan",
+  "label": "ceiling fan",
+  "color_gt": [
+   "white"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "nearest anchor: wall#2 (0.59 m)"
+  ],
+  "box": {
+   "center": [
+    0.1284,
+    -0.2549,
+    2.4021
+   ],
+   "size": [
+    1.2034,
+    1.0675,
+    0.2714
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": false,
+  "objectId": 10,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    10
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "chair",
+  "label": "chair",
+  "color_gt": [
+   "brown"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#1 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    -0.7325,
+    -1.2045,
+    0.212
+   ],
+   "size": [
+    0.6316,
+    0.6695,
+    0.862
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 5,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    5
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "curtain",
+  "label": "curtain",
+  "color_gt": [
+   "white"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#2 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    -1.0083,
+    -0.3637,
+    0.7688
+   ],
+   "size": [
+    0.6743,
+    2.0567,
+    2.0431
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 3,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    3
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "hat",
+  "label": "hat",
+  "color_gt": [
+   "white"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#3 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    -0.4636,
+    1.289,
+    0.8114
+   ],
+   "size": [
+    0.2347,
+    0.2047,
+    0.1714
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 20,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    20
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "jar",
+  "label": "jar",
+  "color_gt": [
+   "orange"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#3 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    -0.5013,
+    1.0404,
+    0.8298
+   ],
+   "size": [
+    0.158,
+    0.1922,
+    0.2188
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": false,
+  "objectId": 21,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    21
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "lamp",
+  "label": "lamp",
+  "color_gt": [
+   "red"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#1 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    1.341,
+    -1.242,
+    0.8917
+   ],
+   "size": [
+    0.5698,
+    0.536,
+    0.8127
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 7,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    7
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "mirror",
+  "label": "mirror",
+  "color_gt": [
+   "brown"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#3 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    0.0918,
+    1.3405,
+    1.2729
+   ],
+   "size": [
+    0.9522,
+    0.2429,
+    1.1033
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 22,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    22
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "nightstand",
+  "label": "nightstand",
+  "color_gt": [
+   "brown"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#1 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    1.3834,
+    -1.2134,
+    0.2635
+   ],
+   "size": [
+    0.5542,
+    0.5584,
+    0.6006
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 1,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    1
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "paper_bag",
+  "label": "paper bag",
+  "color_gt": [
+   "black"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#3 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    1.0077,
+    1.3024,
+    0.3657
+   ],
+   "size": [
+    0.4229,
+    0.2729,
+    0.704
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 23,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    23
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "pillow#1",
+  "label": "pillow",
+  "color_gt": [
+   "gray"
+  ],
+  "attribute": null,
+  "needs_human_label": false,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#1 (0.06 m)"
+  ],
+  "box": {
+   "center": [
+    0.7233,
+    -1.1355,
+    0.5331
+   ],
+   "size": [
+    0.6894,
+    0.4928,
+    0.1535
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 12,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    12
+   ]
+  },
+  "color_source": "human_audit"
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "pillow#2",
+  "label": "pillow",
+  "color_gt": [],
+  "attribute": null,
+  "needs_human_label": true,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#1 (0.09 m)"
+  ],
+  "box": {
+   "center": [
+    0.1044,
+    -1.1167,
+    0.4757
+   ],
+   "size": [
+    0.7273,
+    0.4695,
+    0.1737
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 13,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    13
+   ]
+  }
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "shoes",
+  "label": "shoes",
+  "color_gt": [],
+  "attribute": null,
+  "needs_human_label": true,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: door#1 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    1.5966,
+    -0.6685,
+    0.057
+   ],
+   "size": [
+    0.2389,
+    0.3014,
+    0.0982
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 27,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    27
+   ]
+  }
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "table",
+  "label": "table",
+  "color_gt": [],
+  "attribute": null,
+  "needs_human_label": true,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: window (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    -0.789,
+    -0.4635,
+    0.1102
+   ],
+   "size": [
+    0.4484,
+    0.5308,
+    0.6496
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 17,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    17
+   ]
+  }
+ },
+ {
+  "task": "description",
+  "scene": "scene0580_01",
+  "object": "trash_can",
+  "label": "trash can",
+  "color_gt": [],
+  "attribute": null,
+  "needs_human_label": true,
+  "loc_gt": [
+   "against the wall",
+   "nearest anchor: wall#3 (0.0 m)"
+  ],
+  "box": {
+   "center": [
+    -0.7029,
+    1.2738,
+    0.0278
+   ],
+   "size": [
+    0.2969,
+    0.2263,
+    0.2312
+   ]
+  },
+  "summary_excerpt": null,
+  "summary_file": null,
+  "needs_verify": true,
+  "answerable_scannet200": true,
+  "objectId": 19,
+  "source": "scannet_official",
+  "provenance": {
+   "aggregation": "scene0580_01.aggregation.json",
+   "box_source": "scannet_val_gt_box.json[scannet/scene0580_01] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+   "objectIds": [
+    19
+   ]
+  }
+ }
+]

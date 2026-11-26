@@ -1,0 +1,24 @@
+{
+ "scene": "scene0231_00",
+ "coverage": {
+  "n_cg_objects": 134,
+  "n_gt_instances": 86
+ },
+ "relation": {
+  "n": 100,
+  "acc": 0.6,
+  "acc_pos": 0.3,
+  "acc_neg": 0.9,
+  "both_matched_rate": 1.0,
+  "acc_when_matched": 0.6
+ },
+ "retrieval": {
+  "n": 100,
+  "sr_obj": 0.36,
+  "match_rate": 1.0,
+  "mean_dist_when_matched_m": 1.862,
+  "median_dist_when_matched_m": 1.725,
+  "acc_parent": 0.0,
+  "parent_room_rate": 0.91
+ }
+}

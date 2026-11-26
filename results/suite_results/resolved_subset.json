@@ -1,0 +1,74 @@
+{
+ "object_abs_distance": {
+  "resolved": [
+   25.13833992094862,
+   20.830039525691696,
+   29.328063241106722,
+   253
+  ],
+  "unresolved": [
+   28.554216867469872,
+   25.645438898450934,
+   31.342512908778,
+   581
+  ],
+  "share_resolved": 0.303,
+  "handlers": {
+   "absdist_geom": 834
+  }
+ },
+ "object_size_estimation": {
+  "resolved": [
+   52.295805739514364,
+   48.896247240618116,
+   55.87196467991175,
+   453
+  ],
+  "unresolved": [
+   51.90763052208841,
+   48.534136546184804,
+   55.46184738955826,
+   498
+  ],
+  "share_resolved": 0.476,
+  "handlers": {
+   "size_geom": 951
+  }
+ },
+ "room_size_estimation": {
+  "resolved": [
+   41.3937282229965,
+   37.35191637630664,
+   45.33101045296164,
+   287
+  ],
+  "unresolved": [
+   NaN,
+   NaN,
+   NaN,
+   0
+  ],
+  "share_resolved": 1.0,
+  "handlers": {
+   "room_size": 287
+  }
+ },
+ "object_counting": {
+  "resolved": [
+   33.66906474820136,
+   29.999999999999936,
+   37.67386091127093,
+   417
+  ],
+  "unresolved": [
+   0.0,
+   0.0,
+   0.0,
+   148
+  ],
+  "share_resolved": 0.738,
+  "handlers": {
+   "count_geom": 565
+  }
+ }
+}

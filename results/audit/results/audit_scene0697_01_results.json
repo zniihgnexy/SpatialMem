@@ -1,0 +1,254 @@
+{
+ "scene0697_01|rel|mattress|pillow#1|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the mattress near the pillow (the one near the dollhouse)?",
+  "gt": "Yes — the mattress is near the pillow (the one near the dollhouse)."
+ },
+ "scene0697_01|rel|nightstand#2|tissue_box|above": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the nightstand (the one near the storage bin) above the tissue box?",
+  "gt": "No — the nightstand (the one near the storage bin) is not above the tissue box."
+ },
+ "scene0697_01|rel|mattress|pillow#1|above": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the mattress above the pillow (the one near the dollhouse)?",
+  "gt": "No — the mattress is not above the pillow (the one near the dollhouse)."
+ },
+ "scene0697_01|rel|books|mirror|on": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the books on the mirror?",
+  "gt": "No — the books is not on the mirror."
+ },
+ "scene0697_01|rel|mattress|window#2|above": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the mattress above the window (the one near the blinds)?",
+  "gt": "No — the mattress is not above the window (the one near the blinds)."
+ },
+ "scene0697_01|rel|books|trash_can|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the books near the trash can?",
+  "gt": "Yes — the books is near the trash can."
+ },
+ "scene0697_01|rel|lamp|nightstand#1|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the lamp near the nightstand (the one near the dollhouse)?",
+  "gt": "Yes — the lamp is near the nightstand (the one near the dollhouse)."
+ },
+ "scene0697_01|rel|closet|storage_bin|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the closet near the storage bin?",
+  "gt": "Yes — the closet is near the storage bin."
+ },
+ "scene0697_01|rel|nightstand#1|pillow#1|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the nightstand (the one near the dollhouse) near the pillow (the one near the dollhouse)?",
+  "gt": "Yes — the nightstand (the one near the dollhouse) is near the pillow (the one near the dollhouse)."
+ },
+ "scene0697_01|rel|book|trash_can|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the book near the trash can?",
+  "gt": "Yes — the book is near the trash can."
+ },
+ "scene0697_01|rel|closet|storage_bin|on": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the closet on the storage bin?",
+  "gt": "No — the closet is not on the storage bin."
+ },
+ "scene0697_01|ret|blinds": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the blinds near the dollhouse.",
+  "gt": "scene0697_01 -> room -> wall#1 -> blinds"
+ },
+ "scene0697_01|ret|book": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the book against the wall.",
+  "gt": "scene0697_01 -> room -> wall#7 -> book"
+ },
+ "scene0697_01|ret|books": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the books.",
+  "gt": "scene0697_01 -> room -> wall#7 -> books"
+ },
+ "scene0697_01|ret|dollhouse": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the dollhouse against the wall.",
+  "gt": "scene0697_01 -> room -> wall#1 -> dollhouse"
+ },
+ "scene0697_01|ret|mattress": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the mattress.",
+  "gt": "scene0697_01 -> room -> window#1 -> mattress"
+ },
+ "scene0697_01|ret|mirror": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the mirror near the book.",
+  "gt": "scene0697_01 -> room -> wall#7 -> mirror"
+ },
+ "scene0697_01|ret|picture": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the picture against the wall.",
+  "gt": "scene0697_01 -> room -> wall#6 -> picture"
+ },
+ "scene0697_01|ret|tissue_box": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the tissue box against the wall.",
+  "gt": "scene0697_01 -> room -> wall#1 -> tissue_box"
+ },
+ "scene0697_01|desc|bed": {
+  "verdict": "skip",
+  "corr": "no projectable frame",
+  "query": "What color is the bed?",
+  "gt": "color=[] loc=['nearest anchor: wall#1 (0.0 m)']",
+  "color": []
+ },
+ "scene0697_01|desc|blinds": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the blinds?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "gray"
+  ]
+ },
+ "scene0697_01|desc|book": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the book?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#7 (0.08 m)']",
+  "color": [
+   "pink"
+  ]
+ },
+ "scene0697_01|desc|books": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the books?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#7 (0.08 m)']",
+  "color": [
+   "purple"
+  ]
+ },
+ "scene0697_01|desc|closet": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the closet?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#2 (0.0 m)']",
+  "color": [
+   "white"
+  ]
+ },
+ "scene0697_01|desc|dollhouse": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the dollhouse?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "pink",
+   "purple",
+   "blue",
+   "white"
+  ]
+ },
+ "scene0697_01|desc|dresser#1": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the dresser?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#6 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0697_01|desc|dresser#2": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the dresser?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#5 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0697_01|desc|lamp": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the lamp?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.03 m)']",
+  "color": [
+   "beige",
+   "white"
+  ]
+ },
+ "scene0697_01|desc|mattress": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the mattress?",
+  "gt": "color=[] loc=['nearest anchor: window#1 (0.0 m)']",
+  "color": [
+   "white"
+  ]
+ },
+ "scene0697_01|desc|mirror": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the mirror?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#7 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0697_01|desc|nightstand#1": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the nightstand?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0697_01|desc|nightstand#2": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the nightstand?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0697_01|desc|picture": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the picture?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#6 (0.0 m)']",
+  "color": [
+   "white",
+   "black"
+  ]
+ },
+ "scene0697_01|desc|pillow#1": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the pillow?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.24 m)']",
+  "color": [
+   "gray"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+[submodule "third_party/vggt"]
+	path = third_party/vggt
+	url = https://github.com/facebookresearch/vggt.git
+	shallow = true
+[submodule "third_party/SpatialLM"]
+	path = third_party/SpatialLM
+	url = https://github.com/manycore-research/SpatialLM.git
+	shallow = true
+[submodule "third_party/GroundingDINO"]
+	path = third_party/GroundingDINO
+	url = https://github.com/IDEA-Research/GroundingDINO.git
+	shallow = true
+[submodule "third_party/describe_anything"]
+	path = third_party/describe_anything
+	url = https://github.com/NVlabs/describe-anything.git
+	shallow = true
+[submodule "third_party/LLaVA-NeXT"]
+	path = third_party/LLaVA-NeXT
+	url = https://github.com/LLaVA-VL/LLaVA-NeXT.git
+	shallow = true
+[submodule "third_party/3D-Mem"]
+	path = third_party/3D-Mem
+	url = https://github.com/UMass-Embodied-AGI/3D-Mem.git
+	shallow = true
+[submodule "third_party/SLAM3R"]
+	path = third_party/SLAM3R
+	url = https://github.com/PKU-VCL-3DV/SLAM3R.git
+	shallow = true
+[submodule "third_party/StreamVGGT"]
+	path = third_party/StreamVGGT
+	url = https://github.com/wzzheng/StreamVGGT.git
+	shallow = true

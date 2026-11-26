@@ -1,0 +1,293 @@
+{
+ "scene0608_00|rel|plant#2|tv|above": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the plant (the one near the tv stand) above the tv?",
+  "gt": "No — the plant (the one near the tv stand) is not above the tv."
+ },
+ "scene0608_00|rel|keyboard_piano|tv_stand|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the keyboard piano near the tv stand?",
+  "gt": "No — the keyboard piano is not near the tv stand."
+ },
+ "scene0608_00|rel|bike_lock|curtain|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the bike lock near the curtain?",
+  "gt": "No — the bike lock is not near the curtain."
+ },
+ "scene0608_00|rel|beanbag_chair|guitar|above": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the beanbag chair above the guitar?",
+  "gt": "No — the beanbag chair is not above the guitar."
+ },
+ "scene0608_00|rel|lamp|sofa_chair#2|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the lamp near the sofa chair (the one near the ottoman)?",
+  "gt": "Yes — the lamp is near the sofa chair (the one near the ottoman)."
+ },
+ "scene0608_00|rel|tv|tv_stand|on": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the tv on the tv stand?",
+  "gt": "Yes — the tv is on the tv stand."
+ },
+ "scene0608_00|rel|coffee_table|guitar|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the coffee table near the guitar?",
+  "gt": "Yes — the coffee table is near the guitar."
+ },
+ "scene0608_00|rel|plant#2|tv_stand|above": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the plant (the one near the tv stand) above the tv stand?",
+  "gt": "Yes — the plant (the one near the tv stand) is above the tv stand."
+ },
+ "scene0608_00|rel|banner|clock|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the banner near the clock?",
+  "gt": "No — the banner is not near the clock."
+ },
+ "scene0608_00|rel|bike_lock|lamp|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the bike lock near the lamp?",
+  "gt": "No — the bike lock is not near the lamp."
+ },
+ "scene0608_00|rel|tv|tv_stand|above": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the tv above the tv stand?",
+  "gt": "No — the tv is not above the tv stand."
+ },
+ "scene0608_00|rel|end_table|lamp|below": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the end table below the lamp?",
+  "gt": "Yes — the end table is below the lamp."
+ },
+ "scene0608_00|rel|keyboard_piano|recliner_chair|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the keyboard piano near the recliner chair?",
+  "gt": "Yes — the keyboard piano is near the recliner chair."
+ },
+ "scene0608_00|rel|tv|tv_stand|below": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the tv below the tv stand?",
+  "gt": "No — the tv is not below the tv stand."
+ },
+ "scene0608_00|rel|beanbag_chair|coffee_table|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the beanbag chair near the coffee table?",
+  "gt": "Yes — the beanbag chair is near the coffee table."
+ },
+ "scene0608_00|rel|beanbag_chair|curtain|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the beanbag chair near the curtain?",
+  "gt": "Yes — the beanbag chair is near the curtain."
+ },
+ "scene0608_00|rel|plant#2|tv_stand|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the plant (the one near the tv stand) near the tv stand?",
+  "gt": "Yes — the plant (the one near the tv stand) is near the tv stand."
+ },
+ "scene0608_00|ret|banner": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the banner against the wall.",
+  "gt": "scene0608_00 -> room -> wall#1 -> banner"
+ },
+ "scene0608_00|ret|bike_lock": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the bike lock near the beanbag chair.",
+  "gt": "scene0608_00 -> room -> wall#2 -> bike_lock"
+ },
+ "scene0608_00|ret|clock": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the clock against the wall.",
+  "gt": "scene0608_00 -> room -> wall#1 -> clock"
+ },
+ "scene0608_00|ret|couch": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the couch.",
+  "gt": "scene0608_00 -> room -> wall#3 -> couch"
+ },
+ "scene0608_00|ret|end_table": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the end table against the wall.",
+  "gt": "scene0608_00 -> room -> wall#2 -> end_table"
+ },
+ "scene0608_00|ret|keyboard_piano": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the keyboard piano.",
+  "gt": "scene0608_00 -> room -> wall#1 -> keyboard_piano"
+ },
+ "scene0608_00|ret|lamp": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the lamp.",
+  "gt": "scene0608_00 -> room -> wall#2 -> lamp"
+ },
+ "scene0608_00|ret|plant#2": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the plant near the tv stand.",
+  "gt": "scene0608_00 -> room -> wall#1 -> plant#2"
+ },
+ "scene0608_00|ret|plant#3": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the plant near the clock.",
+  "gt": "scene0608_00 -> room -> wall#1 -> plant#3"
+ },
+ "scene0608_00|desc|banner": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the banner?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "white",
+   "blue",
+   "green"
+  ]
+ },
+ "scene0608_00|desc|beanbag_chair": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the beanbag chair?",
+  "gt": "color=[] loc=['nearest anchor: wall#1 (0.37 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0608_00|desc|bike_lock": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the bike lock?",
+  "gt": "color=[] loc=['nearest anchor: wall#2 (1.36 m)']",
+  "color": [
+   "red"
+  ]
+ },
+ "scene0608_00|desc|clock": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the clock?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0608_00|desc|coffee_table": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the coffee table?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0608_00|desc|couch": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the couch?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#3 (0.0 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0608_00|desc|curtain": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the curtain?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "beige"
+  ]
+ },
+ "scene0608_00|desc|end_table": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the end table?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#2 (0.0 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0608_00|desc|guitar": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the guitar?",
+  "gt": "color=[] loc=['nearest anchor: wall#1 (0.46 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0608_00|desc|keyboard_piano": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the keyboard piano?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0608_00|desc|lamp": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the lamp?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#2 (0.0 m)']",
+  "color": [
+   "white"
+  ]
+ },
+ "scene0608_00|desc|ottoman#1": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the ottoman?",
+  "gt": "color=[] loc=['nearest anchor: wall#3 (0.68 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0608_00|desc|ottoman#2": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the ottoman?",
+  "gt": "color=[] loc=['nearest anchor: wall#2 (1.17 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0608_00|desc|picture#1": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the picture?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#3 (0.0 m)']",
+  "color": [
+   "green"
+  ]
+ },
+ "scene0608_00|desc|picture#10": {
+  "verdict": "skip",
+  "corr": "no projectable frame",
+  "query": "What color is the picture?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#2 (0.0 m)']",
+  "color": []
+ }
+}

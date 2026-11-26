@@ -1,0 +1,74 @@
+{
+ "n_records": 953,
+ "n_scored": 953,
+ "n_unparsed": 0,
+ "overall": 62.01,
+ "overall_ci": [
+  59.65,
+  64.27
+ ],
+ "by_category": {
+  "object recognition": {
+   "n": 137,
+   "score": 62.59,
+   "ci": [
+    56.2,
+    69.34
+   ]
+  },
+  "attribute recognition": {
+   "n": 146,
+   "score": 68.32,
+   "ci": [
+    61.64,
+    74.66
+   ]
+  },
+  "object state recognition": {
+   "n": 142,
+   "score": 74.3,
+   "ci": [
+    67.78,
+    80.28
+   ]
+  },
+  "object localization": {
+   "n": 141,
+   "score": 48.05,
+   "ci": [
+    43.44,
+    53.01
+   ]
+  },
+  "spatial understanding": {
+   "n": 134,
+   "score": 55.41,
+   "ci": [
+    49.25,
+    61.57
+   ]
+  },
+  "functional reasoning": {
+   "n": 128,
+   "score": 66.99,
+   "ci": [
+    62.3,
+    72.07
+   ]
+  },
+  "world knowledge": {
+   "n": 125,
+   "score": 57.8,
+   "ci": [
+    52.0,
+    64.0
+   ]
+  }
+ },
+ "macro_over_categories": 61.92,
+ "judge": "openai/gpt-4o",
+ "predictions": "openeqa_ours_evidence_k8_notext.jsonl",
+ "variant": "evidence_k8_notext",
+ "answer_model": "openai/gpt-4o",
+ "n_scenes": 79
+}

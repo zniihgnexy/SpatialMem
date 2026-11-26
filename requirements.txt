@@ -1,0 +1,9 @@
+# Dependencies of the benchmark and analysis scripts (CPU only).
+# The construction pipeline needs the GPU stack described in docs/INSTALL.md.
+# open3d 0.18 has wheels for Python 3.8-3.11 and requires numpy < 2.
+numpy>=1.26,<2
+scipy
+requests
+pillow
+opencv-python
+open3d==0.18.0

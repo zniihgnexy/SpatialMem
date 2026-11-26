@@ -1,0 +1,195 @@
+{
+ "scene0593_00|rel|box|window#2|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the box near the window (the one near the box)?",
+  "gt": "Yes — the box is near the window (the one near the box)."
+ },
+ "scene0593_00|rel|box|window#2|above": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the box above the window (the one near the box)?",
+  "gt": "No — the box is not above the window (the one near the box)."
+ },
+ "scene0593_00|rel|fan|printer|on": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the fan on the printer?",
+  "gt": "No — the fan is not on the printer."
+ },
+ "scene0593_00|rel|doorframe|door|near": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the doorframe near the door?",
+  "gt": "Yes — the doorframe is near the door."
+ },
+ "scene0593_00|rel|box|trash_can#1|above": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Is the box above the trash can (the one near the box)?",
+  "gt": "No — the box is not above the trash can (the one near the box)."
+ },
+ "scene0593_00|ret|box": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the box against the wall.",
+  "gt": "scene0593_00 -> room -> wall#3 -> box"
+ },
+ "scene0593_00|ret|bulletin_board": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the bulletin board near the table.",
+  "gt": "scene0593_00 -> room -> wall#6 -> bulletin_board"
+ },
+ "scene0593_00|ret|printer": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the printer near the cabinet.",
+  "gt": "scene0593_00 -> room -> wall#8 -> printer"
+ },
+ "scene0593_00|ret|table": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the table against the wall.",
+  "gt": "scene0593_00 -> room -> wall#6 -> table"
+ },
+ "scene0593_00|ret|trash_can#2": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "Find the trash can near the paper cutter.",
+  "gt": "scene0593_00 -> room -> wall#1 -> trash_can#2"
+ },
+ "scene0593_00|desc|backpack": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the backpack?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#7 (0.05 m)']",
+  "color": [
+   "black"
+  ]
+ },
+ "scene0593_00|desc|box": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the box?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#3 (0.0 m)']",
+  "color": [
+   "white"
+  ]
+ },
+ "scene0593_00|desc|bulletin_board": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the bulletin board?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#6 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0593_00|desc|cabinet#1": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the cabinet?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "gray"
+  ]
+ },
+ "scene0593_00|desc|cabinet#2": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the cabinet?",
+  "gt": "color=[] loc=['nearest anchor: wall#6 (0.0 m)']",
+  "color": [
+   "green"
+  ]
+ },
+ "scene0593_00|desc|cabinet#3": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the cabinet?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#3 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0593_00|desc|cabinet#4": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the cabinet?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#1 (0.0 m)']",
+  "color": [
+   "green"
+  ]
+ },
+ "scene0593_00|desc|copier": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the copier?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#6 (0.06 m)']",
+  "color": [
+   "white"
+  ]
+ },
+ "scene0593_00|desc|couch": {
+  "verdict": "skip",
+  "corr": "no projectable frame",
+  "query": "What color is the couch?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#7 (0.0 m)']",
+  "color": []
+ },
+ "scene0593_00|desc|doorframe": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the doorframe?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: door (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0593_00|desc|fan": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the fan?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#11 (0.0 m)']",
+  "color": [
+   "white"
+  ]
+ },
+ "scene0593_00|desc|mailbox": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the mailbox?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#9 (0.0 m)']",
+  "color": [
+   "white"
+  ]
+ },
+ "scene0593_00|desc|mailboxes": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the mailboxes?",
+  "gt": "color=[] loc=['nearest anchor: wall#6 (0.0 m)']",
+  "color": [
+   "green"
+  ]
+ },
+ "scene0593_00|desc|paper_cutter": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the paper cutter?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#3 (0.0 m)']",
+  "color": [
+   "brown"
+  ]
+ },
+ "scene0593_00|desc|printer": {
+  "verdict": "ok",
+  "corr": "",
+  "query": "What color is the printer?",
+  "gt": "color=[] loc=['against the wall', 'nearest anchor: wall#8 (0.01 m)']",
+  "color": [
+   "white"
+  ]
+ }
+}

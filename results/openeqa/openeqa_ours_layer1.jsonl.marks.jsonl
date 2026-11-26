@@ -1,0 +1,320 @@
+{"question_id": "a2130e5d-6b76-4a8e-bc8b-c55c9119f7ca", "category": "object recognition", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "90d38f22-8815-4dd2-b1fd-12f177d64404", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "aaa3ce91-bcab-4c1a-90b4-ae0c33d8a268", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "12a6a639-cdc0-474a-a84a-1313a17cb89c", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "eb4ef411-56bf-406f-92ef-9004dd7775f6", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "90cd464d-9184-4772-9130-f931a05fa5e8", "category": "object state recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "c37ae971-9ea0-404d-a2da-a635e8f7ee7d", "category": "functional reasoning", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "7baa5f0f-642c-4cf0-84f7-2f3cff16f251", "category": "functional reasoning", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "49585c58-cc40-48c2-860a-5d58a5a7c048", "category": "world knowledge", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "19015e68-6ff5-485b-a427-517b0074b264", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "f3d503d5-6906-464f-b434-22fd02447f44", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "8cd1c57a-5449-4350-a263-f692dad8533f", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "84833f1f-9c9b-4171-b948-88cfb0a3527a", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "608fdb81-08e3-4fe3-9d32-11ff576721dd", "category": "attribute recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "68d072a5-274f-4348-bf10-ec2143dd2a80", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "28fd88c3-a292-4b88-b443-156d6170eff6", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "e08b042f-b7c4-4578-b5af-3450566fc595", "category": "spatial understanding", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "6d24c042-126a-4068-a812-730c966dce04", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "7722b8d2-c5aa-4419-8124-b0d9a0f83a0c", "category": "object state recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "e76c10c6-79a0-464c-9a1b-2b67cf58a142", "category": "functional reasoning", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "3d38c9f1-64a5-4e19-9715-5c4f4b7a818e", "category": "functional reasoning", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "4051918b-c777-4ea8-b3e3-623e1ab88cbe", "category": "world knowledge", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "c929797a-967c-4159-83af-fa24bbe9c32e", "category": "world knowledge", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "ea47a6d6-7eac-4f00-875b-5526a80c4c24", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "dedb7582-1a78-4c3f-87d4-9a32d48dab5a", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "e9654e06-a447-4999-b7a0-e2fbb08c7ba6", "category": "object recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "fc104110-2148-4d9e-a8d8-d03c790a35fb", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "407a31fe-8dcf-4def-8b99-8118b84b0132", "category": "attribute recognition", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "ac61cf15-2114-4e6f-b187-4c9094a60f70", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "19fb8649-37e1-4215-9eeb-260da276db56", "category": "spatial understanding", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "3b60d924-e584-4328-9259-b38fb590b528", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "ca996036-7fde-4f2e-be26-e7d54bbe027f", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "2652525c-79f2-4dba-a149-b898ca1c273c", "category": "functional reasoning", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "0cf004a7-dab9-4bfe-8018-8e49cfda669d", "category": "functional reasoning", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "be70144d-654f-47ef-b060-554680db7c8a", "category": "world knowledge", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "e1b47f95-7ae0-417f-8f3e-d096feae96f6", "category": "world knowledge", "mark": 4, "judge": "openai/gpt-4o"}
+{"question_id": "a5c95b56-0ac2-472e-a06b-156e612df5e2", "category": "object localization", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "a81fef48-9967-4ca2-a3a8-5a5392c78656", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "d7f763d9-5c61-40c1-ac80-47c79bfb3e6d", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "72140295-4d39-4392-a5dd-8ab22c86d95e", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "eede4405-ab07-40df-9e60-0ce4460da2a4", "category": "attribute recognition", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "5f92e442-8c74-43ea-b84c-37493feb638d", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "1a159113-328a-4f85-876c-3b05f77ea04d", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "9e46f6c7-b820-47fc-b62a-3ca31e21c40a", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "6fa9f3f3-576b-4a6c-8f81-d395ff3db054", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "49a03cab-013f-4fad-b072-1892e5067374", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "056ce5a4-f054-4e72-a4ce-4966fdd79571", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "16414b2b-fe03-4bfe-94b0-ca7714fa4773", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "f50c591a-0bfd-4215-afeb-92d56e7f56e2", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "91e5ff12-cf3d-41af-98aa-046d64790af1", "category": "attribute recognition", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "8d960341-0b09-4505-b4c5-a78149f8344c", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "aefa9d7f-f8ab-4373-8ceb-db1066e62f52", "category": "spatial understanding", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "d83a933e-10fc-478e-8d73-8f7ae266c55f", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "a810284c-2d13-4f9d-9814-eb1b10c6e204", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "e014a9be-7436-4253-99fa-6ff6dcda4444", "category": "functional reasoning", "mark": 4, "judge": "openai/gpt-4o"}
+{"question_id": "df6cc3a9-195b-4a84-92dc-4d4f53c5b6ca", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "548dcc0c-8812-4b08-bba2-9075d176ec0b", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "24081174-8f10-4c45-83b1-11f83c60f46c", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "94951922-fc1a-4c14-898d-0e5d6407de9a", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "e48cb9e2-a686-4833-ae3d-846a0be01921", "category": "object recognition", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "e80efdc3-a589-419f-a59a-9afd824867a2", "category": "attribute recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "ce189a94-cd18-4868-a98b-9576e5db9128", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "f635297a-67d9-4a72-acbe-ff32dbe9fa43", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "bb66d352-b33d-4758-b92c-8c71be7f4a1f", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "2d53c160-e5f8-4615-9563-7899ec137c55", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "a2b9cef4-15a2-489a-b784-10019bd8f75d", "category": "functional reasoning", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "a339748b-a292-48f0-ab32-e1ba945f9611", "category": "functional reasoning", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "46728774-e6bf-4b62-bd67-970e902a6f5b", "category": "world knowledge", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "a0af16f9-2e25-4705-b726-d495b7e654c4", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "e7c6095c-72d3-416f-9f3b-43f59f1aca3a", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "5aac34c1-56b8-4781-a580-0c863ae22987", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "cb31bc51-b9b2-451f-8ce7-05032d84d48c", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "30ac302e-4445-4982-8202-3adbdf8d9682", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "49040c95-b666-4304-b342-30765c75aa74", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "5f567df1-4fb3-43cb-9060-181074da17ca", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "543e3191-296e-4afd-9625-2fe2897cba1c", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "cfc1c54b-cff3-4ce6-b5ec-d75405103682", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "8354e8e6-0752-4ab1-9a1d-ce769c2ece01", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "e4b5ea66-9102-4879-8462-024d1628ffc7", "category": "object state recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "9b0de2f8-11de-4dae-aa28-c4da93f0433e", "category": "functional reasoning", "mark": 4, "judge": "openai/gpt-4o"}
+{"question_id": "0175891c-e182-478d-be8b-de1a10ff8540", "category": "functional reasoning", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "1ab2a08f-2a78-458b-ac66-6939c3bb1330", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "d7aaf35f-60fd-471f-8fee-40cd27e40baf", "category": "world knowledge", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "95d652cc-afe2-426a-81bd-1dcef1e6c90a", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "5b2c40fd-cee0-4a13-a9f1-d1ccf9b46521", "category": "object localization", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "1a3df144-fd64-4b56-8ad3-a2d7965ec6d7", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "117211e7-7172-4445-9126-38d1d5f358b2", "category": "attribute recognition", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "ac9011e4-0040-4f0d-9828-fde9e1c7c029", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "1bb3eae5-36b9-4947-ae30-88de6f0ae85c", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "86b5b84c-c6ba-421b-814c-769fe53cb1c5", "category": "spatial understanding", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "f58e2705-dc78-4a04-ba4b-f89ba7cbc15f", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "b7efc03d-5c92-4a1f-87a8-461d4d97ef4a", "category": "object state recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "da762ec1-2ca2-4ca0-bfb0-20a71fc22b24", "category": "functional reasoning", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "14470554-f8c6-40e8-a301-46329e7a62ea", "category": "functional reasoning", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "0b727ffa-414d-4495-8c75-8e2688c8204f", "category": "world knowledge", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "0bc5df39-0a41-41ea-aebc-bfa733cbae3f", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "baaee8af-461a-43bc-897e-8549dd792c56", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "43ce5442-125d-4272-aa48-17748dde37bc", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "6a28c652-a68a-4716-91e6-578ab1224f8a", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "8f313348-3bfe-4657-a9a6-e64da1a5f921", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "7c4456e4-0209-4638-bea2-11387a050cad", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "71385df3-5afd-4925-b855-15c3ffd87813", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "05aba429-6388-4a1b-ad39-e256e8b237c3", "category": "spatial understanding", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "78302470-73e8-4860-92f2-93c47b428dc3", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "67f96d5b-9087-4a56-80cf-9bdd9122ae1e", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "87ac2b53-0b0a-402d-b5f1-9134391aa84c", "category": "functional reasoning", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "39f540b6-b206-4a9e-9fad-583c449de6c6", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "44ea3c68-4e15-412e-a56b-a75e66791287", "category": "world knowledge", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "83ff1f40-6b46-47a0-980e-bf3e8e09a00a", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "4bf0f902-bb29-42cc-9bab-b57de7847ede", "category": "object localization", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "756b2cd3-c58f-4299-899d-fa5da312d642", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "2ad61ec5-3dd3-4eae-9158-af06871c07e2", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "77414bbe-8e8c-4f99-bbf9-a2fb0476cb72", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "d0c4c586-b8b8-4eee-8abc-9bccbaa03134", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "538e2eb4-b91b-4531-b115-9f4fcff51564", "category": "spatial understanding", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "75aeb6c5-08b4-48a4-a63c-c24348c9e9b5", "category": "spatial understanding", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "15c521f1-4798-498b-aaf5-41bc67b92e89", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "eef418be-0d01-439c-a9e3-e282c5dd137a", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "338713a1-c9a4-4ebc-b387-61409670d51a", "category": "functional reasoning", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "ac489e30-5954-40f2-9c6d-625a04cb0103", "category": "functional reasoning", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "b7e4763f-1d21-4565-9ff9-82af0bd250fa", "category": "world knowledge", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "fd5f875a-c63c-4042-af45-32aa5a5bc450", "category": "world knowledge", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "ec1538a5-f35a-4e2d-a454-88cd9d3746b1", "category": "object localization", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "1b675207-bc40-4620-bd9f-926c45741f55", "category": "object localization", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "da31a414-1a7e-408f-85a1-68d45f7b6997", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "fe0b868e-92e3-484f-aa8b-550e732519a8", "category": "attribute recognition", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "953dbacd-8afe-4f33-983f-815c0c752c54", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "b2c61fb2-be00-4f70-8880-17d028f0d1d3", "category": "spatial understanding", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "72553b2f-45e5-44f6-99ba-80e104c6de28", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "7185fe27-149d-4283-88ad-3653214367b9", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "982536c8-1bb0-444c-ac9a-14f63317f4b7", "category": "functional reasoning", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "b88abf34-0446-480a-9c39-0a7e9d4e7ea5", "category": "world knowledge", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "b866979f-7056-41cd-ba13-6fa6ec1e519c", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "cbfbe85b-eb4d-43aa-966b-bcfda2fae507", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "fb8c685f-3628-4689-a001-c4451aaabf03", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "e1bc960b-6160-400f-9bdb-4a42bc286cc8", "category": "object recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "94be8967-bea0-4dbb-b093-c7d104858905", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "8f0f903e-dd01-4f8c-b7fd-2ed820109656", "category": "attribute recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "0122f114-e1ae-4e86-816e-a8f91dcfea43", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "b3c27d3d-4d42-421c-b4da-568ff939155f", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "3b4bc6d8-e8e1-4665-89ca-24139e48e51e", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "e6bb724b-0597-425c-a302-e9aea5e0031b", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "cf78a884-0e67-472c-ad53-1b18384ed5de", "category": "functional reasoning", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "2188a1f3-d188-44b6-a166-0794ccfcf9b2", "category": "functional reasoning", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "b52bc051-f6a3-4161-aec5-77e5a5dda875", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "afd23587-fd83-4e7e-a2d9-98e72aa5f37a", "category": "object localization", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "5bed8a12-8b95-4fb7-8eb8-698a161d0bd3", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "c5972a01-f323-4915-820f-e13a698204b4", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "21cb1ce5-db23-4e0a-bd42-93524817c121", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "24aa7b71-ecd0-461e-94d5-0e4e0fc78a9c", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "0fd50c36-32f8-4a08-bee3-b5387db8be6b", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "c07b6d96-9a0f-40c2-b9f5-a3aee4801a76", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "6c668cea-e8ca-4213-a7d1-1f9e442cbc02", "category": "spatial understanding", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "54e161d7-e60c-4960-8f08-e8cec9c99c41", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "c474bd96-ca4f-4e61-bc9c-bf0f776e7e25", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "dba97e50-5486-4b7d-a69a-a2295fca49d1", "category": "functional reasoning", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "99227ff9-2583-422d-b447-1fa1a7ab1f5d", "category": "functional reasoning", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "b949bea6-5b96-4569-9d42-5c9eee7fdb5a", "category": "world knowledge", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "4d6319bf-574d-44d0-9822-6a0414ef5178", "category": "world knowledge", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "2b318c1e-9c7e-4432-9961-94d0ee30b684", "category": "object localization", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "192218eb-ac51-49c9-8626-a36227a52f12", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "3c4537d1-dbd6-4517-8e22-1248f8cd92aa", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "d0b5f592-5e6f-462a-a19e-45d116eb1d67", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "0b9f9893-66ce-42ef-b3a3-8ab4089b5394", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "1a7b8523-e257-486c-951b-37c8c31c8b6c", "category": "attribute recognition", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "e2d967de-7120-406a-be59-770e836ba07f", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "5bcac554-9bee-4b31-8087-9535226086db", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "04634367-4326-414b-9476-0e028c28e5b7", "category": "functional reasoning", "mark": 4, "judge": "openai/gpt-4o"}
+{"question_id": "adbb8868-f4d1-4348-ba8d-023eb87e4eb0", "category": "functional reasoning", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "3d1421e4-634c-4ce0-962e-746b3d6e0ec2", "category": "world knowledge", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "bcf81c6f-66ef-4302-9538-87b68c655729", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "f40aaf6f-44ed-4d9e-b99b-c5c4d6fc2309", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "9e4381a0-7745-48a2-a123-669524352dd4", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "9e900d39-f553-4ffe-937a-f81944c78634", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "00371545-9660-4dfd-94a8-4cae5f07bc14", "category": "attribute recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "2854b5f9-4494-47dd-a394-67f3f8c81905", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "c5fbce6d-e4bc-43cf-984a-4efc2fde01e0", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "c527196b-f103-4e34-8899-ec8e5afa6bf5", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "bddda2b0-4f5b-4b4d-9306-ec560ebf1b9f", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "12d8846e-83e7-4b0a-8aec-2611b5bce574", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "2e2b709a-e16c-4cb9-b8c3-8a4e68aa8283", "category": "functional reasoning", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "43f61659-5531-47c6-b766-98dcc472e526", "category": "functional reasoning", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "60cb4642-5d6d-4a72-b743-ceeb82531cb2", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "83bdc83b-e5ad-42fd-a0ba-2a1fdf2002ef", "category": "world knowledge", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "f1265e16-4dad-4c8d-95d0-c0029893b9bd", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "6ef3413f-bde6-40ec-bd4a-48f620de4445", "category": "object localization", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "2eaa2322-26f3-4d90-b36c-db69768b78ac", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "fa127e93-b1ea-47a0-bd74-100da0b93a65", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "e5f8a674-532d-4dd9-a101-1f7626837582", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "e5692e2d-d135-4917-83e6-1a8712b3ddd0", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "9eb97c49-f0a7-4543-bd8d-4771797bcd27", "category": "spatial understanding", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "6429730d-cf37-44e9-94b1-f531a8d8e9e6", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "63e92254-c74e-4120-b928-4a13d4af1d21", "category": "object state recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "893c624e-c8e2-4afc-a724-f23934ed537a", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "3c21d0ab-6036-4766-8bcf-599b12b80280", "category": "functional reasoning", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "e624827e-fc89-475f-88f6-ccd4aaaac866", "category": "functional reasoning", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "7540a030-2aec-451d-8579-855fdae1cc62", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "0a1fbfe2-43aa-418f-9f9e-205da59445ee", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "c227470f-7d64-4de3-89b4-5e2b73679fa2", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "057c2863-ad20-41be-961f-0cb94072b365", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "13ca7431-0b00-491d-81ae-6b14a2b618b4", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "d120fc5f-76af-4892-80c7-56637cb3bc74", "category": "attribute recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "84db48de-f485-4f47-b954-ccb1d5732057", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "72383fbb-5949-4970-8b5e-b7a186732c2f", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "249c1683-81b0-4d71-aa7c-4708fc3e9bf1", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "bdfdd853-dc78-49a4-b946-460447530303", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "49dff9cf-97bf-427d-b83f-e35604654036", "category": "functional reasoning", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "24d594b0-a305-40a0-9c53-c831dc8853bb", "category": "functional reasoning", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "6c28bf49-09a9-478a-8d95-050f9fb09e6b", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "c35752f3-3d61-403e-9f9b-20471a228114", "category": "world knowledge", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "934bf519-f8bc-44fd-baf7-4889c6a28551", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "b16560d5-f3cd-4646-a21b-7cce061a31b3", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "f748d6a3-286f-4fc0-9a9e-1649a83e662e", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "16b19f88-4317-4e03-8817-e39f7320406b", "category": "attribute recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "31354b71-c5e7-4c9a-b938-fd18c7515bd4", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "49189243-1a64-4ac6-a32a-6aaf80ec6837", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "fb01a002-672b-4000-925d-78e3dac8ef29", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "1f420b3a-42af-4c49-a6f1-51982b95c481", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "d3792585-2b71-41c7-9148-c6bd6b2d4754", "category": "functional reasoning", "mark": 4, "judge": "openai/gpt-4o"}
+{"question_id": "98d630c9-6689-4a26-892f-4290c150f984", "category": "functional reasoning", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "39da40fe-2b93-4961-b878-acb32fd0df6f", "category": "world knowledge", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "e8fb6560-0d0a-4ede-aabc-76cec239f14e", "category": "world knowledge", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "e157bc4e-ac21-4327-af28-4ac18d161778", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "8e0a0270-9031-48ec-8372-9c0d49d02a84", "category": "object localization", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "88a472ed-4344-435e-b80d-4c6f0db5ed96", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "dc4dc9eb-8311-4cd0-ad16-303441445164", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "c9fa0dcd-de50-4b46-8f4c-88400a41fa8f", "category": "attribute recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "2ad261f5-abca-4f27-a570-820c9c2f9760", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "5d4a12ff-17f5-4a36-85da-2260c50c2bf5", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "5132f0f2-df0d-4997-b5cd-f7c7c37b27fb", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "85d55555-7954-4cc4-8fd2-0b22a0585b0a", "category": "object state recognition", "mark": 4, "judge": "openai/gpt-4o"}
+{"question_id": "a0edd695-f005-4476-9417-3e0b7e3f2d71", "category": "functional reasoning", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "39cd91e4-1abd-468b-a694-16fd68ac475b", "category": "world knowledge", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "f04cdbb4-cf33-4639-80c0-94cc98c149af", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "6dd29e68-9b10-48f9-bdc8-a9d98c9ddb24", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "58cef625-96fc-4608-84fa-2fb93c4ef047", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "45dfc5d0-db2a-4de6-8dc7-8a1100d719ba", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "c3c79f08-b726-4dc8-85b5-e1a2c3b363bb", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "e087f46f-1fd5-4054-8db0-16b04fd8ab09", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "9a09d135-1e8b-4f55-811a-d2bac6af03b0", "category": "attribute recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "b7fc30fc-3014-4589-b6a0-23453cd26841", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "3c4b5ee0-d307-42ab-ae09-52ac7c7ebb10", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "82b0f464-09d1-4346-bbfc-9d7419605673", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "ab6bfd30-72fd-4ef3-a703-0860e4457f78", "category": "object state recognition", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "b08736f7-c125-470c-b88d-9c3b148c2390", "category": "functional reasoning", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "902e9bf6-2443-4b9d-b27a-837ab57381c4", "category": "functional reasoning", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "f1013788-d7f3-4b3a-9c8f-ae037d6387f6", "category": "world knowledge", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "35073455-9eae-423a-bba4-a58ce111af37", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "1530fc16-2e49-4f5c-81ff-ff55226b07ba", "category": "object localization", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "f0cbcb80-5363-429d-ac17-a873fc3d1e6d", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "a92b5721-564f-480f-a44a-8f3cc46971a0", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "8a575099-723a-44a8-a8dd-43ef249b695e", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "abc4646a-9ce6-4b97-ab29-95b8f96d65e6", "category": "spatial understanding", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "55e2853b-90d0-4bd2-9177-8012dc527f82", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "1ad1eb7e-bd2a-4b29-b8f5-cca18a9c2c0c", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "4eb752c4-4144-426c-84f8-58ef6f312858", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "662747e8-e569-4194-87cb-7e247f75b683", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "a46aaed6-b8c5-4584-8902-c6aff7ecfde4", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "2a90b1f9-1f60-436a-807f-b436881e3592", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "85c329e0-a144-41e6-a2c0-11ec3e261bab", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "86eac1db-ef9b-4f9f-bfbc-6acdb5f32ed6", "category": "attribute recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "cff4127b-c5cb-4c4a-b3b5-52373e573f65", "category": "attribute recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "f52da6f8-061c-4cdb-a99d-6b3b91469838", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "80bf5f9e-1c45-432e-9d29-1f1c8f3b716e", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "0ca99f77-6c99-4696-9352-eb651de75ce0", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "1f1bed27-29f7-40eb-861d-40258be57f2f", "category": "functional reasoning", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "35639cf3-9253-4f17-8cfb-bca56a1ed1f8", "category": "world knowledge", "mark": 4, "judge": "openai/gpt-4o"}
+{"question_id": "0c2896fc-c4a2-42be-b9cb-b0274cc94cf0", "category": "object localization", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "440b8568-0390-4e9e-9955-74fb535f3616", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "577d32c7-3233-4a98-a3f4-eb08e796a343", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "55d33dd0-946d-498d-b426-ef193c2460b9", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "62772c2f-8c0d-4937-a6df-3ad2730a688d", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "671b27ae-6163-4f29-a9be-ec178ef0deea", "category": "attribute recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "3e89fffe-1ced-412d-8096-59fbdc4a1386", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "154d2dfe-5d4b-4e48-8904-42ae648433a4", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "cf338176-0f53-499c-a134-50a4a832ea79", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "da56e4ab-8354-434d-b894-9b6aa2611ea8", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "d7160347-b3a1-4511-90ab-26a20da5bbf2", "category": "functional reasoning", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "a59f87e1-f591-4486-9f67-7b6e9bb4c546", "category": "functional reasoning", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "8c6e4087-1888-46c9-b971-854e9d4d70f0", "category": "world knowledge", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "27d14f84-ada8-4a66-becf-301486fbb7a0", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "61bea689-3869-4a4a-9f75-5018b8df5dab", "category": "object localization", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "239e8ab9-bab4-4cb2-8fda-3680d37b8edb", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "45986175-0d27-4ac1-af21-13b50b45e9a5", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "53171175-2b63-4fe5-90f1-0f6fe72d88c0", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "b089a6db-d46b-49b6-b774-217f74479d23", "category": "spatial understanding", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "e73e8300-86d0-47b8-82bc-e4aeddf7203b", "category": "object state recognition", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "cea31de3-d3dd-4f73-a88f-3f94c11dc6b2", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "7ea448d9-1079-4cc1-8ff2-57857cf61fb5", "category": "functional reasoning", "mark": 4, "judge": "openai/gpt-4o"}
+{"question_id": "73d71e2b-e29b-4b26-ab38-a8f05cb71ca5", "category": "functional reasoning", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "e5498ed0-430e-40d4-9d6c-20d61473379e", "category": "world knowledge", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "4452055f-2c7e-453e-8926-e1dbb8db50ff", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "cf2e76d8-f2e3-4d12-8ad5-53ddf6e68dfb", "category": "object localization", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "0808f052-79e3-4bde-bbb9-608077c86095", "category": "object localization", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "c0795364-b3e1-4e46-b685-ac535c4bc47d", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "92cff5f9-03f1-4aef-a22c-9fe9ebbd979f", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "75020e8d-abe6-4e64-8d30-37caa4032ef6", "category": "attribute recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "e994eafc-0185-4783-a924-71c3f14f03df", "category": "attribute recognition", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "ae1e5043-c875-4155-9908-d5fc8f54ed29", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "604fccd0-48b3-4ba5-8508-3a3526b2161f", "category": "spatial understanding", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "bfbe82af-7830-430a-82ac-939ad58f9a00", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "cd4f9d78-25fd-4dac-a2f0-86f7af957f6d", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "a87bddf4-9672-49bc-890c-dc57788e4e01", "category": "functional reasoning", "mark": 4, "judge": "openai/gpt-4o"}
+{"question_id": "0c9ff956-2520-4529-b20d-541ed596bd97", "category": "functional reasoning", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "fd26fc7f-bbcc-446d-a1a8-4bc7354af16c", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "88a218b2-b8e2-4b67-8f77-7cd47707fc8a", "category": "world knowledge", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "eac83b7b-61e9-4b23-8449-f4ee6221a72d", "category": "object localization", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "7ae2afc8-01c4-4019-ba12-00cdb038a548", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "e46e1b38-b285-4382-a3a7-696077f772d3", "category": "object recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "beb00aa9-f908-4633-9f63-b8bcc37d4c8a", "category": "object recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "a4dd1c33-d705-4c29-9987-0e2140650c54", "category": "attribute recognition", "mark": 2, "judge": "openai/gpt-4o"}
+{"question_id": "ceaa311c-5689-4cc4-81bd-3a92e7d7bb57", "category": "attribute recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "80ba0af2-59a0-42c1-82b2-08b9e3851164", "category": "spatial understanding", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "3c2f39ec-36e9-4a88-b9f3-2f01613dcb0b", "category": "spatial understanding", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "65ba162a-3b37-4243-9c5f-ed5cd434f95e", "category": "object state recognition", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "8f495a8c-473f-422f-a489-fb9ac3654a0f", "category": "object state recognition", "mark": 5, "judge": "openai/gpt-4o"}
+{"question_id": "d0198e47-78e4-49f1-af83-ba10dbd2c526", "category": "functional reasoning", "mark": 1, "judge": "openai/gpt-4o"}
+{"question_id": "9bf13104-dc4a-4a50-adef-27f190382d5f", "category": "world knowledge", "mark": 4, "judge": "openai/gpt-4o"}
+{"question_id": "f5898a9b-1a89-4bc9-8283-43677cca290f", "category": "object localization", "mark": 3, "judge": "openai/gpt-4o"}
+{"question_id": "ee015c5c-6248-4457-9394-d1289b6c998f", "category": "object localization", "mark": 2, "judge": "openai/gpt-4o"}

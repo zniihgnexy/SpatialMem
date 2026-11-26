@@ -1,0 +1,97 @@
+{
+ "n_audit_files": 12,
+ "n_verdicts": 504,
+ "verdict_counts": {
+  "ok": 492,
+  "no": 7,
+  "skip": 5
+ },
+ "per_kind": {
+  "rel": 200,
+  "ret": 124,
+  "desc": 180
+ },
+ "excluded_per_kind": {
+  "rel": 4,
+  "ret": 3,
+  "desc": 5
+ },
+ "generator_precision": 0.986,
+ "n_excluded": 12,
+ "n_colour_labels": 175,
+ "description_files_updated": 12,
+ "excluded": [
+  {
+   "key": "scene0207_02|rel|tissue_box#1|window#2|near",
+   "verdict": "no",
+   "note": "ambiguous",
+   "kind": "rel"
+  },
+  {
+   "key": "scene0207_02|rel|closet|shelf#1|near",
+   "verdict": "no",
+   "note": "wrong",
+   "kind": "rel"
+  },
+  {
+   "key": "scene0207_02|ret|suitcase",
+   "verdict": "no",
+   "note": "wrong/ambiguous",
+   "kind": "ret"
+  },
+  {
+   "key": "scene0231_00|rel|picture#1|poster|below",
+   "verdict": "no",
+   "note": "wrong",
+   "kind": "rel"
+  },
+  {
+   "key": "scene0231_00|rel|cabinet|tissue_box|near",
+   "verdict": "no",
+   "note": "wrong",
+   "kind": "rel"
+  },
+  {
+   "key": "scene0353_00|ret|wardrobe_cabinet",
+   "verdict": "no",
+   "note": "wrong/ambiguous",
+   "kind": "ret"
+  },
+  {
+   "key": "scene0580_01|ret|bed",
+   "verdict": "no",
+   "note": "wrong/ambiguous",
+   "kind": "ret"
+  },
+  {
+   "key": "scene0580_01|desc|bed",
+   "verdict": "skip",
+   "note": "no projectable frame",
+   "kind": "desc"
+  },
+  {
+   "key": "scene0593_00|desc|couch",
+   "verdict": "skip",
+   "note": "no projectable frame",
+   "kind": "desc"
+  },
+  {
+   "key": "scene0608_00|desc|picture#10",
+   "verdict": "skip",
+   "note": "no projectable frame",
+   "kind": "desc"
+  },
+  {
+   "key": "scene0645_00|desc|bathroom_vanity",
+   "verdict": "skip",
+   "note": "no projectable frame",
+   "kind": "desc"
+  },
+  {
+   "key": "scene0697_01|desc|bed",
+   "verdict": "skip",
+   "note": "no projectable frame",
+   "kind": "desc"
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "memory": "RGB-D (matched input)",
+ "n_retrieval": 471,
+ "registration": {
+  "scene0207_02": {
+   "source": "identity (matched input)"
+  },
+  "scene0645_00": {
+   "source": "identity (matched input)"
+  },
+  "scene0591_01": {
+   "source": "identity (matched input)"
+  },
+  "scene0608_00": {
+   "source": "identity (matched input)"
+  },
+  "scene0643_00": {
+   "source": "identity (matched input)"
+  },
+  "scene0697_01": {
+   "source": "identity (matched input)"
+  },
+  "scene0353_00": {
+   "source": "identity (matched input)"
+  },
+  "scene0580_01": {
+   "source": "identity (matched input)"
+  },
+  "scene0653_00": {
+   "source": "identity (matched input)"
+  },
+  "scene0426_00": {
+   "source": "identity (matched input)"
+  },
+  "scene0593_00": {
+   "source": "identity (matched input)"
+  },
+  "scene0231_00": {
+   "source": "identity (matched input)"
+  }
+ },
+ "ablation": {
+  "full": {
+   "sr05": [
+    0.2632696390658174,
+    0.2229299363057325,
+    0.3057324840764331,
+    471
+   ],
+   "sr10": [
+    0.35881104033970274,
+    0.3184713375796178,
+    0.4012738853503185,
+    471
+   ],
+   "parent": [
+    0.24203821656050956,
+    0.2059447983014862,
+    0.28450106157112526,
+    471
+   ]
+  },
+  "no_walls": {
+   "sr05": [
+    0.2632696390658174,
+    0.2229299363057325,
+    0.3057324840764331,
+    471
+   ],
+   "sr10": [
+    0.35881104033970274,
+    0.3184713375796178,
+    0.4012738853503185,
+    471
+   ],
+   "parent": [
+    0.02335456475583864,
+    0.010615711252653927,
+    0.03821656050955414,
+    471
+   ]
+  },
+  "flat": {
+   "sr05": [
+    0.2632696390658174,
+    0.2229299363057325,
+    0.3057324840764331,
+    471
+   ],
+   "sr10": [
+    0.35881104033970274,
+    0.3184713375796178,
+    0.4012738853503185,
+    471
+   ],
+   "parent": [
+    0.0,
+    0.0,
+    0.0,
+    471
+   ]
+  }
+ },
+ "per_scene": {
+  "scene0207_02": {
+   "n": 37,
+   "sr05": 0.27,
+   "median_dist_m": 1.434
+  },
+  "scene0645_00": {
+   "n": 36,
+   "sr05": 0.278,
+   "median_dist_m": 2.099
+  },
+  "scene0591_01": {
+   "n": 31,
+   "sr05": 0.387,
+   "median_dist_m": 0.662
+  },
+  "scene0608_00": {
+   "n": 40,
+   "sr05": 0.375,
+   "median_dist_m": 1.689
+  },
+  "scene0643_00": {
+   "n": 40,
+   "sr05": 0.25,
+   "median_dist_m": 1.764
+  },
+  "scene0697_01": {
+   "n": 30,
+   "sr05": 0.1,
+   "median_dist_m": 3.329
+  },
+  "scene0353_00": {
+   "n": 38,
+   "sr05": 0.289,
+   "median_dist_m": 2.285
+  },
+  "scene0580_01": {
+   "n": 31,
+   "sr05": 0.226,
+   "median_dist_m": 1.019
+  },
+  "scene0653_00": {
+   "n": 36,
+   "sr05": 0.306,
+   "median_dist_m": 2.672
+  },
+  "scene0426_00": {
+   "n": 35,
+   "sr05": 0.343,
+   "median_dist_m": 1.871
+  },
+  "scene0593_00": {
+   "n": 39,
+   "sr05": 0.359,
+   "median_dist_m": 1.219
+  },
+  "scene0231_00": {
+   "n": 38,
+   "sr05": 0.237,
+   "median_dist_m": 2.244
+  }
+ }
+}

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spatialmem"
+version = "1.0.0"
+description = "SpatialMem: metric-aligned long-horizon video memory for language grounding and QA"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy", "requests"]
+
+[tool.setuptools]
+packages = ["spatialmem"]
+
+[tool.ruff]
+line-length = 110
+extend-exclude = ["third_party"]

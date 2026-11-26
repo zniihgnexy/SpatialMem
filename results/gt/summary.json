@@ -1,0 +1,836 @@
+{
+  "suite": "spatialmem_scannet_suite",
+  "source": "scannet_official",
+  "generator": "benchmarks/scannet_suite/gen_gt_scannet.py",
+  "config": {
+    "seed": 42,
+    "NEAR_THR": 1.2,
+    "ATTACH_THR": 0.6,
+    "ON_Z_TOL": 0.25,
+    "AMBIG_MARGIN": 0.15,
+    "NEAR_MISS_MAX": 2.4,
+    "relation_semantics": "relation_gt is the PROBED predicate; answer_gt ('yes'/'no') states whether it holds; balanced 50/50 with hard negatives; margin_m = metres to the decision threshold; |margin| < AMBIG_MARGIN auto-excluded",
+    "paths": {
+      "aggregation": "data/scannet/scans",
+      "boxes": "data/scannet/metadata/scannet_val_gt_box.json",
+      "axis_align": "data/scannet/posed_images",
+      "vocab": "assets/scannet200_classes.txt",
+      "selection": "work/scene_selection.json"
+    }
+  },
+  "scenes": {
+    "scene0207_02": {
+      "scene": "scene0207_02",
+      "alignment": "native",
+      "n_instances": 78,
+      "n_pool": 59,
+      "n_anchors": {
+        "door": 2,
+        "wall": 11,
+        "window": 2
+      },
+      "n_excluded_from_pool": {
+        "structural": 17,
+        "generic": 2,
+        "degenerate": 0
+      },
+      "verify_csv_rows": 80,
+      "relation": {
+        "n": 100,
+        "n_pos": 50,
+        "n_neg": 50,
+        "by_predicate": {
+          "near": 65,
+          "above": 8,
+          "on": 12,
+          "below": 15
+        },
+        "by_probe_type": {
+          "positive": 50,
+          "hard_negative_near_miss": 25,
+          "hard_negative_wrong_predicate": 25
+        },
+        "n_excluded_ambiguous": 161,
+        "n_candidates": {
+          "pos": 164,
+          "neg": 693
+        }
+      },
+      "retrieval": {
+        "n": 100,
+        "n_objects_in_pool": 59,
+        "n_objects_referable": 53,
+        "n_unique_targets": 53,
+        "by_query_kind": {
+          "against_wall": 25,
+          "label_unique": 39,
+          "near_object": 34,
+          "near_anchor": 2
+        },
+        "n_dropped_nonunique": 32,
+        "n_dropped_ambiguous_band": 13
+      },
+      "description": {
+        "n": 40,
+        "needs_human_label": 40
+      },
+      "answerability": {
+        "relation": 0.66,
+        "retrieval": 0.83,
+        "description": 0.9,
+        "overall": 0.771,
+        "unanswerable_labels_involved": [
+          "bathroom vanity",
+          "breakfast bar",
+          "clothing",
+          "doorframe",
+          "rod"
+        ]
+      }
+    },
+    "scene0645_00": {
+      "scene": "scene0645_00",
+      "alignment": "native",
+      "n_instances": 86,
+      "n_pool": 63,
+      "n_anchors": {
+        "door": 3,
+        "wall": 16,
+        "window": 2
+      },
+      "n_excluded_from_pool": {
+        "structural": 23,
+        "generic": 0,
+        "degenerate": 0
+      },
+      "verify_csv_rows": 80,
+      "relation": {
+        "n": 100,
+        "n_pos": 50,
+        "n_neg": 50,
+        "by_predicate": {
+          "near": 70,
+          "below": 10,
+          "above": 11,
+          "on": 9
+        },
+        "by_probe_type": {
+          "positive": 50,
+          "hard_negative_wrong_predicate": 25,
+          "hard_negative_near_miss": 25
+        },
+        "n_excluded_ambiguous": 100,
+        "n_candidates": {
+          "pos": 102,
+          "neg": 381
+        }
+      },
+      "retrieval": {
+        "n": 100,
+        "n_objects_in_pool": 63,
+        "n_objects_referable": 43,
+        "n_unique_targets": 43,
+        "by_query_kind": {
+          "near_object": 51,
+          "label_unique": 25,
+          "against_wall": 19,
+          "near_anchor": 5
+        },
+        "n_dropped_nonunique": 30,
+        "n_dropped_ambiguous_band": 11
+      },
+      "description": {
+        "n": 40,
+        "needs_human_label": 40
+      },
+      "answerability": {
+        "relation": 0.7,
+        "retrieval": 0.86,
+        "description": 0.925,
+        "overall": 0.804,
+        "unanswerable_labels_involved": [
+          "bathroom vanity",
+          "doorframe",
+          "grab bar"
+        ]
+      }
+    },
+    "scene0591_01": {
+      "scene": "scene0591_01",
+      "alignment": "native",
+      "n_instances": 37,
+      "n_pool": 30,
+      "n_anchors": {
+        "door": 1,
+        "wall": 4,
+        "window": 1
+      },
+      "n_excluded_from_pool": {
+        "structural": 7,
+        "generic": 0,
+        "degenerate": 0
+      },
+      "verify_csv_rows": 51,
+      "relation": {
+        "n": 70,
+        "n_pos": 35,
+        "n_neg": 35,
+        "by_predicate": {
+          "near": 44,
+          "above": 10,
+          "below": 7,
+          "on": 9
+        },
+        "by_probe_type": {
+          "positive": 35,
+          "hard_negative_wrong_predicate": 25,
+          "hard_negative_near_miss": 10
+        },
+        "n_excluded_ambiguous": 40,
+        "n_candidates": {
+          "pos": 35,
+          "neg": 145
+        }
+      },
+      "retrieval": {
+        "n": 37,
+        "n_objects_in_pool": 30,
+        "n_objects_referable": 20,
+        "n_unique_targets": 20,
+        "by_query_kind": {
+          "against_wall": 5,
+          "near_object": 25,
+          "label_unique": 6,
+          "near_anchor": 1
+        },
+        "n_dropped_nonunique": 32,
+        "n_dropped_ambiguous_band": 11
+      },
+      "description": {
+        "n": 30,
+        "needs_human_label": 30
+      },
+      "answerability": {
+        "relation": 0.886,
+        "retrieval": 0.865,
+        "description": 0.967,
+        "overall": 0.898,
+        "unanswerable_labels_involved": [
+          "legs"
+        ]
+      }
+    },
+    "scene0608_00": {
+      "scene": "scene0608_00",
+      "alignment": "native",
+      "n_instances": 44,
+      "n_pool": 36,
+      "n_anchors": {
+        "door": 1,
+        "wall": 4,
+        "window": 1
+      },
+      "n_excluded_from_pool": {
+        "structural": 8,
+        "generic": 0,
+        "degenerate": 0
+      },
+      "verify_csv_rows": 63,
+      "relation": {
+        "n": 86,
+        "n_pos": 43,
+        "n_neg": 43,
+        "by_predicate": {
+          "near": 55,
+          "above": 17,
+          "below": 9,
+          "on": 5
+        },
+        "by_probe_type": {
+          "hard_negative_near_miss": 18,
+          "positive": 43,
+          "hard_negative_wrong_predicate": 25
+        },
+        "n_excluded_ambiguous": 27,
+        "n_candidates": {
+          "pos": 43,
+          "neg": 172
+        }
+      },
+      "retrieval": {
+        "n": 50,
+        "n_objects_in_pool": 36,
+        "n_objects_referable": 20,
+        "n_unique_targets": 20,
+        "by_query_kind": {
+          "against_wall": 10,
+          "near_anchor": 3,
+          "label_unique": 15,
+          "near_object": 22
+        },
+        "n_dropped_nonunique": 14,
+        "n_dropped_ambiguous_band": 7
+      },
+      "description": {
+        "n": 36,
+        "needs_human_label": 36
+      },
+      "answerability": {
+        "relation": 0.593,
+        "retrieval": 0.64,
+        "description": 0.889,
+        "overall": 0.669,
+        "unanswerable_labels_involved": [
+          "banner",
+          "beanbag chair",
+          "bike lock",
+          "recliner chair"
+        ]
+      }
+    },
+    "scene0643_00": {
+      "scene": "scene0643_00",
+      "alignment": "native",
+      "n_instances": 41,
+      "n_pool": 31,
+      "n_anchors": {
+        "door": 1,
+        "wall": 6,
+        "window": 1
+      },
+      "n_excluded_from_pool": {
+        "structural": 10,
+        "generic": 0,
+        "degenerate": 0
+      },
+      "verify_csv_rows": 62,
+      "relation": {
+        "n": 100,
+        "n_pos": 50,
+        "n_neg": 50,
+        "by_predicate": {
+          "above": 9,
+          "near": 72,
+          "below": 12,
+          "on": 7
+        },
+        "by_probe_type": {
+          "hard_negative_wrong_predicate": 25,
+          "positive": 50,
+          "hard_negative_near_miss": 25
+        },
+        "n_excluded_ambiguous": 42,
+        "n_candidates": {
+          "pos": 67,
+          "neg": 280
+        }
+      },
+      "retrieval": {
+        "n": 57,
+        "n_objects_in_pool": 31,
+        "n_objects_referable": 21,
+        "n_unique_targets": 21,
+        "by_query_kind": {
+          "near_object": 28,
+          "label_unique": 12,
+          "against_wall": 10,
+          "near_anchor": 7
+        },
+        "n_dropped_nonunique": 26,
+        "n_dropped_ambiguous_band": 11
+      },
+      "description": {
+        "n": 31,
+        "needs_human_label": 31
+      },
+      "answerability": {
+        "relation": 0.82,
+        "retrieval": 0.86,
+        "description": 0.935,
+        "overall": 0.851,
+        "unanswerable_labels_involved": [
+          "doorframe",
+          "messenger bag"
+        ]
+      }
+    },
+    "scene0697_01": {
+      "scene": "scene0697_01",
+      "alignment": "native",
+      "n_instances": 32,
+      "n_pool": 21,
+      "n_anchors": {
+        "wall": 7,
+        "window": 2
+      },
+      "n_excluded_from_pool": {
+        "structural": 11,
+        "generic": 0,
+        "degenerate": 0
+      },
+      "verify_csv_rows": 42,
+      "relation": {
+        "n": 57,
+        "n_pos": 29,
+        "n_neg": 28,
+        "by_predicate": {
+          "near": 30,
+          "above": 9,
+          "on": 12,
+          "below": 6
+        },
+        "by_probe_type": {
+          "positive": 29,
+          "hard_negative_wrong_predicate": 24,
+          "hard_negative_near_miss": 4
+        },
+        "n_excluded_ambiguous": 30,
+        "n_candidates": {
+          "pos": 29,
+          "neg": 110
+        }
+      },
+      "retrieval": {
+        "n": 50,
+        "n_objects_in_pool": 21,
+        "n_objects_referable": 19,
+        "n_unique_targets": 19,
+        "by_query_kind": {
+          "near_object": 23,
+          "label_unique": 14,
+          "near_anchor": 2,
+          "against_wall": 11
+        },
+        "n_dropped_nonunique": 7,
+        "n_dropped_ambiguous_band": 0
+      },
+      "description": {
+        "n": 21,
+        "needs_human_label": 21
+      },
+      "answerability": {
+        "relation": 0.544,
+        "retrieval": 0.76,
+        "description": 0.905,
+        "overall": 0.688,
+        "unanswerable_labels_involved": [
+          "dollhouse",
+          "storage bin"
+        ]
+      }
+    },
+    "scene0353_00": {
+      "scene": "scene0353_00",
+      "alignment": "native",
+      "n_instances": 55,
+      "n_pool": 45,
+      "n_anchors": {
+        "door": 1,
+        "wall": 5,
+        "window": 1
+      },
+      "n_excluded_from_pool": {
+        "structural": 9,
+        "generic": 1,
+        "degenerate": 0
+      },
+      "verify_csv_rows": 80,
+      "relation": {
+        "n": 100,
+        "n_pos": 50,
+        "n_neg": 50,
+        "by_predicate": {
+          "on": 8,
+          "below": 13,
+          "near": 67,
+          "above": 12
+        },
+        "by_probe_type": {
+          "hard_negative_wrong_predicate": 25,
+          "positive": 50,
+          "hard_negative_near_miss": 25
+        },
+        "n_excluded_ambiguous": 90,
+        "n_candidates": {
+          "pos": 134,
+          "neg": 571
+        }
+      },
+      "retrieval": {
+        "n": 100,
+        "n_objects_in_pool": 45,
+        "n_objects_referable": 37,
+        "n_unique_targets": 37,
+        "by_query_kind": {
+          "near_object": 59,
+          "against_wall": 12,
+          "label_unique": 21,
+          "near_anchor": 8
+        },
+        "n_dropped_nonunique": 52,
+        "n_dropped_ambiguous_band": 22
+      },
+      "description": {
+        "n": 40,
+        "needs_human_label": 40
+      },
+      "answerability": {
+        "relation": 0.9,
+        "retrieval": 0.85,
+        "description": 0.9,
+        "overall": 0.879,
+        "unanswerable_labels_involved": [
+          "desk lamp",
+          "doorframe",
+          "jar",
+          "wardrobe cabinet"
+        ]
+      }
+    },
+    "scene0580_01": {
+      "scene": "scene0580_01",
+      "alignment": "native",
+      "n_instances": 28,
+      "n_pool": 19,
+      "n_anchors": {
+        "door": 2,
+        "wall": 4,
+        "window": 1
+      },
+      "n_excluded_from_pool": {
+        "structural": 9,
+        "generic": 0,
+        "degenerate": 0
+      },
+      "verify_csv_rows": 49,
+      "relation": {
+        "n": 96,
+        "n_pos": 48,
+        "n_neg": 48,
+        "by_predicate": {
+          "near": 69,
+          "on": 11,
+          "above": 10,
+          "below": 6
+        },
+        "by_probe_type": {
+          "positive": 48,
+          "hard_negative_wrong_predicate": 25,
+          "hard_negative_near_miss": 23
+        },
+        "n_excluded_ambiguous": 43,
+        "n_candidates": {
+          "pos": 48,
+          "neg": 205
+        }
+      },
+      "retrieval": {
+        "n": 53,
+        "n_objects_in_pool": 19,
+        "n_objects_referable": 19,
+        "n_unique_targets": 19,
+        "by_query_kind": {
+          "near_object": 19,
+          "near_anchor": 6,
+          "label_unique": 15,
+          "against_wall": 13
+        },
+        "n_dropped_nonunique": 5,
+        "n_dropped_ambiguous_band": 3
+      },
+      "description": {
+        "n": 19,
+        "needs_human_label": 19
+      },
+      "answerability": {
+        "relation": 0.771,
+        "retrieval": 0.868,
+        "description": 0.895,
+        "overall": 0.815,
+        "unanswerable_labels_involved": [
+          "ceiling fan",
+          "jar"
+        ]
+      }
+    },
+    "scene0653_00": {
+      "scene": "scene0653_00",
+      "alignment": "native",
+      "n_instances": 53,
+      "n_pool": 45,
+      "n_anchors": {
+        "door": 1,
+        "wall": 4,
+        "window": 2
+      },
+      "n_excluded_from_pool": {
+        "structural": 8,
+        "generic": 0,
+        "degenerate": 0
+      },
+      "verify_csv_rows": 64,
+      "relation": {
+        "n": 78,
+        "n_pos": 39,
+        "n_neg": 39,
+        "by_predicate": {
+          "near": 53,
+          "below": 9,
+          "on": 8,
+          "above": 8
+        },
+        "by_probe_type": {
+          "hard_negative_near_miss": 14,
+          "hard_negative_wrong_predicate": 25,
+          "positive": 39
+        },
+        "n_excluded_ambiguous": 32,
+        "n_candidates": {
+          "pos": 39,
+          "neg": 133
+        }
+      },
+      "retrieval": {
+        "n": 40,
+        "n_objects_in_pool": 45,
+        "n_objects_referable": 18,
+        "n_unique_targets": 18,
+        "by_query_kind": {
+          "near_object": 28,
+          "against_wall": 3,
+          "near_anchor": 4,
+          "label_unique": 5
+        },
+        "n_dropped_nonunique": 54,
+        "n_dropped_ambiguous_band": 18
+      },
+      "description": {
+        "n": 40,
+        "needs_human_label": 40
+      },
+      "answerability": {
+        "relation": 1.0,
+        "retrieval": 1.0,
+        "description": 1.0,
+        "overall": 1.0,
+        "unanswerable_labels_involved": []
+      }
+    },
+    "scene0426_00": {
+      "scene": "scene0426_00",
+      "alignment": "native",
+      "n_instances": 44,
+      "n_pool": 32,
+      "n_anchors": {
+        "door": 1,
+        "wall": 6,
+        "window": 1
+      },
+      "n_excluded_from_pool": {
+        "structural": 9,
+        "generic": 3,
+        "degenerate": 0
+      },
+      "verify_csv_rows": 61,
+      "relation": {
+        "n": 88,
+        "n_pos": 44,
+        "n_neg": 44,
+        "by_predicate": {
+          "above": 11,
+          "near": 60,
+          "below": 12,
+          "on": 5
+        },
+        "by_probe_type": {
+          "hard_negative_wrong_predicate": 25,
+          "positive": 44,
+          "hard_negative_near_miss": 19
+        },
+        "n_excluded_ambiguous": 33,
+        "n_candidates": {
+          "pos": 44,
+          "neg": 189
+        }
+      },
+      "retrieval": {
+        "n": 55,
+        "n_objects_in_pool": 32,
+        "n_objects_referable": 20,
+        "n_unique_targets": 20,
+        "by_query_kind": {
+          "against_wall": 12,
+          "near_object": 25,
+          "label_unique": 14,
+          "near_anchor": 4
+        },
+        "n_dropped_nonunique": 31,
+        "n_dropped_ambiguous_band": 9
+      },
+      "description": {
+        "n": 32,
+        "needs_human_label": 32
+      },
+      "answerability": {
+        "relation": 0.511,
+        "retrieval": 0.691,
+        "description": 0.812,
+        "overall": 0.623,
+        "unanswerable_labels_involved": [
+          "closet doors",
+          "coatrack",
+          "folded ladder",
+          "instrument case",
+          "organizer shelf"
+        ]
+      }
+    },
+    "scene0593_00": {
+      "scene": "scene0593_00",
+      "alignment": "native",
+      "n_instances": 34,
+      "n_pool": 18,
+      "n_anchors": {
+        "door": 1,
+        "wall": 12,
+        "window": 2
+      },
+      "n_excluded_from_pool": {
+        "structural": 16,
+        "generic": 0,
+        "degenerate": 0
+      },
+      "verify_csv_rows": 31,
+      "relation": {
+        "n": 26,
+        "n_pos": 13,
+        "n_neg": 13,
+        "by_predicate": {
+          "near": 13,
+          "on": 3,
+          "above": 8,
+          "below": 2
+        },
+        "by_probe_type": {
+          "positive": 13,
+          "hard_negative_wrong_predicate": 13
+        },
+        "n_excluded_ambiguous": 17,
+        "n_candidates": {
+          "pos": 13,
+          "neg": 59
+        }
+      },
+      "retrieval": {
+        "n": 39,
+        "n_objects_in_pool": 18,
+        "n_objects_referable": 16,
+        "n_unique_targets": 16,
+        "by_query_kind": {
+          "against_wall": 11,
+          "near_object": 11,
+          "label_unique": 12,
+          "near_anchor": 5
+        },
+        "n_dropped_nonunique": 5,
+        "n_dropped_ambiguous_band": 3
+      },
+      "description": {
+        "n": 18,
+        "needs_human_label": 18
+      },
+      "answerability": {
+        "relation": 0.923,
+        "retrieval": 0.923,
+        "description": 0.944,
+        "overall": 0.928,
+        "unanswerable_labels_involved": [
+          "doorframe"
+        ]
+      }
+    },
+    "scene0231_00": {
+      "scene": "scene0231_00",
+      "alignment": "native",
+      "n_instances": 86,
+      "n_pool": 64,
+      "n_anchors": {
+        "door": 1,
+        "wall": 11,
+        "window": 3
+      },
+      "n_excluded_from_pool": {
+        "structural": 20,
+        "generic": 2,
+        "degenerate": 0
+      },
+      "verify_csv_rows": 80,
+      "relation": {
+        "n": 100,
+        "n_pos": 50,
+        "n_neg": 50,
+        "by_predicate": {
+          "near": 63,
+          "below": 11,
+          "above": 14,
+          "on": 12
+        },
+        "by_probe_type": {
+          "positive": 50,
+          "hard_negative_near_miss": 25,
+          "hard_negative_wrong_predicate": 25
+        },
+        "n_excluded_ambiguous": 91,
+        "n_candidates": {
+          "pos": 107,
+          "neg": 466
+        }
+      },
+      "retrieval": {
+        "n": 100,
+        "n_objects_in_pool": 64,
+        "n_objects_referable": 49,
+        "n_unique_targets": 49,
+        "by_query_kind": {
+          "near_object": 40,
+          "near_anchor": 7,
+          "against_wall": 20,
+          "label_unique": 33
+        },
+        "n_dropped_nonunique": 27,
+        "n_dropped_ambiguous_band": 11
+      },
+      "description": {
+        "n": 40,
+        "needs_human_label": 40
+      },
+      "answerability": {
+        "relation": 0.68,
+        "retrieval": 0.73,
+        "description": 0.775,
+        "overall": 0.717,
+        "unanswerable_labels_involved": [
+          "banana holder",
+          "breakfast bar",
+          "closet door",
+          "doorframe",
+          "kitchen island",
+          "lamp base",
+          "medal",
+          "rice cooker",
+          "yoga mat"
+        ]
+      }
+    }
+  },
+  "totals": {
+    "n_scenes_ok": 12,
+    "n_scenes_failed": 0,
+    "relation": 1001,
+    "relation_excluded_ambiguous": 706,
+    "retrieval": 781,
+    "retrieval_dropped_nonunique": 315,
+    "description": 387,
+    "verify_csv_rows": 743
+  }
+}

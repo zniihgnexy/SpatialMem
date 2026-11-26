@@ -1,0 +1,6906 @@
+{
+ "summary": {
+  "n_scenes": 287,
+  "median_build_seconds": 118,
+  "median_nodes": 60,
+  "median_kb": {
+   "queryable_index": 14.3,
+   "point_cloud": 2636.9,
+   "evidence_text_crops": 0.0,
+   "reconstruction_intermediates": 22505.7,
+   "source_frames": 1987.2
+  },
+  "total_gb": 7.89,
+  "queryable_total_mb": 4.07
+ },
+ "scenes": [
+  {
+   "scene": "09c1414f1b",
+   "n_frames": 64,
+   "n_layout_objects": 22,
+   "n_sweep_objects": 73,
+   "n_nodes": 105,
+   "build_seconds": 160,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 22,
+    "convert_inverse": 8,
+    "objects_dam": 84,
+    "total": 160
+   },
+   "bytes": {
+    "queryable_index": 24280,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1873590,
+    "reconstruction_intermediates": 23045896,
+    "source_frames": 3585959
+   }
+  },
+  {
+   "scene": "0d2ee665be",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 61,
+   "n_nodes": 73,
+   "build_seconds": 151,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 77,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 47,
+    "total": 151
+   },
+   "bytes": {
+    "queryable_index": 17525,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 260071,
+    "reconstruction_intermediates": 23081935,
+    "source_frames": 1908509
+   }
+  },
+  {
+   "scene": "13c3e046d7",
+   "n_frames": 64,
+   "n_layout_objects": 1,
+   "n_sweep_objects": 43,
+   "n_nodes": 48,
+   "build_seconds": 195,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 85,
+    "align": 3,
+    "spatiallm": 12,
+    "convert_inverse": 6,
+    "objects_dam": 87,
+    "total": 195
+   },
+   "bytes": {
+    "queryable_index": 11994,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3224601,
+    "reconstruction_intermediates": 23029733,
+    "source_frames": 2517365
+   }
+  },
+  {
+   "scene": "1ada7a0617",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 17,
+   "n_nodes": 28,
+   "build_seconds": 144,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 85,
+    "align": 2,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 35,
+    "total": 144
+   },
+   "bytes": {
+    "queryable_index": 7090,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 260501,
+    "reconstruction_intermediates": 23023091,
+    "source_frames": 1478135
+   }
+  },
+  {
+   "scene": "21d970d8de",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 24,
+   "n_nodes": 94,
+   "build_seconds": 149,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 85,
+    "align": 3,
+    "spatiallm": 36,
+    "convert_inverse": 8,
+    "objects_dam": 15,
+    "total": 149
+   },
+   "bytes": {
+    "queryable_index": 17049,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23168584,
+    "source_frames": 2378176
+   }
+  },
+  {
+   "scene": "25f3b7a318",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 53,
+   "n_nodes": 64,
+   "build_seconds": 275,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 208,
+    "total": 275
+   },
+   "bytes": {
+    "queryable_index": 15743,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3693157,
+    "reconstruction_intermediates": 23046798,
+    "source_frames": 2295539
+   }
+  },
+  {
+   "scene": "27dd4da69e",
+   "n_frames": 87,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 17,
+   "n_nodes": 24,
+   "build_seconds": 236,
+   "stage_seconds": {
+    "frames": 5,
+    "vggt_ba": 97,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 111,
+    "total": 236
+   },
+   "bytes": {
+    "queryable_index": 6439,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4560037,
+    "reconstruction_intermediates": 23045703,
+    "source_frames": 2266273
+   }
+  },
+  {
+   "scene": "286b55a2bf",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 14,
+   "n_nodes": 27,
+   "build_seconds": 269,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 79,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 6,
+    "objects_dam": 164,
+    "total": 269
+   },
+   "bytes": {
+    "queryable_index": 6804,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2525350,
+    "reconstruction_intermediates": 23106109,
+    "source_frames": 1542385
+   }
+  },
+  {
+   "scene": "31a2c91c43",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 5,
+   "n_nodes": 12,
+   "build_seconds": 121,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 83,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 121
+   },
+   "bytes": {
+    "queryable_index": 3717,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23150368,
+    "source_frames": 1394969
+   }
+  },
+  {
+   "scene": "3864514494",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 55,
+   "n_nodes": 71,
+   "build_seconds": 88,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 19,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 88
+   },
+   "bytes": {
+    "queryable_index": 17466,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23068593,
+    "source_frames": 2483238
+   }
+  },
+  {
+   "scene": "38d58a7a31",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 53,
+   "n_nodes": 68,
+   "build_seconds": 239,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 80,
+    "align": 2,
+    "spatiallm": 17,
+    "convert_inverse": 6,
+    "objects_dam": 131,
+    "total": 239
+   },
+   "bytes": {
+    "queryable_index": 16454,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2384905,
+    "reconstruction_intermediates": 23095550,
+    "source_frames": 2068714
+   }
+  },
+  {
+   "scene": "3db0a1c8f3",
+   "n_frames": 64,
+   "n_layout_objects": 0,
+   "n_sweep_objects": 58,
+   "n_nodes": 244,
+   "build_seconds": 192,
+   "stage_seconds": {
+    "frames": 4,
+    "vggt_ba": 83,
+    "align": 3,
+    "spatiallm": 84,
+    "convert_inverse": 6,
+    "objects_dam": 12,
+    "total": 192
+   },
+   "bytes": {
+    "queryable_index": 43827,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23063705,
+    "source_frames": 2185356
+   }
+  },
+  {
+   "scene": "3e8bba0176",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 30,
+   "n_nodes": 43,
+   "build_seconds": 136,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 83,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 26,
+    "total": 136
+   },
+   "bytes": {
+    "queryable_index": 10884,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 174959,
+    "reconstruction_intermediates": 23059999,
+    "source_frames": 1766785
+   }
+  },
+  {
+   "scene": "3f15a9266d",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 22,
+   "n_nodes": 30,
+   "build_seconds": 81,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 81
+   },
+   "bytes": {
+    "queryable_index": 7811,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23012598,
+    "source_frames": 3417195
+   }
+  },
+  {
+   "scene": "40aec5fffa",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 21,
+   "n_nodes": 36,
+   "build_seconds": 120,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 78,
+    "align": 2,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 120
+   },
+   "bytes": {
+    "queryable_index": 9110,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23054872,
+    "source_frames": 1611569
+   }
+  },
+  {
+   "scene": "41069025",
+   "n_frames": 64,
+   "n_layout_objects": 12,
+   "n_sweep_objects": 40,
+   "n_nodes": 62,
+   "build_seconds": 184,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 66,
+    "align": 3,
+    "spatiallm": 21,
+    "convert_inverse": 7,
+    "objects_dam": 85,
+    "total": 184
+   },
+   "bytes": {
+    "queryable_index": 14846,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1501089,
+    "reconstruction_intermediates": 23074822,
+    "source_frames": 1666550
+   }
+  },
+  {
+   "scene": "41069043",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 47,
+   "n_nodes": 93,
+   "build_seconds": 121,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 67,
+    "align": 3,
+    "spatiallm": 29,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 121
+   },
+   "bytes": {
+    "queryable_index": 19665,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23049959,
+    "source_frames": 1380915
+   }
+  },
+  {
+   "scene": "41069048",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 33,
+   "n_nodes": 40,
+   "build_seconds": 752,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 57,
+    "align": 2,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 671,
+    "total": 752
+   },
+   "bytes": {
+    "queryable_index": 10161,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 8918845,
+    "reconstruction_intermediates": 23096179,
+    "source_frames": 1677254
+   }
+  },
+  {
+   "scene": "41125700",
+   "n_frames": 64,
+   "n_layout_objects": 15,
+   "n_sweep_objects": 41,
+   "n_nodes": 66,
+   "build_seconds": 113,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 65,
+    "align": 3,
+    "spatiallm": 22,
+    "convert_inverse": 6,
+    "objects_dam": 15,
+    "total": 113
+   },
+   "bytes": {
+    "queryable_index": 15904,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23160180,
+    "source_frames": 2058739
+   }
+  },
+  {
+   "scene": "41125731",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 2,
+   "n_nodes": 15,
+   "build_seconds": 106,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 63,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 106
+   },
+   "bytes": {
+    "queryable_index": 4001,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23384123,
+    "source_frames": 1300580
+   }
+  },
+  {
+   "scene": "41125760",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 38,
+   "n_nodes": 48,
+   "build_seconds": 344,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 278,
+    "total": 344
+   },
+   "bytes": {
+    "queryable_index": 11954,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4362231,
+    "reconstruction_intermediates": 23037703,
+    "source_frames": 1928278
+   }
+  },
+  {
+   "scene": "41142280",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 29,
+   "n_nodes": 44,
+   "build_seconds": 98,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 31,
+    "total": 98
+   },
+   "bytes": {
+    "queryable_index": 10637,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 721893,
+    "reconstruction_intermediates": 23045803,
+    "source_frames": 1670418
+   }
+  },
+  {
+   "scene": "41159504",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 35,
+   "n_nodes": 47,
+   "build_seconds": 80,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 2,
+    "spatiallm": 15,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 80
+   },
+   "bytes": {
+    "queryable_index": 11524,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22954696,
+    "source_frames": 1798674
+   }
+  },
+  {
+   "scene": "41159525",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 75,
+   "n_nodes": 84,
+   "build_seconds": 79,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 79
+   },
+   "bytes": {
+    "queryable_index": 20277,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23050147,
+    "source_frames": 2363336
+   }
+  },
+  {
+   "scene": "41159530",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 40,
+   "n_nodes": 46,
+   "build_seconds": 362,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 78,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 260,
+    "total": 362
+   },
+   "bytes": {
+    "queryable_index": 11511,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4882081,
+    "reconstruction_intermediates": 22982717,
+    "source_frames": 2229085
+   }
+  },
+  {
+   "scene": "41159541",
+   "n_frames": 64,
+   "n_layout_objects": 0,
+   "n_sweep_objects": 62,
+   "n_nodes": 248,
+   "build_seconds": 145,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 39,
+    "align": 3,
+    "spatiallm": 83,
+    "convert_inverse": 6,
+    "objects_dam": 12,
+    "total": 145
+   },
+   "bytes": {
+    "queryable_index": 42415,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22931506,
+    "source_frames": 2769671
+   }
+  },
+  {
+   "scene": "41159555",
+   "n_frames": 64,
+   "n_layout_objects": 17,
+   "n_sweep_objects": 50,
+   "n_nodes": 71,
+   "build_seconds": 179,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 2,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 110,
+    "total": 179
+   },
+   "bytes": {
+    "queryable_index": 17133,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2701015,
+    "reconstruction_intermediates": 23078746,
+    "source_frames": 2486626
+   }
+  },
+  {
+   "scene": "41159572",
+   "n_frames": 64,
+   "n_layout_objects": 20,
+   "n_sweep_objects": 76,
+   "n_nodes": 103,
+   "build_seconds": 91,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 40,
+    "align": 2,
+    "spatiallm": 22,
+    "convert_inverse": 7,
+    "objects_dam": 17,
+    "total": 91
+   },
+   "bytes": {
+    "queryable_index": 24290,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23005753,
+    "source_frames": 3687419
+   }
+  },
+  {
+   "scene": "41254246",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 16,
+   "n_nodes": 28,
+   "build_seconds": 80,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 80
+   },
+   "bytes": {
+    "queryable_index": 7091,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22972180,
+    "source_frames": 1247891
+   }
+  },
+  {
+   "scene": "41254386",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 27,
+   "n_nodes": 34,
+   "build_seconds": 79,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 12,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 79
+   },
+   "bytes": {
+    "queryable_index": 8858,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22924438,
+    "source_frames": 1280534
+   }
+  },
+  {
+   "scene": "41254402",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 45,
+   "n_nodes": 60,
+   "build_seconds": 84,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 2,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 16,
+    "total": 84
+   },
+   "bytes": {
+    "queryable_index": 14662,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23056915,
+    "source_frames": 1625962
+   }
+  },
+  {
+   "scene": "41254432",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 38,
+   "n_nodes": 52,
+   "build_seconds": 87,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 18,
+    "total": 87
+   },
+   "bytes": {
+    "queryable_index": 12855,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22976353,
+    "source_frames": 1522617
+   }
+  },
+  {
+   "scene": "42444950",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 26,
+   "n_nodes": 39,
+   "build_seconds": 85,
+   "stage_seconds": {
+    "frames": 0,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 18,
+    "total": 85
+   },
+   "bytes": {
+    "queryable_index": 9929,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23184121,
+    "source_frames": 1544664
+   }
+  },
+  {
+   "scene": "42444954",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 4,
+   "n_nodes": 16,
+   "build_seconds": 86,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 45,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 6,
+    "objects_dam": 16,
+    "total": 86
+   },
+   "bytes": {
+    "queryable_index": 4451,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23190605,
+    "source_frames": 1261891
+   }
+  },
+  {
+   "scene": "42444976",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 72,
+   "n_nodes": 97,
+   "build_seconds": 92,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 47,
+    "align": 3,
+    "spatiallm": 20,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 92
+   },
+   "bytes": {
+    "queryable_index": 22439,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23039507,
+    "source_frames": 2221638
+   }
+  },
+  {
+   "scene": "42445026",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 49,
+   "n_nodes": 61,
+   "build_seconds": 89,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 47,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 16,
+    "total": 89
+   },
+   "bytes": {
+    "queryable_index": 14858,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23008390,
+    "source_frames": 1762219
+   }
+  },
+  {
+   "scene": "42445031",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 66,
+   "n_nodes": 90,
+   "build_seconds": 85,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 19,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 85
+   },
+   "bytes": {
+    "queryable_index": 20850,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23035584,
+    "source_frames": 2164117
+   }
+  },
+  {
+   "scene": "42445429",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 49,
+   "n_nodes": 58,
+   "build_seconds": 83,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 17,
+    "total": 83
+   },
+   "bytes": {
+    "queryable_index": 14153,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23021895,
+    "source_frames": 1925395
+   }
+  },
+  {
+   "scene": "42445981",
+   "n_frames": 64,
+   "n_layout_objects": 23,
+   "n_sweep_objects": 44,
+   "n_nodes": 77,
+   "build_seconds": 97,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 2,
+    "spatiallm": 24,
+    "convert_inverse": 7,
+    "objects_dam": 21,
+    "total": 97
+   },
+   "bytes": {
+    "queryable_index": 17828,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23129180,
+    "source_frames": 2442598
+   }
+  },
+  {
+   "scene": "42445984",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 59,
+   "n_nodes": 66,
+   "build_seconds": 90,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 52,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 90
+   },
+   "bytes": {
+    "queryable_index": 16023,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23056365,
+    "source_frames": 2454601
+   }
+  },
+  {
+   "scene": "42446049",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 53,
+   "n_nodes": 60,
+   "build_seconds": 89,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 50,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 89
+   },
+   "bytes": {
+    "queryable_index": 14813,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23114004,
+    "source_frames": 3172454
+   }
+  },
+  {
+   "scene": "42446056",
+   "n_frames": 74,
+   "n_layout_objects": 10,
+   "n_sweep_objects": 33,
+   "n_nodes": 47,
+   "build_seconds": 196,
+   "stage_seconds": {
+    "frames": 5,
+    "vggt_ba": 50,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 115,
+    "total": 196
+   },
+   "bytes": {
+    "queryable_index": 11706,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2622527,
+    "reconstruction_intermediates": 23138906,
+    "source_frames": 3498067
+   }
+  },
+  {
+   "scene": "42446103",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 84,
+   "n_nodes": 98,
+   "build_seconds": 81,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 81
+   },
+   "bytes": {
+    "queryable_index": 22739,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23042594,
+    "source_frames": 2580083
+   }
+  },
+  {
+   "scene": "42446116",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 32,
+   "n_nodes": 44,
+   "build_seconds": 85,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 17,
+    "total": 85
+   },
+   "bytes": {
+    "queryable_index": 11029,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23162511,
+    "source_frames": 2234695
+   }
+  },
+  {
+   "scene": "42446151",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 52,
+   "n_nodes": 100,
+   "build_seconds": 95,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 28,
+    "convert_inverse": 8,
+    "objects_dam": 14,
+    "total": 95
+   },
+   "bytes": {
+    "queryable_index": 21524,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23041506,
+    "source_frames": 2156327
+   }
+  },
+  {
+   "scene": "42446167",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 58,
+   "n_nodes": 86,
+   "build_seconds": 127,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 81,
+    "align": 3,
+    "spatiallm": 20,
+    "convert_inverse": 6,
+    "objects_dam": 16,
+    "total": 127
+   },
+   "bytes": {
+    "queryable_index": 19559,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22967682,
+    "source_frames": 1682898
+   }
+  },
+  {
+   "scene": "42446517",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 57,
+   "n_nodes": 72,
+   "build_seconds": 377,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 44,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 306,
+    "total": 377
+   },
+   "bytes": {
+    "queryable_index": 17498,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4838183,
+    "reconstruction_intermediates": 23050067,
+    "source_frames": 1736265
+   }
+  },
+  {
+   "scene": "42446529",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 39,
+   "n_nodes": 49,
+   "build_seconds": 524,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 458,
+    "total": 524
+   },
+   "bytes": {
+    "queryable_index": 12132,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 7799321,
+    "reconstruction_intermediates": 23024776,
+    "source_frames": 1732168
+   }
+  },
+  {
+   "scene": "42446535",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 19,
+   "n_nodes": 26,
+   "build_seconds": 117,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 55,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 38,
+    "total": 117
+   },
+   "bytes": {
+    "queryable_index": 6992,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 281423,
+    "reconstruction_intermediates": 23181410,
+    "source_frames": 1966473
+   }
+  },
+  {
+   "scene": "42446541",
+   "n_frames": 64,
+   "n_layout_objects": 15,
+   "n_sweep_objects": 65,
+   "n_nodes": 86,
+   "build_seconds": 362,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 55,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 6,
+    "objects_dam": 278,
+    "total": 362
+   },
+   "bytes": {
+    "queryable_index": 20497,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 6111824,
+    "reconstruction_intermediates": 23007607,
+    "source_frames": 2137661
+   }
+  },
+  {
+   "scene": "42897508",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 30,
+   "n_nodes": 36,
+   "build_seconds": 334,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 53,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 256,
+    "total": 334
+   },
+   "bytes": {
+    "queryable_index": 9246,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4152704,
+    "reconstruction_intermediates": 23140971,
+    "source_frames": 1766330
+   }
+  },
+  {
+   "scene": "42897528",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 49,
+   "n_nodes": 63,
+   "build_seconds": 234,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 48,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 159,
+    "total": 234
+   },
+   "bytes": {
+    "queryable_index": 15029,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 5756294,
+    "reconstruction_intermediates": 23042676,
+    "source_frames": 2082374
+   }
+  },
+  {
+   "scene": "42897538",
+   "n_frames": 64,
+   "n_layout_objects": 10,
+   "n_sweep_objects": 32,
+   "n_nodes": 48,
+   "build_seconds": 310,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 2,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 241,
+    "total": 310
+   },
+   "bytes": {
+    "queryable_index": 11973,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4746106,
+    "reconstruction_intermediates": 23034036,
+    "source_frames": 2202735
+   }
+  },
+  {
+   "scene": "42897550",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 32,
+   "n_nodes": 43,
+   "build_seconds": 210,
+   "stage_seconds": {
+    "frames": 0,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 143,
+    "total": 210
+   },
+   "bytes": {
+    "queryable_index": 10747,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2246446,
+    "reconstruction_intermediates": 23080664,
+    "source_frames": 1421789
+   }
+  },
+  {
+   "scene": "42897554",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 41,
+   "n_nodes": 49,
+   "build_seconds": 114,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 78,
+    "align": 3,
+    "spatiallm": 12,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 114
+   },
+   "bytes": {
+    "queryable_index": 12052,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23116447,
+    "source_frames": 2191338
+   }
+  },
+  {
+   "scene": "42897564",
+   "n_frames": 64,
+   "n_layout_objects": 13,
+   "n_sweep_objects": 45,
+   "n_nodes": 70,
+   "build_seconds": 91,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 20,
+    "convert_inverse": 7,
+    "objects_dam": 19,
+    "total": 91
+   },
+   "bytes": {
+    "queryable_index": 16542,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23088775,
+    "source_frames": 2302664
+   }
+  },
+  {
+   "scene": "42897629",
+   "n_frames": 77,
+   "n_layout_objects": 15,
+   "n_sweep_objects": 17,
+   "n_nodes": 83,
+   "build_seconds": 116,
+   "stage_seconds": {
+    "frames": 6,
+    "vggt_ba": 48,
+    "align": 3,
+    "spatiallm": 37,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 116
+   },
+   "bytes": {
+    "queryable_index": 16425,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23093507,
+    "source_frames": 3969381
+   }
+  },
+  {
+   "scene": "42897647",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 14,
+   "n_nodes": 25,
+   "build_seconds": 85,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 44,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 16,
+    "total": 85
+   },
+   "bytes": {
+    "queryable_index": 6665,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23116207,
+    "source_frames": 2635240
+   }
+  },
+  {
+   "scene": "42897688",
+   "n_frames": 64,
+   "n_layout_objects": 0,
+   "n_sweep_objects": 4,
+   "n_nodes": 190,
+   "build_seconds": 153,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 44,
+    "align": 2,
+    "spatiallm": 84,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 153
+   },
+   "bytes": {
+    "queryable_index": 28350,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23168457,
+    "source_frames": 2274104
+   }
+  },
+  {
+   "scene": "42897692",
+   "n_frames": 96,
+   "n_layout_objects": 29,
+   "n_sweep_objects": 23,
+   "n_nodes": 66,
+   "build_seconds": 112,
+   "stage_seconds": {
+    "frames": 4,
+    "vggt_ba": 55,
+    "align": 3,
+    "spatiallm": 27,
+    "convert_inverse": 6,
+    "objects_dam": 17,
+    "total": 112
+   },
+   "bytes": {
+    "queryable_index": 15060,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23134316,
+    "source_frames": 3367015
+   }
+  },
+  {
+   "scene": "42898486",
+   "n_frames": 64,
+   "n_layout_objects": 15,
+   "n_sweep_objects": 42,
+   "n_nodes": 63,
+   "build_seconds": 89,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 19,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 89
+   },
+   "bytes": {
+    "queryable_index": 15510,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23166985,
+    "source_frames": 1898610
+   }
+  },
+  {
+   "scene": "42898527",
+   "n_frames": 64,
+   "n_layout_objects": 13,
+   "n_sweep_objects": 32,
+   "n_nodes": 51,
+   "build_seconds": 167,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 97,
+    "total": 167
+   },
+   "bytes": {
+    "queryable_index": 12167,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1502729,
+    "reconstruction_intermediates": 23185097,
+    "source_frames": 2239268
+   }
+  },
+  {
+   "scene": "42898544",
+   "n_frames": 64,
+   "n_layout_objects": 13,
+   "n_sweep_objects": 30,
+   "n_nodes": 51,
+   "build_seconds": 91,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 46,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 16,
+    "total": 91
+   },
+   "bytes": {
+    "queryable_index": 12157,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23100389,
+    "source_frames": 1921419
+   }
+  },
+  {
+   "scene": "42898581",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 30,
+   "n_nodes": 47,
+   "build_seconds": 92,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 47,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 6,
+    "objects_dam": 16,
+    "total": 92
+   },
+   "bytes": {
+    "queryable_index": 11442,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23099594,
+    "source_frames": 2087318
+   }
+  },
+  {
+   "scene": "42898817",
+   "n_frames": 64,
+   "n_layout_objects": 16,
+   "n_sweep_objects": 58,
+   "n_nodes": 86,
+   "build_seconds": 94,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 46,
+    "align": 3,
+    "spatiallm": 22,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 94
+   },
+   "bytes": {
+    "queryable_index": 20243,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23052885,
+    "source_frames": 2028165
+   }
+  },
+  {
+   "scene": "42898826",
+   "n_frames": 64,
+   "n_layout_objects": 12,
+   "n_sweep_objects": 54,
+   "n_nodes": 82,
+   "build_seconds": 84,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 19,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 84
+   },
+   "bytes": {
+    "queryable_index": 18905,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23057507,
+    "source_frames": 1415614
+   }
+  },
+  {
+   "scene": "42898849",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 81,
+   "n_nodes": 101,
+   "build_seconds": 98,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 8,
+    "objects_dam": 27,
+    "total": 98
+   },
+   "bytes": {
+    "queryable_index": 23997,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23004613,
+    "source_frames": 2176716
+   }
+  },
+  {
+   "scene": "42898869",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 88,
+   "n_nodes": 107,
+   "build_seconds": 111,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 67,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 111
+   },
+   "bytes": {
+    "queryable_index": 25078,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23080872,
+    "source_frames": 2112072
+   }
+  },
+  {
+   "scene": "42899461",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 6,
+   "n_nodes": 14,
+   "build_seconds": 103,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 64,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 103
+   },
+   "bytes": {
+    "queryable_index": 4041,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23031135,
+    "source_frames": 2125133
+   }
+  },
+  {
+   "scene": "42899612",
+   "n_frames": 64,
+   "n_layout_objects": 10,
+   "n_sweep_objects": 44,
+   "n_nodes": 62,
+   "build_seconds": 109,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 67,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 109
+   },
+   "bytes": {
+    "queryable_index": 14786,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22952378,
+    "source_frames": 2273740
+   }
+  },
+  {
+   "scene": "42899617",
+   "n_frames": 64,
+   "n_layout_objects": 1,
+   "n_sweep_objects": 33,
+   "n_nodes": 38,
+   "build_seconds": 98,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 61,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 98
+   },
+   "bytes": {
+    "queryable_index": 9713,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23031562,
+    "source_frames": 1555206
+   }
+  },
+  {
+   "scene": "42899685",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 44,
+   "n_nodes": 65,
+   "build_seconds": 404,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 2,
+    "spatiallm": 19,
+    "convert_inverse": 7,
+    "objects_dam": 333,
+    "total": 404
+   },
+   "bytes": {
+    "queryable_index": 15569,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 5398037,
+    "reconstruction_intermediates": 23080479,
+    "source_frames": 1848062
+   }
+  },
+  {
+   "scene": "42899696",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 29,
+   "n_nodes": 49,
+   "build_seconds": 316,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 39,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 8,
+    "objects_dam": 247,
+    "total": 316
+   },
+   "bytes": {
+    "queryable_index": 11651,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3197111,
+    "reconstruction_intermediates": 23100384,
+    "source_frames": 1487578
+   }
+  },
+  {
+   "scene": "42899698",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 25,
+   "n_nodes": 34,
+   "build_seconds": 95,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 56,
+    "align": 2,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 95
+   },
+   "bytes": {
+    "queryable_index": 8540,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23148022,
+    "source_frames": 1549545
+   }
+  },
+  {
+   "scene": "42899712",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 31,
+   "n_nodes": 52,
+   "build_seconds": 399,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 98,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 271,
+    "total": 399
+   },
+   "bytes": {
+    "queryable_index": 12312,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3835767,
+    "reconstruction_intermediates": 23015002,
+    "source_frames": 1502532
+   }
+  },
+  {
+   "scene": "42899720",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 14,
+   "n_nodes": 26,
+   "build_seconds": 284,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 52,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 206,
+    "total": 284
+   },
+   "bytes": {
+    "queryable_index": 6566,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1659215,
+    "reconstruction_intermediates": 23147662,
+    "source_frames": 1574752
+   }
+  },
+  {
+   "scene": "42899725",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 17,
+   "n_nodes": 24,
+   "build_seconds": 400,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 57,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 318,
+    "total": 400
+   },
+   "bytes": {
+    "queryable_index": 6461,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 5148977,
+    "reconstruction_intermediates": 23024624,
+    "source_frames": 1852748
+   }
+  },
+  {
+   "scene": "42899729",
+   "n_frames": 64,
+   "n_layout_objects": 10,
+   "n_sweep_objects": 15,
+   "n_nodes": 31,
+   "build_seconds": 112,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 45,
+    "total": 112
+   },
+   "bytes": {
+    "queryable_index": 7855,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 340396,
+    "reconstruction_intermediates": 23004626,
+    "source_frames": 1270645
+   }
+  },
+  {
+   "scene": "42899739",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 24,
+   "n_nodes": 35,
+   "build_seconds": 241,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 51,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 6,
+    "objects_dam": 165,
+    "total": 241
+   },
+   "bytes": {
+    "queryable_index": 8910,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2328813,
+    "reconstruction_intermediates": 23053435,
+    "source_frames": 1254635
+   }
+  },
+  {
+   "scene": "44358436",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 72,
+   "n_nodes": 79,
+   "build_seconds": 94,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 56,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 94
+   },
+   "bytes": {
+    "queryable_index": 19184,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23002926,
+    "source_frames": 2221935
+   }
+  },
+  {
+   "scene": "44358442",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 63,
+   "n_nodes": 78,
+   "build_seconds": 95,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 52,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 95
+   },
+   "bytes": {
+    "queryable_index": 18907,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22971927,
+    "source_frames": 2988617
+   }
+  },
+  {
+   "scene": "44358451",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 44,
+   "n_nodes": 54,
+   "build_seconds": 175,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 53,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 6,
+    "objects_dam": 97,
+    "total": 175
+   },
+   "bytes": {
+    "queryable_index": 13380,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2580143,
+    "reconstruction_intermediates": 23014032,
+    "source_frames": 2921894
+   }
+  },
+  {
+   "scene": "44358499",
+   "n_frames": 64,
+   "n_layout_objects": 15,
+   "n_sweep_objects": 62,
+   "n_nodes": 89,
+   "build_seconds": 90,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 2,
+    "spatiallm": 21,
+    "convert_inverse": 7,
+    "objects_dam": 17,
+    "total": 90
+   },
+   "bytes": {
+    "queryable_index": 20825,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23038064,
+    "source_frames": 2174311
+   }
+  },
+  {
+   "scene": "44358518",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 77,
+   "n_nodes": 95,
+   "build_seconds": 89,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 18,
+    "total": 89
+   },
+   "bytes": {
+    "queryable_index": 22842,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22946202,
+    "source_frames": 2672867
+   }
+  },
+  {
+   "scene": "44358536",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 55,
+   "n_nodes": 70,
+   "build_seconds": 87,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 45,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 87
+   },
+   "bytes": {
+    "queryable_index": 16723,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23066359,
+    "source_frames": 1623309
+   }
+  },
+  {
+   "scene": "44358582",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 46,
+   "n_nodes": 61,
+   "build_seconds": 118,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 44,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 47,
+    "total": 118
+   },
+   "bytes": {
+    "queryable_index": 15065,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 824424,
+    "reconstruction_intermediates": 23049215,
+    "source_frames": 2072794
+   }
+  },
+  {
+   "scene": "45260856",
+   "n_frames": 64,
+   "n_layout_objects": 17,
+   "n_sweep_objects": 78,
+   "n_nodes": 101,
+   "build_seconds": 89,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 20,
+    "convert_inverse": 6,
+    "objects_dam": 17,
+    "total": 89
+   },
+   "bytes": {
+    "queryable_index": 24111,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23036283,
+    "source_frames": 3352417
+   }
+  },
+  {
+   "scene": "45260900",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 61,
+   "n_nodes": 70,
+   "build_seconds": 83,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 2,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 18,
+    "total": 83
+   },
+   "bytes": {
+    "queryable_index": 16954,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23002176,
+    "source_frames": 2081694
+   }
+  },
+  {
+   "scene": "45260905",
+   "n_frames": 64,
+   "n_layout_objects": 16,
+   "n_sweep_objects": 86,
+   "n_nodes": 125,
+   "build_seconds": 98,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 26,
+    "convert_inverse": 7,
+    "objects_dam": 18,
+    "total": 98
+   },
+   "bytes": {
+    "queryable_index": 27670,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23050790,
+    "source_frames": 3071541
+   }
+  },
+  {
+   "scene": "45260928",
+   "n_frames": 64,
+   "n_layout_objects": 16,
+   "n_sweep_objects": 87,
+   "n_nodes": 117,
+   "build_seconds": 165,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 50,
+    "align": 3,
+    "spatiallm": 22,
+    "convert_inverse": 7,
+    "objects_dam": 82,
+    "total": 165
+   },
+   "bytes": {
+    "queryable_index": 27319,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3636484,
+    "reconstruction_intermediates": 23000355,
+    "source_frames": 3051674
+   }
+  },
+  {
+   "scene": "45261121",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 67,
+   "n_nodes": 77,
+   "build_seconds": 320,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 49,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 245,
+    "total": 320
+   },
+   "bytes": {
+    "queryable_index": 18783,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2894739,
+    "reconstruction_intermediates": 23017906,
+    "source_frames": 1790793
+   }
+  },
+  {
+   "scene": "45261142",
+   "n_frames": 64,
+   "n_layout_objects": 16,
+   "n_sweep_objects": 73,
+   "n_nodes": 96,
+   "build_seconds": 91,
+   "stage_seconds": {
+    "frames": 0,
+    "vggt_ba": 47,
+    "align": 2,
+    "spatiallm": 19,
+    "convert_inverse": 7,
+    "objects_dam": 16,
+    "total": 91
+   },
+   "bytes": {
+    "queryable_index": 22574,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23070497,
+    "source_frames": 1806677
+   }
+  },
+  {
+   "scene": "45261150",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 8,
+   "n_nodes": 34,
+   "build_seconds": 85,
+   "stage_seconds": {
+    "frames": 0,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 20,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 85
+   },
+   "bytes": {
+    "queryable_index": 7817,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23094347,
+    "source_frames": 1051216
+   }
+  },
+  {
+   "scene": "45261182",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 34,
+   "n_nodes": 43,
+   "build_seconds": 80,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 15,
+    "total": 80
+   },
+   "bytes": {
+    "queryable_index": 10648,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23055248,
+    "source_frames": 1584615
+   }
+  },
+  {
+   "scene": "45261575",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 57,
+   "n_nodes": 70,
+   "build_seconds": 84,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 84
+   },
+   "bytes": {
+    "queryable_index": 16902,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23110313,
+    "source_frames": 1502003
+   }
+  },
+  {
+   "scene": "45261594",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 37,
+   "n_nodes": 44,
+   "build_seconds": 76,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 12,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 76
+   },
+   "bytes": {
+    "queryable_index": 11076,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23042661,
+    "source_frames": 1350884
+   }
+  },
+  {
+   "scene": "45261620",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 2,
+   "n_nodes": 11,
+   "build_seconds": 118,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 80,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 118
+   },
+   "bytes": {
+    "queryable_index": 3384,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23115783,
+    "source_frames": 2149697
+   }
+  },
+  {
+   "scene": "45261637",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 43,
+   "n_nodes": 57,
+   "build_seconds": 82,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 82
+   },
+   "bytes": {
+    "queryable_index": 13796,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23095893,
+    "source_frames": 1467939
+   }
+  },
+  {
+   "scene": "45662924",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 70,
+   "n_nodes": 88,
+   "build_seconds": 84,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 84
+   },
+   "bytes": {
+    "queryable_index": 20752,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23073925,
+    "source_frames": 2082346
+   }
+  },
+  {
+   "scene": "45662943",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 40,
+   "n_nodes": 55,
+   "build_seconds": 84,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 84
+   },
+   "bytes": {
+    "queryable_index": 13516,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22993949,
+    "source_frames": 1955090
+   }
+  },
+  {
+   "scene": "45662970",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 51,
+   "n_nodes": 73,
+   "build_seconds": 92,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 19,
+    "convert_inverse": 7,
+    "objects_dam": 21,
+    "total": 92
+   },
+   "bytes": {
+    "queryable_index": 17180,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23039927,
+    "source_frames": 2112149
+   }
+  },
+  {
+   "scene": "45662987",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 44,
+   "n_nodes": 62,
+   "build_seconds": 103,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 57,
+    "align": 3,
+    "spatiallm": 19,
+    "convert_inverse": 7,
+    "objects_dam": 16,
+    "total": 103
+   },
+   "bytes": {
+    "queryable_index": 14916,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23051840,
+    "source_frames": 2014775
+   }
+  },
+  {
+   "scene": "45663105",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 45,
+   "n_nodes": 52,
+   "build_seconds": 506,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 57,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 423,
+    "total": 506
+   },
+   "bytes": {
+    "queryable_index": 12836,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 5405470,
+    "reconstruction_intermediates": 23037546,
+    "source_frames": 2201640
+   }
+  },
+  {
+   "scene": "45663114",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 56,
+   "n_nodes": 70,
+   "build_seconds": 100,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 58,
+    "align": 2,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 100
+   },
+   "bytes": {
+    "queryable_index": 16829,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23101053,
+    "source_frames": 2021185
+   }
+  },
+  {
+   "scene": "45663154",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 73,
+   "n_nodes": 93,
+   "build_seconds": 89,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 45,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 89
+   },
+   "bytes": {
+    "queryable_index": 21864,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22999310,
+    "source_frames": 2845744
+   }
+  },
+  {
+   "scene": "45663164",
+   "n_frames": 64,
+   "n_layout_objects": 10,
+   "n_sweep_objects": 69,
+   "n_nodes": 87,
+   "build_seconds": 89,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 44,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 89
+   },
+   "bytes": {
+    "queryable_index": 20767,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23040875,
+    "source_frames": 2281463
+   }
+  },
+  {
+   "scene": "45b0dac5e3",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 3,
+   "n_nodes": 11,
+   "build_seconds": 77,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 2,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 77
+   },
+   "bytes": {
+    "queryable_index": 3412,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23118943,
+    "source_frames": 2301606
+   }
+  },
+  {
+   "scene": "47115460",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 71,
+   "n_nodes": 80,
+   "build_seconds": 80,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 80
+   },
+   "bytes": {
+    "queryable_index": 19400,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23027322,
+    "source_frames": 2804188
+   }
+  },
+  {
+   "scene": "47115469",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 53,
+   "n_nodes": 61,
+   "build_seconds": 81,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 43,
+    "align": 2,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 81
+   },
+   "bytes": {
+    "queryable_index": 15056,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22977250,
+    "source_frames": 2274171
+   }
+  },
+  {
+   "scene": "47115525",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 55,
+   "n_nodes": 109,
+   "build_seconds": 96,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 28,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 96
+   },
+   "bytes": {
+    "queryable_index": 22438,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23098318,
+    "source_frames": 2724465
+   }
+  },
+  {
+   "scene": "47115543",
+   "n_frames": 64,
+   "n_layout_objects": 13,
+   "n_sweep_objects": 54,
+   "n_nodes": 87,
+   "build_seconds": 89,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 23,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 89
+   },
+   "bytes": {
+    "queryable_index": 19621,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23048645,
+    "source_frames": 2845343
+   }
+  },
+  {
+   "scene": "47204552",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 42,
+   "n_nodes": 62,
+   "build_seconds": 87,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 20,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 87
+   },
+   "bytes": {
+    "queryable_index": 15436,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23060190,
+    "source_frames": 2029564
+   }
+  },
+  {
+   "scene": "47204566",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 66,
+   "n_nodes": 79,
+   "build_seconds": 80,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 80
+   },
+   "bytes": {
+    "queryable_index": 18877,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23089800,
+    "source_frames": 2245645
+   }
+  },
+  {
+   "scene": "47204578",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 59,
+   "n_nodes": 68,
+   "build_seconds": 83,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 17,
+    "total": 83
+   },
+   "bytes": {
+    "queryable_index": 16418,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23040643,
+    "source_frames": 1853886
+   }
+  },
+  {
+   "scene": "47204607",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 50,
+   "n_nodes": 77,
+   "build_seconds": 90,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 20,
+    "convert_inverse": 8,
+    "objects_dam": 16,
+    "total": 90
+   },
+   "bytes": {
+    "queryable_index": 17902,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23061186,
+    "source_frames": 3013947
+   }
+  },
+  {
+   "scene": "47331063",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 13,
+   "n_nodes": 27,
+   "build_seconds": 89,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 47,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 89
+   },
+   "bytes": {
+    "queryable_index": 7111,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 242894,
+    "reconstruction_intermediates": 23113114,
+    "source_frames": 2164738
+   }
+  },
+  {
+   "scene": "47331068",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 30,
+   "n_nodes": 38,
+   "build_seconds": 179,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 48,
+    "align": 2,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 108,
+    "total": 179
+   },
+   "bytes": {
+    "queryable_index": 9676,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1106999,
+    "reconstruction_intermediates": 23082621,
+    "source_frames": 1836794
+   }
+  },
+  {
+   "scene": "47331262",
+   "n_frames": 64,
+   "n_layout_objects": 19,
+   "n_sweep_objects": 41,
+   "n_nodes": 64,
+   "build_seconds": 215,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 145,
+    "total": 215
+   },
+   "bytes": {
+    "queryable_index": 15215,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3191782,
+    "reconstruction_intermediates": 23019064,
+    "source_frames": 1974299
+   }
+  },
+  {
+   "scene": "47331316",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 32,
+   "n_nodes": 43,
+   "build_seconds": 440,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 372,
+    "total": 440
+   },
+   "bytes": {
+    "queryable_index": 10756,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 5520238,
+    "reconstruction_intermediates": 23017473,
+    "source_frames": 1733036
+   }
+  },
+  {
+   "scene": "47331319",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 66,
+   "n_nodes": 98,
+   "build_seconds": 200,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 22,
+    "convert_inverse": 7,
+    "objects_dam": 124,
+    "total": 200
+   },
+   "bytes": {
+    "queryable_index": 22125,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1901426,
+    "reconstruction_intermediates": 23115106,
+    "source_frames": 1921434
+   }
+  },
+  {
+   "scene": "47331331",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 26,
+   "n_nodes": 39,
+   "build_seconds": 292,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 224,
+    "total": 292
+   },
+   "bytes": {
+    "queryable_index": 9614,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4322185,
+    "reconstruction_intermediates": 23065417,
+    "source_frames": 2227342
+   }
+  },
+  {
+   "scene": "47331336",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 38,
+   "n_nodes": 97,
+   "build_seconds": 139,
+   "stage_seconds": {
+    "frames": 0,
+    "vggt_ba": 81,
+    "align": 3,
+    "spatiallm": 33,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 139
+   },
+   "bytes": {
+    "queryable_index": 19541,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23019994,
+    "source_frames": 1312969
+   }
+  },
+  {
+   "scene": "47331644",
+   "n_frames": 64,
+   "n_layout_objects": 17,
+   "n_sweep_objects": 65,
+   "n_nodes": 86,
+   "build_seconds": 381,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 80,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 270,
+    "total": 381
+   },
+   "bytes": {
+    "queryable_index": 20675,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 8650086,
+    "reconstruction_intermediates": 23137627,
+    "source_frames": 2883338
+   }
+  },
+  {
+   "scene": "47331654",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 69,
+   "n_nodes": 82,
+   "build_seconds": 83,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 2,
+    "spatiallm": 16,
+    "convert_inverse": 6,
+    "objects_dam": 16,
+    "total": 83
+   },
+   "bytes": {
+    "queryable_index": 19822,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23133458,
+    "source_frames": 2791719
+   }
+  },
+  {
+   "scene": "47331668",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 53,
+   "n_nodes": 71,
+   "build_seconds": 91,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 48,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 6,
+    "objects_dam": 15,
+    "total": 91
+   },
+   "bytes": {
+    "queryable_index": 16802,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23032763,
+    "source_frames": 2265613
+   }
+  },
+  {
+   "scene": "47331970",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 52,
+   "n_nodes": 77,
+   "build_seconds": 132,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 85,
+    "align": 3,
+    "spatiallm": 20,
+    "convert_inverse": 6,
+    "objects_dam": 15,
+    "total": 132
+   },
+   "bytes": {
+    "queryable_index": 18005,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23126352,
+    "source_frames": 2453888
+   }
+  },
+  {
+   "scene": "47331972",
+   "n_frames": 64,
+   "n_layout_objects": 18,
+   "n_sweep_objects": 39,
+   "n_nodes": 65,
+   "build_seconds": 91,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 21,
+    "convert_inverse": 7,
+    "objects_dam": 16,
+    "total": 91
+   },
+   "bytes": {
+    "queryable_index": 15738,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23153914,
+    "source_frames": 2238697
+   }
+  },
+  {
+   "scene": "47331990",
+   "n_frames": 64,
+   "n_layout_objects": 10,
+   "n_sweep_objects": 41,
+   "n_nodes": 57,
+   "build_seconds": 149,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 79,
+    "total": 149
+   },
+   "bytes": {
+    "queryable_index": 13829,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1084079,
+    "reconstruction_intermediates": 23134990,
+    "source_frames": 1978351
+   }
+  },
+  {
+   "scene": "47332005",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 22,
+   "n_nodes": 32,
+   "build_seconds": 79,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 79
+   },
+   "bytes": {
+    "queryable_index": 8145,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23179847,
+    "source_frames": 2056948
+   }
+  },
+  {
+   "scene": "47332886",
+   "n_frames": 64,
+   "n_layout_objects": 10,
+   "n_sweep_objects": 45,
+   "n_nodes": 61,
+   "build_seconds": 251,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 183,
+    "total": 251
+   },
+   "bytes": {
+    "queryable_index": 14885,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 5749119,
+    "reconstruction_intermediates": 23142703,
+    "source_frames": 2394056
+   }
+  },
+  {
+   "scene": "47332899",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 51,
+   "n_nodes": 65,
+   "build_seconds": 86,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 17,
+    "total": 86
+   },
+   "bytes": {
+    "queryable_index": 15575,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23087262,
+    "source_frames": 1975768
+   }
+  },
+  {
+   "scene": "47332901",
+   "n_frames": 64,
+   "n_layout_objects": 1,
+   "n_sweep_objects": 11,
+   "n_nodes": 16,
+   "build_seconds": 78,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 12,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 78
+   },
+   "bytes": {
+    "queryable_index": 4627,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23169538,
+    "source_frames": 1659849
+   }
+  },
+  {
+   "scene": "47332918",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 42,
+   "n_nodes": 53,
+   "build_seconds": 84,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 44,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 84
+   },
+   "bytes": {
+    "queryable_index": 13198,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23098386,
+    "source_frames": 1596261
+   }
+  },
+  {
+   "scene": "47333436",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 27,
+   "n_nodes": 42,
+   "build_seconds": 252,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 44,
+    "align": 2,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 181,
+    "total": 252
+   },
+   "bytes": {
+    "queryable_index": 10309,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 6383704,
+    "reconstruction_intermediates": 23084370,
+    "source_frames": 3603727
+   }
+  },
+  {
+   "scene": "47333441",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 49,
+   "n_nodes": 70,
+   "build_seconds": 232,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 19,
+    "convert_inverse": 8,
+    "objects_dam": 159,
+    "total": 232
+   },
+   "bytes": {
+    "queryable_index": 16733,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1984457,
+    "reconstruction_intermediates": 23120592,
+    "source_frames": 2314561
+   }
+  },
+  {
+   "scene": "47333457",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 71,
+   "n_nodes": 89,
+   "build_seconds": 87,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 16,
+    "total": 87
+   },
+   "bytes": {
+    "queryable_index": 21336,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23113245,
+    "source_frames": 3238635
+   }
+  },
+  {
+   "scene": "47333899",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 65,
+   "n_nodes": 77,
+   "build_seconds": 300,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 45,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 6,
+    "objects_dam": 230,
+    "total": 300
+   },
+   "bytes": {
+    "queryable_index": 18442,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3496426,
+    "reconstruction_intermediates": 23145355,
+    "source_frames": 2192292
+   }
+  },
+  {
+   "scene": "47333918",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 47,
+   "n_nodes": 65,
+   "build_seconds": 87,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 87
+   },
+   "bytes": {
+    "queryable_index": 15616,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23092801,
+    "source_frames": 2263619
+   }
+  },
+  {
+   "scene": "47333924",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 42,
+   "n_nodes": 53,
+   "build_seconds": 178,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 113,
+    "total": 178
+   },
+   "bytes": {
+    "queryable_index": 12974,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1590599,
+    "reconstruction_intermediates": 23144560,
+    "source_frames": 2003735
+   }
+  },
+  {
+   "scene": "47333932",
+   "n_frames": 64,
+   "n_layout_objects": 10,
+   "n_sweep_objects": 51,
+   "n_nodes": 68,
+   "build_seconds": 89,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 45,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 89
+   },
+   "bytes": {
+    "queryable_index": 16515,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23111894,
+    "source_frames": 2401164
+   }
+  },
+  {
+   "scene": "47333940",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 45,
+   "n_nodes": 58,
+   "build_seconds": 83,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 6,
+    "objects_dam": 15,
+    "total": 83
+   },
+   "bytes": {
+    "queryable_index": 14103,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23101547,
+    "source_frames": 1764206
+   }
+  },
+  {
+   "scene": "47334096",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 23,
+   "n_nodes": 38,
+   "build_seconds": 82,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 2,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 82
+   },
+   "bytes": {
+    "queryable_index": 9508,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23182231,
+    "source_frames": 1523623
+   }
+  },
+  {
+   "scene": "47334103",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 41,
+   "n_nodes": 87,
+   "build_seconds": 243,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 79,
+    "align": 3,
+    "spatiallm": 28,
+    "convert_inverse": 7,
+    "objects_dam": 124,
+    "total": 243
+   },
+   "bytes": {
+    "queryable_index": 18676,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1950445,
+    "reconstruction_intermediates": 23141486,
+    "source_frames": 2071057
+   }
+  },
+  {
+   "scene": "47334107",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 23,
+   "n_nodes": 35,
+   "build_seconds": 346,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 278,
+    "total": 346
+   },
+   "bytes": {
+    "queryable_index": 8844,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2873254,
+    "reconstruction_intermediates": 23083920,
+    "source_frames": 1856572
+   }
+  },
+  {
+   "scene": "47334117",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 24,
+   "n_nodes": 41,
+   "build_seconds": 89,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 43,
+    "align": 2,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 19,
+    "total": 89
+   },
+   "bytes": {
+    "queryable_index": 10084,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23110594,
+    "source_frames": 1994920
+   }
+  },
+  {
+   "scene": "47334238",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 33,
+   "n_nodes": 52,
+   "build_seconds": 93,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 43,
+    "align": 2,
+    "spatiallm": 19,
+    "convert_inverse": 7,
+    "objects_dam": 20,
+    "total": 93
+   },
+   "bytes": {
+    "queryable_index": 12801,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23123639,
+    "source_frames": 2570528
+   }
+  },
+  {
+   "scene": "47334239",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 32,
+   "n_nodes": 43,
+   "build_seconds": 84,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 45,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 84
+   },
+   "bytes": {
+    "queryable_index": 10746,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23112341,
+    "source_frames": 1798124
+   }
+  },
+  {
+   "scene": "47334254",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 49,
+   "n_nodes": 58,
+   "build_seconds": 87,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 49,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 87
+   },
+   "bytes": {
+    "queryable_index": 14263,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23091695,
+    "source_frames": 1993808
+   }
+  },
+  {
+   "scene": "47334362",
+   "n_frames": 64,
+   "n_layout_objects": 13,
+   "n_sweep_objects": 31,
+   "n_nodes": 84,
+   "build_seconds": 97,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 28,
+    "convert_inverse": 7,
+    "objects_dam": 16,
+    "total": 97
+   },
+   "bytes": {
+    "queryable_index": 17047,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23198323,
+    "source_frames": 2065975
+   }
+  },
+  {
+   "scene": "47334372",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 29,
+   "n_nodes": 42,
+   "build_seconds": 105,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 38,
+    "total": 105
+   },
+   "bytes": {
+    "queryable_index": 10660,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 230006,
+    "reconstruction_intermediates": 23096356,
+    "source_frames": 2297803
+   }
+  },
+  {
+   "scene": "47334380",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 43,
+   "n_nodes": 56,
+   "build_seconds": 107,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 43,
+    "align": 2,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 38,
+    "total": 107
+   },
+   "bytes": {
+    "queryable_index": 13585,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 462857,
+    "reconstruction_intermediates": 23135453,
+    "source_frames": 2847194
+   }
+  },
+  {
+   "scene": "47429904",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 1,
+   "n_nodes": 10,
+   "build_seconds": 120,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 81,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 120
+   },
+   "bytes": {
+    "queryable_index": 3263,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23275550,
+    "source_frames": 1130203
+   }
+  },
+  {
+   "scene": "47429912",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 13,
+   "n_nodes": 26,
+   "build_seconds": 300,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 2,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 233,
+    "total": 300
+   },
+   "bytes": {
+    "queryable_index": 6463,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1812994,
+    "reconstruction_intermediates": 23166670,
+    "source_frames": 1416877
+   }
+  },
+  {
+   "scene": "47429922",
+   "n_frames": 64,
+   "n_layout_objects": 1,
+   "n_sweep_objects": 4,
+   "n_nodes": 13,
+   "build_seconds": 120,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 82,
+    "align": 4,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 120
+   },
+   "bytes": {
+    "queryable_index": 3537,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23263933,
+    "source_frames": 1418694
+   }
+  },
+  {
+   "scene": "47429977",
+   "n_frames": 64,
+   "n_layout_objects": 21,
+   "n_sweep_objects": 10,
+   "n_nodes": 82,
+   "build_seconds": 147,
+   "stage_seconds": {
+    "frames": 0,
+    "vggt_ba": 84,
+    "align": 3,
+    "spatiallm": 38,
+    "convert_inverse": 6,
+    "objects_dam": 16,
+    "total": 147
+   },
+   "bytes": {
+    "queryable_index": 15715,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23203212,
+    "source_frames": 1090220
+   }
+  },
+  {
+   "scene": "47429992",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 18,
+   "n_nodes": 26,
+   "build_seconds": 82,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 44,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 82
+   },
+   "bytes": {
+    "queryable_index": 6838,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23202529,
+    "source_frames": 1456143
+   }
+  },
+  {
+   "scene": "47429998",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 21,
+   "n_nodes": 37,
+   "build_seconds": 84,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 44,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 84
+   },
+   "bytes": {
+    "queryable_index": 8977,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23179965,
+    "source_frames": 1253173
+   }
+  },
+  {
+   "scene": "47430007",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 7,
+   "n_nodes": 14,
+   "build_seconds": 128,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 61,
+    "total": 128
+   },
+   "bytes": {
+    "queryable_index": 4142,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 953819,
+    "reconstruction_intermediates": 23210973,
+    "source_frames": 1171027
+   }
+  },
+  {
+   "scene": "47430023",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 22,
+   "n_nodes": 31,
+   "build_seconds": 193,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 61,
+    "align": 4,
+    "spatiallm": 15,
+    "convert_inverse": 8,
+    "objects_dam": 103,
+    "total": 193
+   },
+   "bytes": {
+    "queryable_index": 8112,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1629337,
+    "reconstruction_intermediates": 23182872,
+    "source_frames": 1779664
+   }
+  },
+  {
+   "scene": "47430034",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 8,
+   "n_nodes": 18,
+   "build_seconds": 103,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 62,
+    "align": 4,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 103
+   },
+   "bytes": {
+    "queryable_index": 4687,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23227717,
+    "source_frames": 1893570
+   }
+  },
+  {
+   "scene": "47430038",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 7,
+   "n_nodes": 17,
+   "build_seconds": 247,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 61,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 160,
+    "total": 247
+   },
+   "bytes": {
+    "queryable_index": 4687,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2270537,
+    "reconstruction_intermediates": 23160648,
+    "source_frames": 1494355
+   }
+  },
+  {
+   "scene": "47430048",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 6,
+   "n_nodes": 13,
+   "build_seconds": 99,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 57,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 8,
+    "objects_dam": 15,
+    "total": 99
+   },
+   "bytes": {
+    "queryable_index": 4011,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23218828,
+    "source_frames": 1421051
+   }
+  },
+  {
+   "scene": "47430422",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 22,
+   "n_nodes": 35,
+   "build_seconds": 430,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 48,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 355,
+    "total": 430
+   },
+   "bytes": {
+    "queryable_index": 8689,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3810386,
+    "reconstruction_intermediates": 23155991,
+    "source_frames": 1866445
+   }
+  },
+  {
+   "scene": "47430468",
+   "n_frames": 64,
+   "n_layout_objects": 20,
+   "n_sweep_objects": 5,
+   "n_nodes": 91,
+   "build_seconds": 156,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 49,
+    "align": 3,
+    "spatiallm": 44,
+    "convert_inverse": 6,
+    "objects_dam": 52,
+    "total": 156
+   },
+   "bytes": {
+    "queryable_index": 17384,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 783047,
+    "reconstruction_intermediates": 23123539,
+    "source_frames": 2642192
+   }
+  },
+  {
+   "scene": "47430475",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 35,
+   "n_nodes": 47,
+   "build_seconds": 374,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 44,
+    "align": 2,
+    "spatiallm": 15,
+    "convert_inverse": 6,
+    "objects_dam": 306,
+    "total": 374
+   },
+   "bytes": {
+    "queryable_index": 11610,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 6799573,
+    "reconstruction_intermediates": 23016819,
+    "source_frames": 1955922
+   }
+  },
+  {
+   "scene": "5748ce6f01",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 0,
+   "n_nodes": 6,
+   "build_seconds": 118,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 82,
+    "align": 2,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 13,
+    "total": 118
+   },
+   "bytes": {
+    "queryable_index": 2268,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23252945,
+    "source_frames": 1952326
+   }
+  },
+  {
+   "scene": "578511c8a9",
+   "n_frames": 64,
+   "n_layout_objects": 0,
+   "n_sweep_objects": 62,
+   "n_nodes": 248,
+   "build_seconds": 151,
+   "stage_seconds": {
+    "frames": 5,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 83,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 151
+   },
+   "bytes": {
+    "queryable_index": 42027,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23106834,
+    "source_frames": 3134891
+   }
+  },
+  {
+   "scene": "5942004064",
+   "n_frames": 64,
+   "n_layout_objects": 27,
+   "n_sweep_objects": 68,
+   "n_nodes": 99,
+   "build_seconds": 94,
+   "stage_seconds": {
+    "frames": 4,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 22,
+    "convert_inverse": 6,
+    "objects_dam": 19,
+    "total": 94
+   },
+   "bytes": {
+    "queryable_index": 23147,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23106477,
+    "source_frames": 2936562
+   }
+  },
+  {
+   "scene": "5eb31827b7",
+   "n_frames": 64,
+   "n_layout_objects": 10,
+   "n_sweep_objects": 46,
+   "n_nodes": 60,
+   "build_seconds": 294,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 227,
+    "total": 294
+   },
+   "bytes": {
+    "queryable_index": 14661,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3184916,
+    "reconstruction_intermediates": 23073696,
+    "source_frames": 2819824
+   }
+  },
+  {
+   "scene": "5ee7c22ba0",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 45,
+   "n_nodes": 56,
+   "build_seconds": 402,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 83,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 293,
+    "total": 402
+   },
+   "bytes": {
+    "queryable_index": 13653,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4534406,
+    "reconstruction_intermediates": 23013279,
+    "source_frames": 2065350
+   }
+  },
+  {
+   "scene": "5f99900f09",
+   "n_frames": 64,
+   "n_layout_objects": 21,
+   "n_sweep_objects": 78,
+   "n_nodes": 103,
+   "build_seconds": 92,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 44,
+    "align": 2,
+    "spatiallm": 21,
+    "convert_inverse": 6,
+    "objects_dam": 16,
+    "total": 92
+   },
+   "bytes": {
+    "queryable_index": 24758,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23122611,
+    "source_frames": 3269047
+   }
+  },
+  {
+   "scene": "6115eddb86",
+   "n_frames": 64,
+   "n_layout_objects": 19,
+   "n_sweep_objects": 49,
+   "n_nodes": 76,
+   "build_seconds": 173,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 78,
+    "align": 4,
+    "spatiallm": 20,
+    "convert_inverse": 7,
+    "objects_dam": 62,
+    "total": 173
+   },
+   "bytes": {
+    "queryable_index": 17696,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 770949,
+    "reconstruction_intermediates": 22995060,
+    "source_frames": 1978339
+   }
+  },
+  {
+   "scene": "7831862f02",
+   "n_frames": 64,
+   "n_layout_objects": 10,
+   "n_sweep_objects": 27,
+   "n_nodes": 103,
+   "build_seconds": 226,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 83,
+    "align": 2,
+    "spatiallm": 39,
+    "convert_inverse": 7,
+    "objects_dam": 92,
+    "total": 226
+   },
+   "bytes": {
+    "queryable_index": 19580,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1585002,
+    "reconstruction_intermediates": 22984644,
+    "source_frames": 2653195
+   }
+  },
+  {
+   "scene": "7b6477cb95",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 41,
+   "n_nodes": 48,
+   "build_seconds": 380,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 84,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 271,
+    "total": 380
+   },
+   "bytes": {
+    "queryable_index": 12111,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4777662,
+    "reconstruction_intermediates": 22982463,
+    "source_frames": 1869017
+   }
+  },
+  {
+   "scene": "7bc286c1b6",
+   "n_frames": 64,
+   "n_layout_objects": 0,
+   "n_sweep_objects": 11,
+   "n_nodes": 17,
+   "build_seconds": 113,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 79,
+    "align": 3,
+    "spatiallm": 12,
+    "convert_inverse": 7,
+    "objects_dam": 11,
+    "total": 113
+   },
+   "bytes": {
+    "queryable_index": 4587,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23101266,
+    "source_frames": 1383179
+   }
+  },
+  {
+   "scene": "825d228aec",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 16,
+   "n_nodes": 22,
+   "build_seconds": 158,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 122,
+    "align": 2,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 158
+   },
+   "bytes": {
+    "queryable_index": 6014,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23141486,
+    "source_frames": 1396705
+   }
+  },
+  {
+   "scene": "9071e139d9",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 69,
+   "n_nodes": 87,
+   "build_seconds": 86,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 86
+   },
+   "bytes": {
+    "queryable_index": 20711,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22982404,
+    "source_frames": 3959695
+   }
+  },
+  {
+   "scene": "99fa5c25e1",
+   "n_frames": 64,
+   "n_layout_objects": 12,
+   "n_sweep_objects": 61,
+   "n_nodes": 99,
+   "build_seconds": 94,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 26,
+    "convert_inverse": 6,
+    "objects_dam": 15,
+    "total": 94
+   },
+   "bytes": {
+    "queryable_index": 22731,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23082335,
+    "source_frames": 4371854
+   }
+  },
+  {
+   "scene": "a24f64f7fb",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 51,
+   "n_nodes": 63,
+   "build_seconds": 322,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 117,
+    "align": 2,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 179,
+    "total": 322
+   },
+   "bytes": {
+    "queryable_index": 15641,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2976704,
+    "reconstruction_intermediates": 22970016,
+    "source_frames": 2239291
+   }
+  },
+  {
+   "scene": "a8bf42d646",
+   "n_frames": 64,
+   "n_layout_objects": 27,
+   "n_sweep_objects": 87,
+   "n_nodes": 120,
+   "build_seconds": 138,
+   "stage_seconds": {
+    "frames": 5,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 23,
+    "convert_inverse": 6,
+    "objects_dam": 61,
+    "total": 138
+   },
+   "bytes": {
+    "queryable_index": 28036,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1278958,
+    "reconstruction_intermediates": 23068313,
+    "source_frames": 4246843
+   }
+  },
+  {
+   "scene": "a980334473",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 10,
+   "n_nodes": 18,
+   "build_seconds": 119,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 81,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 119
+   },
+   "bytes": {
+    "queryable_index": 5129,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23060019,
+    "source_frames": 1531650
+   }
+  },
+  {
+   "scene": "ac48a9b736",
+   "n_frames": 64,
+   "n_layout_objects": 24,
+   "n_sweep_objects": 48,
+   "n_nodes": 78,
+   "build_seconds": 96,
+   "stage_seconds": {
+    "frames": 5,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 23,
+    "convert_inverse": 6,
+    "objects_dam": 17,
+    "total": 96
+   },
+   "bytes": {
+    "queryable_index": 18515,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23081211,
+    "source_frames": 3309496
+   }
+  },
+  {
+   "scene": "acd95847c5",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 38,
+   "n_nodes": 45,
+   "build_seconds": 525,
+   "stage_seconds": {
+    "frames": 4,
+    "vggt_ba": 80,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 419,
+    "total": 525
+   },
+   "bytes": {
+    "queryable_index": 11491,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 9336712,
+    "reconstruction_intermediates": 23024141,
+    "source_frames": 2262174
+   }
+  },
+  {
+   "scene": "b0a08200c9",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 48,
+   "n_nodes": 57,
+   "build_seconds": 120,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 79,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 120
+   },
+   "bytes": {
+    "queryable_index": 14291,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23046800,
+    "source_frames": 2237305
+   }
+  },
+  {
+   "scene": "bcd2436daf",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 28,
+   "n_nodes": 37,
+   "build_seconds": 119,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 55,
+    "total": 119
+   },
+   "bytes": {
+    "queryable_index": 9351,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 460523,
+    "reconstruction_intermediates": 22946956,
+    "source_frames": 2401187
+   }
+  },
+  {
+   "scene": "bde1e479ad",
+   "n_frames": 64,
+   "n_layout_objects": 1,
+   "n_sweep_objects": 69,
+   "n_nodes": 74,
+   "build_seconds": 83,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 83
+   },
+   "bytes": {
+    "queryable_index": 17859,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23136391,
+    "source_frames": 2517739
+   }
+  },
+  {
+   "scene": "c49a8c6cff",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 23,
+   "n_nodes": 35,
+   "build_seconds": 164,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 81,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 58,
+    "total": 164
+   },
+   "bytes": {
+    "queryable_index": 8661,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1052804,
+    "reconstruction_intermediates": 22988471,
+    "source_frames": 2617267
+   }
+  },
+  {
+   "scene": "c4c04e6d6c",
+   "n_frames": 64,
+   "n_layout_objects": 17,
+   "n_sweep_objects": 15,
+   "n_nodes": 44,
+   "build_seconds": 100,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 49,
+    "align": 3,
+    "spatiallm": 22,
+    "convert_inverse": 7,
+    "objects_dam": 16,
+    "total": 100
+   },
+   "bytes": {
+    "queryable_index": 10300,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23032618,
+    "source_frames": 2537912
+   }
+  },
+  {
+   "scene": "c50d2d1d42",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 47,
+   "n_nodes": 54,
+   "build_seconds": 369,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 82,
+    "align": 3,
+    "spatiallm": 12,
+    "convert_inverse": 7,
+    "objects_dam": 263,
+    "total": 369
+   },
+   "bytes": {
+    "queryable_index": 13346,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4554432,
+    "reconstruction_intermediates": 22999065,
+    "source_frames": 2034914
+   }
+  },
+  {
+   "scene": "c5439f4607",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 89,
+   "n_nodes": 100,
+   "build_seconds": 182,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 114,
+    "total": 182
+   },
+   "bytes": {
+    "queryable_index": 23942,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3312220,
+    "reconstruction_intermediates": 23026113,
+    "source_frames": 3068829
+   }
+  },
+  {
+   "scene": "cc5237fd77",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 34,
+   "n_nodes": 44,
+   "build_seconds": 195,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 84,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 86,
+    "total": 195
+   },
+   "bytes": {
+    "queryable_index": 10871,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 6703052,
+    "reconstruction_intermediates": 23099080,
+    "source_frames": 2615316
+   }
+  },
+  {
+   "scene": "d755b3d9d8",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 72,
+   "n_nodes": 82,
+   "build_seconds": 278,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 209,
+    "total": 278
+   },
+   "bytes": {
+    "queryable_index": 19812,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 7807729,
+    "reconstruction_intermediates": 23091174,
+    "source_frames": 4046580
+   }
+  },
+  {
+   "scene": "e398684d27",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 9,
+   "n_nodes": 20,
+   "build_seconds": 121,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 82,
+    "align": 2,
+    "spatiallm": 15,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 121
+   },
+   "bytes": {
+    "queryable_index": 5462,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23109925,
+    "source_frames": 1749454
+   }
+  },
+  {
+   "scene": "e7af285f7d",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 3,
+   "n_nodes": 30,
+   "build_seconds": 95,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 51,
+    "align": 3,
+    "spatiallm": 20,
+    "convert_inverse": 6,
+    "objects_dam": 13,
+    "total": 95
+   },
+   "bytes": {
+    "queryable_index": 6445,
+    "point_cloud": 1909378,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 16411348,
+    "source_frames": 1967153
+   }
+  },
+  {
+   "scene": "f2dc06b1d2",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 30,
+   "n_nodes": 44,
+   "build_seconds": 227,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 92,
+    "align": 2,
+    "spatiallm": 16,
+    "convert_inverse": 6,
+    "objects_dam": 109,
+    "total": 227
+   },
+   "bytes": {
+    "queryable_index": 10995,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1853921,
+    "reconstruction_intermediates": 23092174,
+    "source_frames": 2023126
+   }
+  },
+  {
+   "scene": "f3685d06a9",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 46,
+   "n_nodes": 56,
+   "build_seconds": 260,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 89,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 145,
+    "total": 260
+   },
+   "bytes": {
+    "queryable_index": 13887,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3066081,
+    "reconstruction_intermediates": 22998755,
+    "source_frames": 2218990
+   }
+  },
+  {
+   "scene": "f3d64c30f8",
+   "n_frames": 64,
+   "n_layout_objects": 12,
+   "n_sweep_objects": 14,
+   "n_nodes": 43,
+   "build_seconds": 132,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 80,
+    "align": 4,
+    "spatiallm": 23,
+    "convert_inverse": 7,
+    "objects_dam": 16,
+    "total": 132
+   },
+   "bytes": {
+    "queryable_index": 10363,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23134273,
+    "source_frames": 2155083
+   }
+  },
+  {
+   "scene": "f9f95681fd",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 27,
+   "n_nodes": 37,
+   "build_seconds": 147,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 48,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 71,
+    "total": 147
+   },
+   "bytes": {
+    "queryable_index": 9389,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2366010,
+    "reconstruction_intermediates": 23045842,
+    "source_frames": 2544809
+   }
+  },
+  {
+   "scene": "fb5a96b1a2",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 8,
+   "n_nodes": 34,
+   "build_seconds": 333,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 89,
+    "align": 3,
+    "spatiallm": 20,
+    "convert_inverse": 7,
+    "objects_dam": 211,
+    "total": 333
+   },
+   "bytes": {
+    "queryable_index": 7312,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4878244,
+    "reconstruction_intermediates": 23087312,
+    "source_frames": 2693994
+   }
+  },
+  {
+   "scene": "scene0025_01",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 59,
+   "n_nodes": 67,
+   "build_seconds": 240,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 44,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 172,
+    "total": 240
+   },
+   "bytes": {
+    "queryable_index": 16387,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2743154,
+    "reconstruction_intermediates": 22973258,
+    "source_frames": 2244022
+   }
+  },
+  {
+   "scene": "scene0030_02",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 70,
+   "n_nodes": 85,
+   "build_seconds": 297,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 43,
+    "align": 2,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 227,
+    "total": 297
+   },
+   "bytes": {
+    "queryable_index": 19985,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 5844625,
+    "reconstruction_intermediates": 22925085,
+    "source_frames": 2605002
+   }
+  },
+  {
+   "scene": "scene0046_01",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 61,
+   "n_nodes": 71,
+   "build_seconds": 81,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 81
+   },
+   "bytes": {
+    "queryable_index": 17074,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22936432,
+    "source_frames": 1989534
+   }
+  },
+  {
+   "scene": "scene0050_01",
+   "n_frames": 64,
+   "n_layout_objects": 0,
+   "n_sweep_objects": 24,
+   "n_nodes": 210,
+   "build_seconds": 149,
+   "stage_seconds": {
+    "frames": 4,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 83,
+    "convert_inverse": 6,
+    "objects_dam": 12,
+    "total": 149
+   },
+   "bytes": {
+    "queryable_index": 35218,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22898320,
+    "source_frames": 2477712
+   }
+  },
+  {
+   "scene": "scene0077_01",
+   "n_frames": 64,
+   "n_layout_objects": 1,
+   "n_sweep_objects": 41,
+   "n_nodes": 46,
+   "build_seconds": 101,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 11,
+    "convert_inverse": 7,
+    "objects_dam": 39,
+    "total": 101
+   },
+   "bytes": {
+    "queryable_index": 11504,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2157766,
+    "reconstruction_intermediates": 22970650,
+    "source_frames": 1791746
+   }
+  },
+  {
+   "scene": "scene0081_02",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 32,
+   "n_nodes": 54,
+   "build_seconds": 420,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 350,
+    "total": 420
+   },
+   "bytes": {
+    "queryable_index": 12913,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 7128907,
+    "reconstruction_intermediates": 23014016,
+    "source_frames": 2305831
+   }
+  },
+  {
+   "scene": "scene0086_02",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 19,
+   "n_nodes": 30,
+   "build_seconds": 82,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 82
+   },
+   "bytes": {
+    "queryable_index": 7624,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23082737,
+    "source_frames": 3565172
+   }
+  },
+  {
+   "scene": "scene0088_01",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 51,
+   "n_nodes": 70,
+   "build_seconds": 88,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 19,
+    "convert_inverse": 7,
+    "objects_dam": 16,
+    "total": 88
+   },
+   "bytes": {
+    "queryable_index": 17046,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22971656,
+    "source_frames": 1996629
+   }
+  },
+  {
+   "scene": "scene0095_01",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 58,
+   "n_nodes": 66,
+   "build_seconds": 406,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 45,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 337,
+    "total": 406
+   },
+   "bytes": {
+    "queryable_index": 16150,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4592620,
+    "reconstruction_intermediates": 22794287,
+    "source_frames": 1434863
+   }
+  },
+  {
+   "scene": "scene0100_00",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 38,
+   "n_nodes": 46,
+   "build_seconds": 532,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 44,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 465,
+    "total": 532
+   },
+   "bytes": {
+    "queryable_index": 11488,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 7410632,
+    "reconstruction_intermediates": 22905695,
+    "source_frames": 1393224
+   }
+  },
+  {
+   "scene": "scene0144_00",
+   "n_frames": 64,
+   "n_layout_objects": 13,
+   "n_sweep_objects": 63,
+   "n_nodes": 80,
+   "build_seconds": 208,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 46,
+    "align": 2,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 135,
+    "total": 208
+   },
+   "bytes": {
+    "queryable_index": 19158,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2100892,
+    "reconstruction_intermediates": 23003706,
+    "source_frames": 1811414
+   }
+  },
+  {
+   "scene": "scene0146_01",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 25,
+   "n_nodes": 33,
+   "build_seconds": 85,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 46,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 85
+   },
+   "bytes": {
+    "queryable_index": 8488,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22900097,
+    "source_frames": 1371357
+   }
+  },
+  {
+   "scene": "scene0149_00",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 61,
+   "n_nodes": 68,
+   "build_seconds": 503,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 45,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 6,
+    "objects_dam": 433,
+    "total": 503
+   },
+   "bytes": {
+    "queryable_index": 16596,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 6872139,
+    "reconstruction_intermediates": 22902001,
+    "source_frames": 1640529
+   }
+  },
+  {
+   "scene": "scene0153_00",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 37,
+   "n_nodes": 43,
+   "build_seconds": 562,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 45,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 494,
+    "total": 562
+   },
+   "bytes": {
+    "queryable_index": 10768,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3747843,
+    "reconstruction_intermediates": 23009942,
+    "source_frames": 1288839
+   }
+  },
+  {
+   "scene": "scene0164_02",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 30,
+   "n_nodes": 38,
+   "build_seconds": 734,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 49,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 6,
+    "objects_dam": 661,
+    "total": 734
+   },
+   "bytes": {
+    "queryable_index": 9688,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 9004758,
+    "reconstruction_intermediates": 23068519,
+    "source_frames": 2097744
+   }
+  },
+  {
+   "scene": "scene0169_01",
+   "n_frames": 64,
+   "n_layout_objects": 15,
+   "n_sweep_objects": 28,
+   "n_nodes": 47,
+   "build_seconds": 431,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 49,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 353,
+    "total": 431
+   },
+   "bytes": {
+    "queryable_index": 11699,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 6452254,
+    "reconstruction_intermediates": 22951866,
+    "source_frames": 2107841
+   }
+  },
+  {
+   "scene": "scene0193_01",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 30,
+   "n_nodes": 49,
+   "build_seconds": 271,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 202,
+    "total": 271
+   },
+   "bytes": {
+    "queryable_index": 11582,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3758839,
+    "reconstruction_intermediates": 22887391,
+    "source_frames": 1789606
+   }
+  },
+  {
+   "scene": "scene0196_00",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 70,
+   "n_nodes": 95,
+   "build_seconds": 85,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 2,
+    "spatiallm": 20,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 85
+   },
+   "bytes": {
+    "queryable_index": 21992,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23014816,
+    "source_frames": 2555201
+   }
+  },
+  {
+   "scene": "scene0203_01",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 64,
+   "n_nodes": 80,
+   "build_seconds": 550,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 39,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 483,
+    "total": 550
+   },
+   "bytes": {
+    "queryable_index": 19000,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 9029880,
+    "reconstruction_intermediates": 22909766,
+    "source_frames": 2300100
+   }
+  },
+  {
+   "scene": "scene0207_02",
+   "n_frames": 64,
+   "n_layout_objects": 18,
+   "n_sweep_objects": 82,
+   "n_nodes": 118,
+   "build_seconds": 245,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 39,
+    "align": 3,
+    "spatiallm": 23,
+    "convert_inverse": 7,
+    "objects_dam": 171,
+    "total": 245
+   },
+   "bytes": {
+    "queryable_index": 26703,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2751377,
+    "reconstruction_intermediates": 22966097,
+    "source_frames": 2049431
+   }
+  },
+  {
+   "scene": "scene0208_00",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 24,
+   "n_nodes": 56,
+   "build_seconds": 90,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 39,
+    "align": 3,
+    "spatiallm": 24,
+    "convert_inverse": 6,
+    "objects_dam": 15,
+    "total": 90
+   },
+   "bytes": {
+    "queryable_index": 13273,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22972607,
+    "source_frames": 3446992
+   }
+  },
+  {
+   "scene": "scene0221_01",
+   "n_frames": 64,
+   "n_layout_objects": 17,
+   "n_sweep_objects": 59,
+   "n_nodes": 86,
+   "build_seconds": 182,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 20,
+    "convert_inverse": 7,
+    "objects_dam": 110,
+    "total": 182
+   },
+   "bytes": {
+    "queryable_index": 19873,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1772608,
+    "reconstruction_intermediates": 22858751,
+    "source_frames": 1970384
+   }
+  },
+  {
+   "scene": "scene0222_01",
+   "n_frames": 64,
+   "n_layout_objects": 12,
+   "n_sweep_objects": 86,
+   "n_nodes": 104,
+   "build_seconds": 478,
+   "stage_seconds": {
+    "frames": 4,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 6,
+    "objects_dam": 407,
+    "total": 478
+   },
+   "bytes": {
+    "queryable_index": 24737,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 7342816,
+    "reconstruction_intermediates": 22884241,
+    "source_frames": 2099780
+   }
+  },
+  {
+   "scene": "scene0231_00",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 67,
+   "n_nodes": 83,
+   "build_seconds": 208,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 136,
+    "total": 208
+   },
+   "bytes": {
+    "queryable_index": 19916,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1921770,
+    "reconstruction_intermediates": 22862438,
+    "source_frames": 1853007
+   }
+  },
+  {
+   "scene": "scene0246_00",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 31,
+   "n_nodes": 40,
+   "build_seconds": 80,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 42,
+    "align": 2,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 13,
+    "total": 80
+   },
+   "bytes": {
+    "queryable_index": 9987,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22941839,
+    "source_frames": 1502190
+   }
+  },
+  {
+   "scene": "scene0251_00",
+   "n_frames": 64,
+   "n_layout_objects": 18,
+   "n_sweep_objects": 42,
+   "n_nodes": 72,
+   "build_seconds": 93,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 23,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 93
+   },
+   "bytes": {
+    "queryable_index": 16973,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22930061,
+    "source_frames": 2628984
+   }
+  },
+  {
+   "scene": "scene0277_02",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 33,
+   "n_nodes": 41,
+   "build_seconds": 80,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 80
+   },
+   "bytes": {
+    "queryable_index": 10330,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22968687,
+    "source_frames": 1660920
+   }
+  },
+  {
+   "scene": "scene0304_00",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 21,
+   "n_nodes": 29,
+   "build_seconds": 153,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 85,
+    "total": 153
+   },
+   "bytes": {
+    "queryable_index": 7654,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 995659,
+    "reconstruction_intermediates": 23074324,
+    "source_frames": 2450009
+   }
+  },
+  {
+   "scene": "scene0307_02",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 26,
+   "n_nodes": 32,
+   "build_seconds": 295,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 78,
+    "align": 3,
+    "spatiallm": 12,
+    "convert_inverse": 7,
+    "objects_dam": 193,
+    "total": 295
+   },
+   "bytes": {
+    "queryable_index": 8391,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3623343,
+    "reconstruction_intermediates": 23008364,
+    "source_frames": 2415648
+   }
+  },
+  {
+   "scene": "scene0316_00",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 16,
+   "n_nodes": 24,
+   "build_seconds": 87,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 21,
+    "total": 87
+   },
+   "bytes": {
+    "queryable_index": 6471,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23000651,
+    "source_frames": 2285170
+   }
+  },
+  {
+   "scene": "scene0328_00",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 36,
+   "n_nodes": 45,
+   "build_seconds": 89,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 22,
+    "total": 89
+   },
+   "bytes": {
+    "queryable_index": 11121,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22777739,
+    "source_frames": 1481188
+   }
+  },
+  {
+   "scene": "scene0338_00",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 57,
+   "n_nodes": 66,
+   "build_seconds": 93,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 55,
+    "align": 2,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 93
+   },
+   "bytes": {
+    "queryable_index": 15947,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22923932,
+    "source_frames": 1708877
+   }
+  },
+  {
+   "scene": "scene0353_00",
+   "n_frames": 64,
+   "n_layout_objects": 12,
+   "n_sweep_objects": 87,
+   "n_nodes": 105,
+   "build_seconds": 469,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 56,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 383,
+    "total": 469
+   },
+   "bytes": {
+    "queryable_index": 25183,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 5634624,
+    "reconstruction_intermediates": 22879005,
+    "source_frames": 2083149
+   }
+  },
+  {
+   "scene": "scene0354_00",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 7,
+   "n_nodes": 80,
+   "build_seconds": 122,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 57,
+    "align": 3,
+    "spatiallm": 41,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 122
+   },
+   "bytes": {
+    "queryable_index": 15696,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22942935,
+    "source_frames": 1343420
+   }
+  },
+  {
+   "scene": "scene0356_00",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 51,
+   "n_nodes": 68,
+   "build_seconds": 85,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 85
+   },
+   "bytes": {
+    "queryable_index": 16109,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22891722,
+    "source_frames": 1777235
+   }
+  },
+  {
+   "scene": "scene0357_01",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 60,
+   "n_nodes": 67,
+   "build_seconds": 79,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 79
+   },
+   "bytes": {
+    "queryable_index": 16489,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22976019,
+    "source_frames": 2306635
+   }
+  },
+  {
+   "scene": "scene0378_01",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 57,
+   "n_nodes": 65,
+   "build_seconds": 537,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 42,
+    "align": 2,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 471,
+    "total": 537
+   },
+   "bytes": {
+    "queryable_index": 15857,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 15969720,
+    "reconstruction_intermediates": 23030279,
+    "source_frames": 3013516
+   }
+  },
+  {
+   "scene": "scene0412_00",
+   "n_frames": 64,
+   "n_layout_objects": 13,
+   "n_sweep_objects": 55,
+   "n_nodes": 93,
+   "build_seconds": 101,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 47,
+    "align": 3,
+    "spatiallm": 27,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 101
+   },
+   "bytes": {
+    "queryable_index": 21197,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23038295,
+    "source_frames": 1749401
+   }
+  },
+  {
+   "scene": "scene0426_00",
+   "n_frames": 64,
+   "n_layout_objects": 12,
+   "n_sweep_objects": 66,
+   "n_nodes": 83,
+   "build_seconds": 225,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 47,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 149,
+    "total": 225
+   },
+   "bytes": {
+    "queryable_index": 19871,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2609426,
+    "reconstruction_intermediates": 22897341,
+    "source_frames": 1755846
+   }
+  },
+  {
+   "scene": "scene0435_02",
+   "n_frames": 64,
+   "n_layout_objects": 13,
+   "n_sweep_objects": 67,
+   "n_nodes": 87,
+   "build_seconds": 257,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 186,
+    "total": 257
+   },
+   "bytes": {
+    "queryable_index": 20461,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4080066,
+    "reconstruction_intermediates": 22874191,
+    "source_frames": 1792956
+   }
+  },
+  {
+   "scene": "scene0441_00",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 26,
+   "n_nodes": 56,
+   "build_seconds": 87,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 2,
+    "spatiallm": 22,
+    "convert_inverse": 6,
+    "objects_dam": 15,
+    "total": 87
+   },
+   "bytes": {
+    "queryable_index": 12735,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23135868,
+    "source_frames": 1626590
+   }
+  },
+  {
+   "scene": "scene0458_00",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 58,
+   "n_nodes": 64,
+   "build_seconds": 218,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 154,
+    "total": 218
+   },
+   "bytes": {
+    "queryable_index": 15769,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3216753,
+    "reconstruction_intermediates": 22962458,
+    "source_frames": 2062529
+   }
+  },
+  {
+   "scene": "scene0461_00",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 22,
+   "n_nodes": 30,
+   "build_seconds": 83,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 17,
+    "total": 83
+   },
+   "bytes": {
+    "queryable_index": 7859,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22949690,
+    "source_frames": 1680623
+   }
+  },
+  {
+   "scene": "scene0462_00",
+   "n_frames": 64,
+   "n_layout_objects": 14,
+   "n_sweep_objects": 59,
+   "n_nodes": 77,
+   "build_seconds": 168,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 48,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 6,
+    "objects_dam": 92,
+    "total": 168
+   },
+   "bytes": {
+    "queryable_index": 18442,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1936065,
+    "reconstruction_intermediates": 23031968,
+    "source_frames": 1596017
+   }
+  },
+  {
+   "scene": "scene0474_04",
+   "n_frames": 64,
+   "n_layout_objects": 7,
+   "n_sweep_objects": 55,
+   "n_nodes": 66,
+   "build_seconds": 157,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 50,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 6,
+    "objects_dam": 83,
+    "total": 157
+   },
+   "bytes": {
+    "queryable_index": 16087,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 847368,
+    "reconstruction_intermediates": 23002879,
+    "source_frames": 1558773
+   }
+  },
+  {
+   "scene": "scene0488_01",
+   "n_frames": 64,
+   "n_layout_objects": 1,
+   "n_sweep_objects": 39,
+   "n_nodes": 46,
+   "build_seconds": 106,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 6,
+    "objects_dam": 40,
+    "total": 106
+   },
+   "bytes": {
+    "queryable_index": 11404,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 742047,
+    "reconstruction_intermediates": 23055706,
+    "source_frames": 1574412
+   }
+  },
+  {
+   "scene": "scene0494_00",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 47,
+   "n_nodes": 73,
+   "build_seconds": 87,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 20,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 87
+   },
+   "bytes": {
+    "queryable_index": 16487,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22923764,
+    "source_frames": 1517444
+   }
+  },
+  {
+   "scene": "scene0496_00",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 59,
+   "n_nodes": 78,
+   "build_seconds": 87,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 8,
+    "objects_dam": 15,
+    "total": 87
+   },
+   "bytes": {
+    "queryable_index": 18693,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22911289,
+    "source_frames": 2504884
+   }
+  },
+  {
+   "scene": "scene0500_00",
+   "n_frames": 64,
+   "n_layout_objects": 15,
+   "n_sweep_objects": 44,
+   "n_nodes": 67,
+   "build_seconds": 94,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 22,
+    "convert_inverse": 6,
+    "objects_dam": 18,
+    "total": 94
+   },
+   "bytes": {
+    "queryable_index": 16365,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22895356,
+    "source_frames": 3291022
+   }
+  },
+  {
+   "scene": "scene0518_00",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 70,
+   "n_nodes": 85,
+   "build_seconds": 88,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 19,
+    "total": 88
+   },
+   "bytes": {
+    "queryable_index": 20334,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22875580,
+    "source_frames": 1924466
+   }
+  },
+  {
+   "scene": "scene0550_00",
+   "n_frames": 64,
+   "n_layout_objects": 1,
+   "n_sweep_objects": 12,
+   "n_nodes": 17,
+   "build_seconds": 85,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 17,
+    "total": 85
+   },
+   "bytes": {
+    "queryable_index": 4945,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23106922,
+    "source_frames": 1473486
+   }
+  },
+  {
+   "scene": "scene0553_00",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 44,
+   "n_nodes": 56,
+   "build_seconds": 258,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 48,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 185,
+    "total": 258
+   },
+   "bytes": {
+    "queryable_index": 13628,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3890917,
+    "reconstruction_intermediates": 22932821,
+    "source_frames": 1254695
+   }
+  },
+  {
+   "scene": "scene0565_00",
+   "n_frames": 64,
+   "n_layout_objects": 16,
+   "n_sweep_objects": 114,
+   "n_nodes": 136,
+   "build_seconds": 92,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 46,
+    "align": 3,
+    "spatiallm": 19,
+    "convert_inverse": 6,
+    "objects_dam": 16,
+    "total": 92
+   },
+   "bytes": {
+    "queryable_index": 31896,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22987158,
+    "source_frames": 2417208
+   }
+  },
+  {
+   "scene": "scene0568_02",
+   "n_frames": 64,
+   "n_layout_objects": 21,
+   "n_sweep_objects": 56,
+   "n_nodes": 81,
+   "build_seconds": 211,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 79,
+    "align": 4,
+    "spatiallm": 19,
+    "convert_inverse": 7,
+    "objects_dam": 101,
+    "total": 211
+   },
+   "bytes": {
+    "queryable_index": 19306,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2158115,
+    "reconstruction_intermediates": 22939766,
+    "source_frames": 2168127
+   }
+  },
+  {
+   "scene": "scene0574_01",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 45,
+   "n_nodes": 52,
+   "build_seconds": 210,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 46,
+    "align": 2,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 140,
+    "total": 210
+   },
+   "bytes": {
+    "queryable_index": 12784,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1431078,
+    "reconstruction_intermediates": 22984900,
+    "source_frames": 1989944
+   }
+  },
+  {
+   "scene": "scene0575_01",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 62,
+   "n_nodes": 75,
+   "build_seconds": 586,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 514,
+    "total": 586
+   },
+   "bytes": {
+    "queryable_index": 18660,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 9166340,
+    "reconstruction_intermediates": 23037565,
+    "source_frames": 1874983
+   }
+  },
+  {
+   "scene": "scene0580_01",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 44,
+   "n_nodes": 57,
+   "build_seconds": 142,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 6,
+    "objects_dam": 71,
+    "total": 142
+   },
+   "bytes": {
+    "queryable_index": 13884,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1087474,
+    "reconstruction_intermediates": 22932862,
+    "source_frames": 2677856
+   }
+  },
+  {
+   "scene": "scene0591_01",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 68,
+   "n_nodes": 75,
+   "build_seconds": 186,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 12,
+    "convert_inverse": 6,
+    "objects_dam": 121,
+    "total": 186
+   },
+   "bytes": {
+    "queryable_index": 18185,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 4546618,
+    "reconstruction_intermediates": 22996261,
+    "source_frames": 2216854
+   }
+  },
+  {
+   "scene": "scene0593_00",
+   "n_frames": 64,
+   "n_layout_objects": 21,
+   "n_sweep_objects": 64,
+   "n_nodes": 103,
+   "build_seconds": 126,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 44,
+    "align": 3,
+    "spatiallm": 26,
+    "convert_inverse": 7,
+    "objects_dam": 44,
+    "total": 126
+   },
+   "bytes": {
+    "queryable_index": 23314,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 383776,
+    "reconstruction_intermediates": 22991302,
+    "source_frames": 1975092
+   }
+  },
+  {
+   "scene": "scene0598_02",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 30,
+   "n_nodes": 39,
+   "build_seconds": 505,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 437,
+    "total": 505
+   },
+   "bytes": {
+    "queryable_index": 9835,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 9886073,
+    "reconstruction_intermediates": 23013136,
+    "source_frames": 2784107
+   }
+  },
+  {
+   "scene": "scene0608_00",
+   "n_frames": 64,
+   "n_layout_objects": 9,
+   "n_sweep_objects": 43,
+   "n_nodes": 57,
+   "build_seconds": 251,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 43,
+    "align": 3,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 178,
+    "total": 251
+   },
+   "bytes": {
+    "queryable_index": 14113,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3190987,
+    "reconstruction_intermediates": 22864300,
+    "source_frames": 1813306
+   }
+  },
+  {
+   "scene": "scene0616_01",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 34,
+   "n_nodes": 42,
+   "build_seconds": 119,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 80,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 6,
+    "objects_dam": 13,
+    "total": 119
+   },
+   "bytes": {
+    "queryable_index": 10578,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22995668,
+    "source_frames": 2169460
+   }
+  },
+  {
+   "scene": "scene0621_00",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 75,
+   "n_nodes": 84,
+   "build_seconds": 230,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 14,
+    "convert_inverse": 6,
+    "objects_dam": 165,
+    "total": 230
+   },
+   "bytes": {
+    "queryable_index": 20408,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2147783,
+    "reconstruction_intermediates": 23012727,
+    "source_frames": 1606391
+   }
+  },
+  {
+   "scene": "scene0629_01",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 20,
+   "n_nodes": 26,
+   "build_seconds": 199,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 133,
+    "total": 199
+   },
+   "bytes": {
+    "queryable_index": 6893,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 1565705,
+    "reconstruction_intermediates": 22880397,
+    "source_frames": 1770842
+   }
+  },
+  {
+   "scene": "scene0633_00",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 47,
+   "n_nodes": 57,
+   "build_seconds": 550,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 6,
+    "objects_dam": 483,
+    "total": 550
+   },
+   "bytes": {
+    "queryable_index": 14062,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 7962260,
+    "reconstruction_intermediates": 22936855,
+    "source_frames": 1507807
+   }
+  },
+  {
+   "scene": "scene0643_00",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 72,
+   "n_nodes": 95,
+   "build_seconds": 146,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 18,
+    "convert_inverse": 7,
+    "objects_dam": 76,
+    "total": 146
+   },
+   "bytes": {
+    "queryable_index": 21950,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 931559,
+    "reconstruction_intermediates": 22867651,
+    "source_frames": 2180006
+   }
+  },
+  {
+   "scene": "scene0645_00",
+   "n_frames": 64,
+   "n_layout_objects": 17,
+   "n_sweep_objects": 60,
+   "n_nodes": 93,
+   "build_seconds": 567,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 80,
+    "align": 6,
+    "spatiallm": 28,
+    "convert_inverse": 7,
+    "objects_dam": 443,
+    "total": 567
+   },
+   "bytes": {
+    "queryable_index": 20963,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 6412551,
+    "reconstruction_intermediates": 22888827,
+    "source_frames": 1949053
+   }
+  },
+  {
+   "scene": "scene0647_00",
+   "n_frames": 64,
+   "n_layout_objects": 6,
+   "n_sweep_objects": 39,
+   "n_nodes": 49,
+   "build_seconds": 79,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 79
+   },
+   "bytes": {
+    "queryable_index": 12181,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23023868,
+    "source_frames": 1987287
+   }
+  },
+  {
+   "scene": "scene0648_00",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 68,
+   "n_nodes": 98,
+   "build_seconds": 440,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 22,
+    "convert_inverse": 7,
+    "objects_dam": 363,
+    "total": 440
+   },
+   "bytes": {
+    "queryable_index": 22597,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 9194808,
+    "reconstruction_intermediates": 22958010,
+    "source_frames": 2247323
+   }
+  },
+  {
+   "scene": "scene0651_02",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 40,
+   "n_nodes": 49,
+   "build_seconds": 79,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 2,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 79
+   },
+   "bytes": {
+    "queryable_index": 12047,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22970612,
+    "source_frames": 1592670
+   }
+  },
+  {
+   "scene": "scene0653_00",
+   "n_frames": 64,
+   "n_layout_objects": 28,
+   "n_sweep_objects": 71,
+   "n_nodes": 103,
+   "build_seconds": 256,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 43,
+    "align": 2,
+    "spatiallm": 22,
+    "convert_inverse": 7,
+    "objects_dam": 179,
+    "total": 256
+   },
+   "bytes": {
+    "queryable_index": 24051,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 3329428,
+    "reconstruction_intermediates": 23002230,
+    "source_frames": 2442400
+   }
+  },
+  {
+   "scene": "scene0658_00",
+   "n_frames": 64,
+   "n_layout_objects": 8,
+   "n_sweep_objects": 37,
+   "n_nodes": 52,
+   "build_seconds": 138,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 42,
+    "align": 2,
+    "spatiallm": 17,
+    "convert_inverse": 7,
+    "objects_dam": 69,
+    "total": 138
+   },
+   "bytes": {
+    "queryable_index": 12959,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2258942,
+    "reconstruction_intermediates": 22900690,
+    "source_frames": 1557609
+   }
+  },
+  {
+   "scene": "scene0663_00",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 67,
+   "n_nodes": 74,
+   "build_seconds": 118,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 42,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 51,
+    "total": 118
+   },
+   "bytes": {
+    "queryable_index": 17946,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2721644,
+    "reconstruction_intermediates": 22865582,
+    "source_frames": 2197044
+   }
+  },
+  {
+   "scene": "scene0664_02",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 39,
+   "n_nodes": 46,
+   "build_seconds": 310,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 245,
+    "total": 310
+   },
+   "bytes": {
+    "queryable_index": 11601,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2890071,
+    "reconstruction_intermediates": 23066215,
+    "source_frames": 1326844
+   }
+  },
+  {
+   "scene": "scene0665_00",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 73,
+   "n_nodes": 81,
+   "build_seconds": 81,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 41,
+    "align": 2,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 81
+   },
+   "bytes": {
+    "queryable_index": 19978,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22922342,
+    "source_frames": 2982357
+   }
+  },
+  {
+   "scene": "scene0671_01",
+   "n_frames": 64,
+   "n_layout_objects": 0,
+   "n_sweep_objects": 48,
+   "n_nodes": 214,
+   "build_seconds": 150,
+   "stage_seconds": {
+    "frames": 0,
+    "vggt_ba": 41,
+    "align": 2,
+    "spatiallm": 83,
+    "convert_inverse": 7,
+    "objects_dam": 17,
+    "total": 150
+   },
+   "bytes": {
+    "queryable_index": 38007,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22939148,
+    "source_frames": 1841990
+   }
+  },
+  {
+   "scene": "scene0684_01",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 39,
+   "n_nodes": 49,
+   "build_seconds": 484,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 39,
+    "align": 2,
+    "spatiallm": 14,
+    "convert_inverse": 7,
+    "objects_dam": 421,
+    "total": 484
+   },
+   "bytes": {
+    "queryable_index": 11887,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 5744418,
+    "reconstruction_intermediates": 23025997,
+    "source_frames": 1196552
+   }
+  },
+  {
+   "scene": "scene0685_00",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 6,
+   "n_nodes": 16,
+   "build_seconds": 99,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 57,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 99
+   },
+   "bytes": {
+    "queryable_index": 4743,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23072108,
+    "source_frames": 1917061
+   }
+  },
+  {
+   "scene": "scene0686_00",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 29,
+   "n_nodes": 43,
+   "build_seconds": 100,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 59,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 100
+   },
+   "bytes": {
+    "queryable_index": 10569,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23057244,
+    "source_frames": 3216569
+   }
+  },
+  {
+   "scene": "scene0693_00",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 38,
+   "n_nodes": 46,
+   "build_seconds": 508,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 55,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 428,
+    "total": 508
+   },
+   "bytes": {
+    "queryable_index": 11533,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 6267776,
+    "reconstruction_intermediates": 23040844,
+    "source_frames": 1840952
+   }
+  },
+  {
+   "scene": "scene0695_00",
+   "n_frames": 64,
+   "n_layout_objects": 5,
+   "n_sweep_objects": 46,
+   "n_nodes": 55,
+   "build_seconds": 243,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 39,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 179,
+    "total": 243
+   },
+   "bytes": {
+    "queryable_index": 13606,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 2651909,
+    "reconstruction_intermediates": 22947438,
+    "source_frames": 1766737
+   }
+  },
+  {
+   "scene": "scene0696_01",
+   "n_frames": 64,
+   "n_layout_objects": 3,
+   "n_sweep_objects": 46,
+   "n_nodes": 53,
+   "build_seconds": 322,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 49,
+    "align": 3,
+    "spatiallm": 13,
+    "convert_inverse": 7,
+    "objects_dam": 248,
+    "total": 322
+   },
+   "bytes": {
+    "queryable_index": 13166,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 7863540,
+    "reconstruction_intermediates": 22915808,
+    "source_frames": 2827562
+   }
+  },
+  {
+   "scene": "scene0697_01",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 54,
+   "n_nodes": 78,
+   "build_seconds": 102,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 54,
+    "align": 3,
+    "spatiallm": 21,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 102
+   },
+   "bytes": {
+    "queryable_index": 18118,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23095473,
+    "source_frames": 1878205
+   }
+  },
+  {
+   "scene": "scene0699_00",
+   "n_frames": 64,
+   "n_layout_objects": 12,
+   "n_sweep_objects": 52,
+   "n_nodes": 68,
+   "build_seconds": 96,
+   "stage_seconds": {
+    "frames": 2,
+    "vggt_ba": 53,
+    "align": 3,
+    "spatiallm": 16,
+    "convert_inverse": 7,
+    "objects_dam": 15,
+    "total": 96
+   },
+   "bytes": {
+    "queryable_index": 16338,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22896639,
+    "source_frames": 2229169
+   }
+  },
+  {
+   "scene": "scene0700_02",
+   "n_frames": 64,
+   "n_layout_objects": 11,
+   "n_sweep_objects": 41,
+   "n_nodes": 56,
+   "build_seconds": 83,
+   "stage_seconds": {
+    "frames": 3,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 83
+   },
+   "bytes": {
+    "queryable_index": 13529,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22885227,
+    "source_frames": 1968348
+   }
+  },
+  {
+   "scene": "scene0701_00",
+   "n_frames": 64,
+   "n_layout_objects": 4,
+   "n_sweep_objects": 42,
+   "n_nodes": 151,
+   "build_seconds": 122,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 41,
+    "align": 3,
+    "spatiallm": 57,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 122
+   },
+   "bytes": {
+    "queryable_index": 29104,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23072511,
+    "source_frames": 1998344
+   }
+  },
+  {
+   "scene": "scene0702_02",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 33,
+   "n_nodes": 39,
+   "build_seconds": 76,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 40,
+    "align": 2,
+    "spatiallm": 13,
+    "convert_inverse": 6,
+    "objects_dam": 14,
+    "total": 76
+   },
+   "bytes": {
+    "queryable_index": 9984,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 23117618,
+    "source_frames": 1297352
+   }
+  },
+  {
+   "scene": "scene0704_01",
+   "n_frames": 64,
+   "n_layout_objects": 2,
+   "n_sweep_objects": 15,
+   "n_nodes": 27,
+   "build_seconds": 80,
+   "stage_seconds": {
+    "frames": 1,
+    "vggt_ba": 40,
+    "align": 3,
+    "spatiallm": 15,
+    "convert_inverse": 7,
+    "objects_dam": 14,
+    "total": 80
+   },
+   "bytes": {
+    "queryable_index": 6800,
+    "point_cloud": 2700209,
+    "evidence_text_crops": 0,
+    "reconstruction_intermediates": 22927862,
+    "source_frames": 1556431
+   }
+  }
+ ]
+}

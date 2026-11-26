@@ -1,0 +1,1682 @@
+[
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "backpack#2",
+    "target_label": "backpack",
+    "query": "Find the backpack near the board.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "backpack#2"
+    ],
+    "target_box": {
+      "center": [
+        0.1337,
+        -0.9315,
+        0.1242
+      ],
+      "size": [
+        0.4186,
+        0.3171,
+        0.4201
+      ]
+    },
+    "anchor_gap_m": 1.325,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 46,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        46
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "backpack#2",
+    "target_label": "backpack",
+    "query": "Find the backpack near the computer tower.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "backpack#2"
+    ],
+    "target_box": {
+      "center": [
+        0.1337,
+        -0.9315,
+        0.1242
+      ],
+      "size": [
+        0.4186,
+        0.3171,
+        0.4201
+      ]
+    },
+    "anchor_gap_m": 1.325,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 46,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        46
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "backpack#2",
+    "target_label": "backpack",
+    "query": "Find the backpack near the divider.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "backpack#2"
+    ],
+    "target_box": {
+      "center": [
+        0.1337,
+        -0.9315,
+        0.1242
+      ],
+      "size": [
+        0.4186,
+        0.3171,
+        0.4201
+      ]
+    },
+    "anchor_gap_m": 1.325,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 46,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        46
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "board#1",
+    "target_label": "board",
+    "query": "Find the board near the backpack.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "board#1"
+    ],
+    "target_box": {
+      "center": [
+        -0.0279,
+        -1.1057,
+        0.7521
+      ],
+      "size": [
+        0.6791,
+        0.1265,
+        1.6663
+      ]
+    },
+    "anchor_gap_m": 1.246,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 8,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        8
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "board#1",
+    "target_label": "board",
+    "query": "Find the board near the office chair.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "board#1"
+    ],
+    "target_box": {
+      "center": [
+        -0.0279,
+        -1.1057,
+        0.7521
+      ],
+      "size": [
+        0.6791,
+        0.1265,
+        1.6663
+      ]
+    },
+    "anchor_gap_m": 1.246,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 8,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        8
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "board#2",
+    "target_label": "board",
+    "query": "Find the board near the box.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#2",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#2",
+      "board#2"
+    ],
+    "target_box": {
+      "center": [
+        1.599,
+        -1.0669,
+        1.0142
+      ],
+      "size": [
+        0.6231,
+        0.0905,
+        1.1833
+      ]
+    },
+    "anchor_gap_m": 0.734,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 11,
+    "anchor_objectId": 6,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        11
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "chair",
+    "target_label": "chair",
+    "query": "Find the chair against the wall.",
+    "query_kind": "against_wall",
+    "parent_gt": "wall#1",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#1",
+      "chair"
+    ],
+    "target_box": {
+      "center": [
+        -1.0312,
+        1.601,
+        0.5919
+      ],
+      "size": [
+        0.6671,
+        0.6192,
+        1.0829
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 3,
+    "anchor_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        3
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "chair",
+    "target_label": "chair",
+    "query": "Find the chair near the window.",
+    "query_kind": "near_anchor",
+    "parent_gt": "wall#1",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#1",
+      "chair"
+    ],
+    "target_box": {
+      "center": [
+        -1.0312,
+        1.601,
+        0.5919
+      ],
+      "size": [
+        0.6671,
+        0.6192,
+        1.0829
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 3,
+    "anchor_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        3
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "chair",
+    "target_label": "chair",
+    "query": "Find the chair.",
+    "query_kind": "label_unique",
+    "parent_gt": "wall#1",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#1",
+      "chair"
+    ],
+    "target_box": {
+      "center": [
+        -1.0312,
+        1.601,
+        0.5919
+      ],
+      "size": [
+        0.6671,
+        0.6192,
+        1.0829
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 3,
+    "anchor_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        3
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "clock",
+    "target_label": "clock",
+    "query": "Find the clock against the wall.",
+    "query_kind": "against_wall",
+    "parent_gt": "wall#1",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#1",
+      "clock"
+    ],
+    "target_box": {
+      "center": [
+        0.1561,
+        1.8493,
+        2.2696
+      ],
+      "size": [
+        0.3714,
+        0.0996,
+        0.3685
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 24,
+    "anchor_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        24
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "clock",
+    "target_label": "clock",
+    "query": "Find the clock near the desk.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#1",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#1",
+      "clock"
+    ],
+    "target_box": {
+      "center": [
+        0.1561,
+        1.8493,
+        2.2696
+      ],
+      "size": [
+        0.3714,
+        0.0996,
+        0.3685
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 24,
+    "anchor_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        24
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "clock",
+    "target_label": "clock",
+    "query": "Find the clock.",
+    "query_kind": "label_unique",
+    "parent_gt": "wall#1",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#1",
+      "clock"
+    ],
+    "target_box": {
+      "center": [
+        0.1561,
+        1.8493,
+        2.2696
+      ],
+      "size": [
+        0.3714,
+        0.0996,
+        0.3685
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 24,
+    "anchor_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        24
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "computer_tower",
+    "target_label": "computer tower",
+    "query": "Find the computer tower near the backpack.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "computer_tower"
+    ],
+    "target_box": {
+      "center": [
+        1.0676,
+        -1.2618,
+        0.117
+      ],
+      "size": [
+        0.2457,
+        0.2366,
+        0.4038
+      ]
+    },
+    "anchor_gap_m": 1.035,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 48,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        48
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "computer_tower",
+    "target_label": "computer tower",
+    "query": "Find the computer tower near the board.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "computer_tower"
+    ],
+    "target_box": {
+      "center": [
+        1.0676,
+        -1.2618,
+        0.117
+      ],
+      "size": [
+        0.2457,
+        0.2366,
+        0.4038
+      ]
+    },
+    "anchor_gap_m": 1.035,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 48,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        48
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "computer_tower",
+    "target_label": "computer tower",
+    "query": "Find the computer tower.",
+    "query_kind": "label_unique",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "computer_tower"
+    ],
+    "target_box": {
+      "center": [
+        1.0676,
+        -1.2618,
+        0.117
+      ],
+      "size": [
+        0.2457,
+        0.2366,
+        0.4038
+      ]
+    },
+    "anchor_gap_m": 1.035,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 48,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        48
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "cup",
+    "target_label": "cup",
+    "query": "Find the cup near the board.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "cup"
+    ],
+    "target_box": {
+      "center": [
+        1.2189,
+        -1.2024,
+        0.6612
+      ],
+      "size": [
+        0.16,
+        0.1229,
+        0.0852
+      ]
+    },
+    "anchor_gap_m": 1.151,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 49,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        49
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "cup",
+    "target_label": "cup",
+    "query": "Find the cup near the box.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "cup"
+    ],
+    "target_box": {
+      "center": [
+        1.2189,
+        -1.2024,
+        0.6612
+      ],
+      "size": [
+        0.16,
+        0.1229,
+        0.0852
+      ]
+    },
+    "anchor_gap_m": 1.151,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 49,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        49
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "cup",
+    "target_label": "cup",
+    "query": "Find the cup.",
+    "query_kind": "label_unique",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "cup"
+    ],
+    "target_box": {
+      "center": [
+        1.2189,
+        -1.2024,
+        0.6612
+      ],
+      "size": [
+        0.16,
+        0.1229,
+        0.0852
+      ]
+    },
+    "anchor_gap_m": 1.151,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 49,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        49
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "desk#6",
+    "target_label": "desk",
+    "query": "Find the desk near the computer tower.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "desk#6"
+    ],
+    "target_box": {
+      "center": [
+        1.2087,
+        -1.8668,
+        0.3349
+      ],
+      "size": [
+        0.7347,
+        1.5546,
+        0.8418
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 18,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        18
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "desk#6",
+    "target_label": "desk",
+    "query": "Find the desk near the cup.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "desk#6"
+    ],
+    "target_box": {
+      "center": [
+        1.2087,
+        -1.8668,
+        0.3349
+      ],
+      "size": [
+        0.7347,
+        1.5546,
+        0.8418
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 18,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        18
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "divider#1",
+    "target_label": "divider",
+    "query": "Find the divider near the backpack.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "divider#1"
+    ],
+    "target_box": {
+      "center": [
+        -0.0217,
+        -1.893,
+        0.8391
+      ],
+      "size": [
+        0.1523,
+        1.4154,
+        1.5125
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 9,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        9
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "divider#2",
+    "target_label": "divider",
+    "query": "Find the divider near the box.",
+    "query_kind": "near_object",
+    "parent_gt": "door",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "door",
+      "divider#2"
+    ],
+    "target_box": {
+      "center": [
+        1.582,
+        -1.8574,
+        1.1387
+      ],
+      "size": [
+        0.2492,
+        1.5174,
+        1.0333
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "door",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 10,
+    "anchor_objectId": 20,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        10
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "divider#2",
+    "target_label": "divider",
+    "query": "Find the divider near the cup.",
+    "query_kind": "near_object",
+    "parent_gt": "door",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "door",
+      "divider#2"
+    ],
+    "target_box": {
+      "center": [
+        1.582,
+        -1.8574,
+        1.1387
+      ],
+      "size": [
+        0.2492,
+        1.5174,
+        1.0333
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "door",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 10,
+    "anchor_objectId": 20,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        10
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "divider#2",
+    "target_label": "divider",
+    "query": "Find the divider near the door.",
+    "query_kind": "near_anchor",
+    "parent_gt": "door",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "door",
+      "divider#2"
+    ],
+    "target_box": {
+      "center": [
+        1.582,
+        -1.8574,
+        1.1387
+      ],
+      "size": [
+        0.2492,
+        1.5174,
+        1.0333
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "door",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 10,
+    "anchor_objectId": 20,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        10
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "file_cabinet#2",
+    "target_label": "file cabinet",
+    "query": "Find the file cabinet near the computer tower.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#2",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#2",
+      "file_cabinet#2"
+    ],
+    "target_box": {
+      "center": [
+        1.2534,
+        -0.8767,
+        0.2006
+      ],
+      "size": [
+        0.951,
+        0.4262,
+        0.5855
+      ]
+    },
+    "anchor_gap_m": 0.916,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 1,
+    "anchor_objectId": 6,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        1
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "file_cabinet#2",
+    "target_label": "file cabinet",
+    "query": "Find the file cabinet near the cup.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#2",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#2",
+      "file_cabinet#2"
+    ],
+    "target_box": {
+      "center": [
+        1.2534,
+        -0.8767,
+        0.2006
+      ],
+      "size": [
+        0.951,
+        0.4262,
+        0.5855
+      ]
+    },
+    "anchor_gap_m": 0.916,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 1,
+    "anchor_objectId": 6,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        1
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "keyboard#1",
+    "target_label": "keyboard",
+    "query": "Find the keyboard near the chair.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#1",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#1",
+      "keyboard#1"
+    ],
+    "target_box": {
+      "center": [
+        -0.7375,
+        1.4879,
+        0.769
+      ],
+      "size": [
+        0.3477,
+        0.3742,
+        0.0608
+      ]
+    },
+    "anchor_gap_m": 0.088,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 33,
+    "anchor_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        33
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "keyboard#1",
+    "target_label": "keyboard",
+    "query": "Find the keyboard near the clock.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#1",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#1",
+      "keyboard#1"
+    ],
+    "target_box": {
+      "center": [
+        -0.7375,
+        1.4879,
+        0.769
+      ],
+      "size": [
+        0.3477,
+        0.3742,
+        0.0608
+      ]
+    },
+    "anchor_gap_m": 0.088,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 33,
+    "anchor_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        33
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "keyboard#1",
+    "target_label": "keyboard",
+    "query": "Find the keyboard near the window.",
+    "query_kind": "near_anchor",
+    "parent_gt": "wall#1",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#1",
+      "keyboard#1"
+    ],
+    "target_box": {
+      "center": [
+        -0.7375,
+        1.4879,
+        0.769
+      ],
+      "size": [
+        0.3477,
+        0.3742,
+        0.0608
+      ]
+    },
+    "anchor_gap_m": 0.088,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 33,
+    "anchor_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        33
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "keyboard#2",
+    "target_label": "keyboard",
+    "query": "Find the keyboard near the office chair.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#4",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#4",
+      "keyboard#2"
+    ],
+    "target_box": {
+      "center": [
+        -2.0462,
+        -1.6092,
+        0.8014
+      ],
+      "size": [
+        0.2552,
+        0.4124,
+        0.0595
+      ]
+    },
+    "anchor_gap_m": 0.501,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 40,
+    "anchor_objectId": 35,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        40
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "monitor#7",
+    "target_label": "monitor",
+    "query": "Find the monitor near the computer tower.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "monitor#7"
+    ],
+    "target_box": {
+      "center": [
+        1.3459,
+        -1.5693,
+        0.8732
+      ],
+      "size": [
+        0.2288,
+        0.6618,
+        0.494
+      ]
+    },
+    "anchor_gap_m": 0.515,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 50,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        50
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "monitor#7",
+    "target_label": "monitor",
+    "query": "Find the monitor near the cup.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "monitor#7"
+    ],
+    "target_box": {
+      "center": [
+        1.3459,
+        -1.5693,
+        0.8732
+      ],
+      "size": [
+        0.2288,
+        0.6618,
+        0.494
+      ]
+    },
+    "anchor_gap_m": 0.515,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 50,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        50
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "office_chair#1",
+    "target_label": "office chair",
+    "query": "Find the office chair near the keyboard.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "office_chair#1"
+    ],
+    "target_box": {
+      "center": [
+        -1.4158,
+        -1.848,
+        0.4897
+      ],
+      "size": [
+        0.6784,
+        0.6626,
+        0.9725
+      ]
+    },
+    "anchor_gap_m": 0.236,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 4,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        4
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "office_chair#3",
+    "target_label": "office chair",
+    "query": "Find the office chair near the clock.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#1",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#1",
+      "office_chair#3"
+    ],
+    "target_box": {
+      "center": [
+        0.9716,
+        1.3757,
+        0.434
+      ],
+      "size": [
+        0.6725,
+        0.5733,
+        0.9677
+      ]
+    },
+    "anchor_gap_m": 0.101,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 29,
+    "anchor_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        29
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "office_chair#3",
+    "target_label": "office chair",
+    "query": "Find the office chair near the window.",
+    "query_kind": "near_anchor",
+    "parent_gt": "wall#1",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#1",
+      "office_chair#3"
+    ],
+    "target_box": {
+      "center": [
+        0.9716,
+        1.3757,
+        0.434
+      ],
+      "size": [
+        0.6725,
+        0.5733,
+        0.9677
+      ]
+    },
+    "anchor_gap_m": 0.101,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 29,
+    "anchor_objectId": 5,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        29
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "office_chair#7",
+    "target_label": "office chair",
+    "query": "Find the office chair near the computer tower.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "office_chair#7"
+    ],
+    "target_box": {
+      "center": [
+        0.3737,
+        -1.7194,
+        0.4119
+      ],
+      "size": [
+        0.7351,
+        0.6214,
+        0.9443
+      ]
+    },
+    "anchor_gap_m": 0.385,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 47,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        47
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "office_chair#7",
+    "target_label": "office chair",
+    "query": "Find the office chair near the cup.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#3",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#3",
+      "office_chair#7"
+    ],
+    "target_box": {
+      "center": [
+        0.3737,
+        -1.7194,
+        0.4119
+      ],
+      "size": [
+        0.7351,
+        0.6214,
+        0.9443
+      ]
+    },
+    "anchor_gap_m": 0.385,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 47,
+    "anchor_objectId": 19,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        47
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "whiteboard",
+    "target_label": "whiteboard",
+    "query": "Find the whiteboard against the wall.",
+    "query_kind": "against_wall",
+    "parent_gt": "wall#2",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#2",
+      "whiteboard"
+    ],
+    "target_box": {
+      "center": [
+        2.8333,
+        -0.3332,
+        1.532
+      ],
+      "size": [
+        0.1124,
+        1.8448,
+        1.2864
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 21,
+    "anchor_objectId": 6,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        21
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "whiteboard",
+    "target_label": "whiteboard",
+    "query": "Find the whiteboard near the trash can.",
+    "query_kind": "near_object",
+    "parent_gt": "wall#2",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#2",
+      "whiteboard"
+    ],
+    "target_box": {
+      "center": [
+        2.8333,
+        -0.3332,
+        1.532
+      ],
+      "size": [
+        0.1124,
+        1.8448,
+        1.2864
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 21,
+    "anchor_objectId": 6,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        21
+      ]
+    }
+  },
+  {
+    "task": "retrieval",
+    "scene": "scene0653_00",
+    "target": "whiteboard",
+    "target_label": "whiteboard",
+    "query": "Find the whiteboard.",
+    "query_kind": "label_unique",
+    "parent_gt": "wall#2",
+    "path_gt": [
+      "scene0653_00",
+      "room",
+      "wall#2",
+      "whiteboard"
+    ],
+    "target_box": {
+      "center": [
+        2.8333,
+        -0.3332,
+        1.532
+      ],
+      "size": [
+        0.1124,
+        1.8448,
+        1.2864
+      ]
+    },
+    "anchor_gap_m": 0.0,
+    "anchor_label": "wall",
+    "has_description": false,
+    "needs_verify": true,
+    "answerable_scannet200": true,
+    "target_objectId": 21,
+    "anchor_objectId": 6,
+    "source": "scannet_official",
+    "provenance": {
+      "aggregation": "scene0653_00.aggregation.json",
+      "box_source": "scannet_val_gt_box.json[scannet/scene0653_00] (objectId-indexed; == pcd_with_object_aabbs AABBs)",
+      "objectIds": [
+        21
+      ]
+    }
+  }
+]

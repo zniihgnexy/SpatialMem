@@ -1,0 +1,719 @@
+{"system": "layer2", "key": "scene0608_00|desc|coffee_table", "answer": "```json\n{\"color\": [\"black\"]}\n```"}
+{"system": "layer2", "key": "scene0207_02|desc|couch", "answer": "```json\n{\"color\": [\"brown\", \"dark brown\", \"black\"]}\n```"}
+{"system": "layer2", "key": "scene0608_00|desc|couch", "answer": "```json\n{\"color\": [\"brown\"]}\n```"}
+{"system": "layer2", "key": "scene0426_00|desc|desk", "answer": "```json\n{\n  \"color\": [\"brown\", \"wood\"]\n}\n```"}
+{"system": "layer2", "key": "scene0207_02|desc|chair", "answer": "```json\n{\"color\": [\"black\", \"dark brown\"]}\n```"}
+{"system": "layer2", "key": "scene0426_00|desc|bed", "answer": "```json\n{\n  \"color\": [\"brown\", \"dark brown\", \"white\"]\n}\n```"}
+{"system": "layer2", "key": "scene0608_00|desc|end_table", "answer": "```json\n{\"color\": [\"black\"]}\n```"}
+{"system": "layer2", "key": "scene0643_00|desc|chair#2", "answer": "```json\n{\"color\": [\"black\"]}\n```"}
+{"system": "layer2", "key": "scene0643_00|desc|chair#3", "answer": "```json\n{\n  \"color\": [\"black\"]\n}\n```"}
+{"system": "layer2", "key": "scene0643_00|desc|chair#4", "answer": "```json\n{\n  \"color\": [\"black\"]\n}\n```"}
+{"system": "layer2", "key": "scene0643_00|desc|chair#1", "answer": "```json\n{\n  \"color\": [\"black\"]\n}\n```"}
+{"system": "layer2", "key": "scene0643_00|desc|chair#5", "answer": "```json\n{\n  \"color\": [\"black\"]\n}\n```"}
+{"system": "layer2", "key": "scene0645_00|desc|bed#1", "answer": "```json\n{\n  \"color\": [\"black\", \"brown\", \"beige\"]\n}\n```"}
+{"system": "layer2", "key": "scene0645_00|desc|coffee_table", "answer": "```json\n{\n  \"color\": [\"dark brown\"]\n}\n```"}
+{"system": "layer2", "key": "scene0653_00|desc|desk#1", "answer": "```json\n{\"color\": [\"light-colored\", \"wood\"]}\n```"}
+{"system": "layer2", "key": "scene0653_00|desc|chair", "answer": "```json\n{\n  \"color\": [\"black\", \"brown\", \"light-colored\"]\n}\n```"}
+{"system": "layer2", "key": "scene0645_00|desc|end_table", "answer": "```json\n{\n  \"color\": [\"dark brown\"]\n}\n```"}
+{"system": "layer2", "key": "scene0653_00|desc|desk#2", "answer": "```json\n{\"color\": [\"light-colored\", \"wood\"]}\n```"}
+{"system": "layer2", "key": "scene0653_00|desc|desk#4", "answer": "```json\n{\"color\": [\"light-colored\", \"wood\"]}\n```"}
+{"system": "gpt4o", "key": "scene0207_02|desc|backpack#1", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0207_02|desc|bathroom_vanity", "answer": "White"}
+{"system": "gpt4o", "key": "scene0207_02|desc|book", "answer": "Blue"}
+{"system": "gpt4o", "key": "scene0207_02|desc|blanket", "answer": "Teal"}
+{"system": "gpt4o", "key": "scene0207_02|desc|bed", "answer": "White, green."}
+{"system": "gpt4o", "key": "scene0207_02|desc|bathtub", "answer": "White"}
+{"system": "gpt4o", "key": "scene0207_02|desc|bottle#1", "answer": "The bottle is black."}
+{"system": "gpt4o", "key": "scene0207_02|desc|cabinet#2", "answer": "Light brown."}
+{"system": "gpt4o", "key": "scene0207_02|desc|ceiling_light", "answer": "White"}
+{"system": "gpt4o", "key": "scene0207_02|desc|chair", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0207_02|desc|bowl", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0207_02|desc|breakfast_bar", "answer": "Light wood"}
+{"system": "gpt4o", "key": "scene0207_02|desc|clothing", "answer": "Red, teal."}
+{"system": "gpt4o", "key": "scene0207_02|desc|couch", "answer": "The couch is green."}
+{"system": "gpt4o", "key": "scene0207_02|desc|dresser", "answer": "Light brown."}
+{"system": "gpt4o", "key": "scene0231_00|desc|armchair#2", "answer": "The armchair is beige."}
+{"system": "gpt4o", "key": "scene0231_00|desc|bag", "answer": "Pink"}
+{"system": "gpt4o", "key": "scene0231_00|desc|backpack", "answer": "Pink"}
+{"system": "gpt4o", "key": "scene0231_00|desc|book#1", "answer": "Red"}
+{"system": "gpt4o", "key": "scene0231_00|desc|banana_holder", "answer": "Wooden brown"}
+{"system": "gpt4o", "key": "scene0231_00|desc|breakfast_bar", "answer": "The breakfast bar is beige."}
+{"system": "gpt4o", "key": "scene0231_00|desc|box", "answer": "Gray"}
+{"system": "gpt4o", "key": "scene0231_00|desc|clock", "answer": "White."}
+{"system": "gpt4o", "key": "scene0231_00|desc|couch", "answer": "Gray"}
+{"system": "gpt4o", "key": "scene0231_00|desc|chair#3", "answer": "Red"}
+{"system": "gpt4o", "key": "scene0231_00|desc|closet_door", "answer": "White"}
+{"system": "gpt4o", "key": "scene0231_00|desc|desk", "answer": "Brown, beige."}
+{"system": "gpt4o", "key": "scene0231_00|desc|dishwasher", "answer": "Stainless steel."}
+{"system": "gpt4o", "key": "scene0231_00|desc|doorframe", "answer": "White"}
+{"system": "gpt4o", "key": "scene0231_00|desc|fireplace", "answer": "Red-brown"}
+{"system": "gpt4o", "key": "scene0353_00|desc|backpack#2", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0353_00|desc|bed", "answer": "Gray"}
+{"system": "gpt4o", "key": "scene0353_00|desc|backpack#1", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0353_00|desc|blanket", "answer": "Orange"}
+{"system": "gpt4o", "key": "scene0353_00|desc|book#2", "answer": "Orange"}
+{"system": "gpt4o", "key": "scene0353_00|desc|book#3", "answer": "Orange"}
+{"system": "gpt4o", "key": "scene0353_00|desc|bottle", "answer": "Orange"}
+{"system": "gpt4o", "key": "scene0353_00|desc|bookshelf", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0353_00|desc|bowl", "answer": "Green and white."}
+{"system": "gpt4o", "key": "scene0353_00|desc|box", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0353_00|desc|chair#2", "answer": "Orange"}
+{"system": "gpt4o", "key": "scene0353_00|desc|chair#1", "answer": "Orange"}
+{"system": "gpt4o", "key": "scene0353_00|desc|chair#3", "answer": "Orange, black."}
+{"system": "gpt4o", "key": "scene0353_00|desc|calendar", "answer": "White and blue."}
+{"system": "gpt4o", "key": "scene0426_00|desc|backpack", "answer": "Green and black."}
+{"system": "gpt4o", "key": "scene0353_00|desc|closet", "answer": "Brown."}
+{"system": "gpt4o", "key": "scene0426_00|desc|box#1", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0426_00|desc|bed", "answer": "White"}
+{"system": "gpt4o", "key": "scene0426_00|desc|box#2", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0426_00|desc|box#3", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0426_00|desc|box#4", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0426_00|desc|case_of_water_bottles", "answer": "Blue"}
+{"system": "gpt4o", "key": "scene0426_00|desc|chair#1", "answer": "Black."}
+{"system": "gpt4o", "key": "scene0426_00|desc|chair#2", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0426_00|desc|chair#3", "answer": "Black."}
+{"system": "gpt4o", "key": "scene0426_00|desc|desk", "answer": "Brown."}
+{"system": "gpt4o", "key": "scene0426_00|desc|coatrack", "answer": "Black."}
+{"system": "gpt4o", "key": "scene0426_00|desc|closet_doors", "answer": "White."}
+{"system": "gpt4o", "key": "scene0426_00|desc|dresser", "answer": "The dresser is beige."}
+{"system": "gpt4o", "key": "scene0426_00|desc|folded_ladder", "answer": "Gray"}
+{"system": "gpt4o", "key": "scene0580_01|desc|backpack#1", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0580_01|desc|backpack#2", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0580_01|desc|bookshelf", "answer": "Wooden brown."}
+{"system": "gpt4o", "key": "scene0580_01|desc|chair", "answer": "Brown and floral."}
+{"system": "gpt4o", "key": "scene0580_01|desc|cabinet", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0580_01|desc|ceiling_fan", "answer": "The ceiling fan is not visible in the images provided."}
+{"system": "gpt4o", "key": "scene0580_01|desc|curtain", "answer": "Black and white."}
+{"system": "gpt4o", "key": "scene0580_01|desc|hat", "answer": "Purple."}
+{"system": "gpt4o", "key": "scene0580_01|desc|jar", "answer": "Yellow."}
+{"system": "gpt4o", "key": "scene0580_01|desc|nightstand", "answer": "Wooden brown."}
+{"system": "gpt4o", "key": "scene0580_01|desc|mirror", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0580_01|desc|lamp", "answer": "White"}
+{"system": "gpt4o", "key": "scene0580_01|desc|paper_bag", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0591_01|desc|backpack", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0580_01|desc|pillow#1", "answer": "Blue and white."}
+{"system": "gpt4o", "key": "scene0591_01|desc|cabinet#1", "answer": "White, beige."}
+{"system": "gpt4o", "key": "scene0591_01|desc|cabinet#2", "answer": "White, beige."}
+{"system": "gpt4o", "key": "scene0591_01|desc|cabinet#3", "answer": "White, beige."}
+{"system": "gpt4o", "key": "scene0591_01|desc|chair#1", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0591_01|desc|chair#2", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0591_01|desc|couch", "answer": "Dark blue"}
+{"system": "gpt4o", "key": "scene0591_01|desc|desk#1", "answer": "Light wood"}
+{"system": "gpt4o", "key": "scene0591_01|desc|desk#2", "answer": "Light wood"}
+{"system": "gpt4o", "key": "scene0591_01|desc|file_cabinet#1", "answer": "White and beige."}
+{"system": "gpt4o", "key": "scene0591_01|desc|file_cabinet#2", "answer": "White"}
+{"system": "gpt4o", "key": "scene0591_01|desc|keyboard#1", "answer": "Black."}
+{"system": "gpt4o", "key": "scene0591_01|desc|keyboard#2", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0591_01|desc|legs", "answer": "Gray"}
+{"system": "gpt4o", "key": "scene0591_01|desc|monitor#1", "answer": "White"}
+{"system": "gpt4o", "key": "scene0593_00|desc|backpack", "answer": "Red and black."}
+{"system": "gpt4o", "key": "scene0593_00|desc|box", "answer": "Green"}
+{"system": "gpt4o", "key": "scene0593_00|desc|bulletin_board", "answer": "Green."}
+{"system": "gpt4o", "key": "scene0593_00|desc|cabinet#2", "answer": "Green"}
+{"system": "gpt4o", "key": "scene0593_00|desc|cabinet#1", "answer": "Green"}
+{"system": "gpt4o", "key": "scene0593_00|desc|cabinet#3", "answer": "Green"}
+{"system": "gpt4o", "key": "scene0593_00|desc|cabinet#4", "answer": "Green"}
+{"system": "gpt4o", "key": "scene0593_00|desc|fan", "answer": "White"}
+{"system": "gpt4o", "key": "scene0593_00|desc|doorframe", "answer": "Wooden brown"}
+{"system": "gpt4o", "key": "scene0593_00|desc|copier", "answer": "White."}
+{"system": "gpt4o", "key": "scene0593_00|desc|mailbox", "answer": "Green"}
+{"system": "gpt4o", "key": "scene0593_00|desc|mailboxes", "answer": "Green, white."}
+{"system": "gpt4o", "key": "scene0593_00|desc|paper_cutter", "answer": "I can't determine the color of the paper cutter from these images."}
+{"system": "gpt4o", "key": "scene0593_00|desc|printer", "answer": "White and blue."}
+{"system": "gpt4o", "key": "scene0608_00|desc|beanbag_chair", "answer": "Brown."}
+{"system": "gpt4o", "key": "scene0608_00|desc|banner", "answer": "Green."}
+{"system": "gpt4o", "key": "scene0608_00|desc|bike_lock", "answer": "Pink and black."}
+{"system": "gpt4o", "key": "scene0608_00|desc|clock", "answer": "I can't see a clock in these images."}
+{"system": "gpt4o", "key": "scene0608_00|desc|couch", "answer": "Dark green."}
+{"system": "gpt4o", "key": "scene0608_00|desc|coffee_table", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0608_00|desc|guitar", "answer": "The guitar is brown."}
+{"system": "gpt4o", "key": "scene0608_00|desc|curtain", "answer": "Beige"}
+{"system": "gpt4o", "key": "scene0608_00|desc|end_table", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0608_00|desc|keyboard_piano", "answer": "Black."}
+{"system": "gpt4o", "key": "scene0608_00|desc|ottoman#1", "answer": "Brown."}
+{"system": "gpt4o", "key": "scene0608_00|desc|lamp", "answer": "I can't see a lamp in these images."}
+{"system": "gpt4o", "key": "scene0608_00|desc|picture#1", "answer": "Green, brown."}
+{"system": "gpt4o", "key": "scene0608_00|desc|ottoman#2", "answer": "Brown."}
+{"system": "gpt4o", "key": "scene0643_00|desc|bag", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0643_00|desc|book#1", "answer": "Red and white."}
+{"system": "gpt4o", "key": "scene0643_00|desc|book#2", "answer": "Red and white."}
+{"system": "gpt4o", "key": "scene0643_00|desc|book#3", "answer": "Red and white."}
+{"system": "gpt4o", "key": "scene0643_00|desc|bookshelf", "answer": "White"}
+{"system": "gpt4o", "key": "scene0643_00|desc|box", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0643_00|desc|chair#1", "answer": "Blue, black."}
+{"system": "gpt4o", "key": "scene0643_00|desc|chair#2", "answer": "Blue, black."}
+{"system": "gpt4o", "key": "scene0643_00|desc|chair#3", "answer": "Blue, black."}
+{"system": "gpt4o", "key": "scene0643_00|desc|chair#5", "answer": "Blue, black."}
+{"system": "gpt4o", "key": "scene0643_00|desc|chair#4", "answer": "Blue, black."}
+{"system": "gpt4o", "key": "scene0643_00|desc|desk#1", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0643_00|desc|desk#3", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0643_00|desc|desk#2", "answer": "The desk is brown."}
+{"system": "gpt4o", "key": "scene0643_00|desc|desk#4", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0645_00|desc|backpack#2", "answer": "Black."}
+{"system": "gpt4o", "key": "scene0645_00|desc|bag", "answer": "Gray."}
+{"system": "gpt4o", "key": "scene0645_00|desc|armchair#2", "answer": "Beige"}
+{"system": "gpt4o", "key": "scene0645_00|desc|bathtub", "answer": "White"}
+{"system": "gpt4o", "key": "scene0645_00|desc|bed#1", "answer": "White"}
+{"system": "gpt4o", "key": "scene0645_00|desc|cabinet", "answer": "Dark brown"}
+{"system": "gpt4o", "key": "scene0645_00|desc|chair", "answer": "Beige."}
+{"system": "gpt4o", "key": "scene0645_00|desc|coffee_table", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0645_00|desc|couch", "answer": "Brown."}
+{"system": "gpt4o", "key": "scene0645_00|desc|curtain#3", "answer": "Beige."}
+{"system": "gpt4o", "key": "scene0645_00|desc|desk", "answer": "Dark brown"}
+{"system": "gpt4o", "key": "scene0645_00|desc|end_table", "answer": "Dark brown"}
+{"system": "gpt4o", "key": "scene0645_00|desc|doorframe", "answer": "White"}
+{"system": "gpt4o", "key": "scene0645_00|desc|grab_bar", "answer": "White"}
+{"system": "gpt4o", "key": "scene0653_00|desc|backpack#1", "answer": "Gray"}
+{"system": "gpt4o", "key": "scene0653_00|desc|backpack#2", "answer": "Gray and black."}
+{"system": "gpt4o", "key": "scene0653_00|desc|board#2", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0653_00|desc|box#1", "answer": "White"}
+{"system": "gpt4o", "key": "scene0653_00|desc|board#1", "answer": "White"}
+{"system": "gpt4o", "key": "scene0653_00|desc|box#3", "answer": "White"}
+{"system": "gpt4o", "key": "scene0653_00|desc|box#2", "answer": "White"}
+{"system": "gpt4o", "key": "scene0653_00|desc|box#4", "answer": "White"}
+{"system": "gpt4o", "key": "scene0653_00|desc|chair", "answer": "Black and beige."}
+{"system": "gpt4o", "key": "scene0653_00|desc|computer_tower", "answer": "Black"}
+{"system": "gpt4o", "key": "scene0653_00|desc|cup", "answer": "White"}
+{"system": "gpt4o", "key": "scene0653_00|desc|desk#1", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0653_00|desc|clock", "answer": "I can't see a clock in these images."}
+{"system": "gpt4o", "key": "scene0653_00|desc|desk#4", "answer": "Brown."}
+{"system": "gpt4o", "key": "scene0653_00|desc|desk#2", "answer": "The desk is brown."}
+{"system": "gpt4o", "key": "scene0697_01|desc|blinds", "answer": "Beige"}
+{"system": "gpt4o", "key": "scene0697_01|desc|book", "answer": "Green."}
+{"system": "gpt4o", "key": "scene0697_01|desc|books", "answer": "The books are mostly green and pink."}
+{"system": "gpt4o", "key": "scene0697_01|desc|closet", "answer": "White"}
+{"system": "gpt4o", "key": "scene0697_01|desc|dollhouse", "answer": "Pink, white."}
+{"system": "gpt4o", "key": "scene0697_01|desc|dresser#1", "answer": "The dresser is brown."}
+{"system": "gpt4o", "key": "scene0697_01|desc|dresser#2", "answer": "The dresser is brown."}
+{"system": "gpt4o", "key": "scene0697_01|desc|mattress", "answer": "White"}
+{"system": "gpt4o", "key": "scene0697_01|desc|lamp", "answer": "Beige"}
+{"system": "gpt4o", "key": "scene0697_01|desc|mirror", "answer": "Silver"}
+{"system": "gpt4o", "key": "scene0697_01|desc|picture", "answer": "Beige, brown."}
+{"system": "gpt4o", "key": "scene0697_01|desc|nightstand#2", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0697_01|desc|nightstand#1", "answer": "Brown"}
+{"system": "gpt4o", "key": "scene0697_01|desc|pillow#1", "answer": "White"}
+{"system": "gemini", "key": "scene0207_02|desc|bathroom_vanity", "answer": "White"}
+{"system": "gemini", "key": "scene0207_02|desc|bathtub", "answer": "White"}
+{"system": "gemini", "key": "scene0207_02|desc|bed", "answer": "White, green"}
+{"system": "gemini", "key": "scene0207_02|desc|blanket", "answer": "Green"}
+{"system": "gemini", "key": "scene0207_02|desc|book", "answer": "Blue"}
+{"system": "gemini", "key": "scene0207_02|desc|backpack#1", "answer": "Green"}
+{"system": "gemini", "key": "scene0207_02|desc|bottle#1", "answer": "Brown"}
+{"system": "gemini", "key": "scene0207_02|desc|breakfast_bar", "answer": "Light brown"}
+{"system": "gemini", "key": "scene0207_02|desc|cabinet#2", "answer": "Light brown"}
+{"system": "gemini", "key": "scene0207_02|desc|ceiling_light", "answer": "White"}
+{"system": "gemini", "key": "scene0207_02|desc|bowl", "answer": "Brown, wooden"}
+{"system": "gemini", "key": "scene0207_02|desc|chair", "answer": "Black, Green"}
+{"system": "gemini", "key": "scene0207_02|desc|couch", "answer": "Green"}
+{"system": "gemini", "key": "scene0207_02|desc|clothing", "answer": "Red, Green"}
+{"system": "gemini", "key": "scene0231_00|desc|armchair#2", "answer": "Beige, brown"}
+{"system": "gemini", "key": "scene0231_00|desc|backpack", "answer": "Pink"}
+{"system": "gemini", "key": "scene0207_02|desc|dresser", "answer": "Brown, wood"}
+{"system": "gemini", "key": "scene0231_00|desc|bag", "answer": "Pink"}
+{"system": "gemini", "key": "scene0231_00|desc|banana_holder", "answer": "Red"}
+{"system": "gemini", "key": "scene0231_00|desc|breakfast_bar", "answer": "Brown, Tan"}
+{"system": "gemini", "key": "scene0231_00|desc|clock", "answer": "Green, white"}
+{"system": "gemini", "key": "scene0231_00|desc|box", "answer": "White, green"}
+{"system": "gemini", "key": "scene0231_00|desc|chair#3", "answer": "Red, brown"}
+{"system": "gemini", "key": "scene0231_00|desc|book#1", "answer": "Red, pink"}
+{"system": "gemini", "key": "scene0231_00|desc|closet_door", "answer": "White"}
+{"system": "gemini", "key": "scene0231_00|desc|couch", "answer": "Green, brown"}
+{"system": "gemini", "key": "scene0231_00|desc|doorframe", "answer": "White"}
+{"system": "gemini", "key": "scene0231_00|desc|dishwasher", "answer": "Stainless steel"}
+{"system": "gemini", "key": "scene0231_00|desc|fireplace", "answer": "Brown, black"}
+{"system": "gemini", "key": "scene0231_00|desc|desk", "answer": "Brown, Tan"}
+{"system": "gemini", "key": "scene0353_00|desc|backpack#1", "answer": "Black"}
+{"system": "gemini", "key": "scene0353_00|desc|backpack#2", "answer": "Black"}
+{"system": "gemini", "key": "scene0353_00|desc|bed", "answer": "Brown"}
+{"system": "gemini", "key": "scene0353_00|desc|blanket", "answer": "Orange"}
+{"system": "gemini", "key": "scene0353_00|desc|book#2", "answer": "White"}
+{"system": "gemini", "key": "scene0353_00|desc|book#3", "answer": "White"}
+{"system": "gemini", "key": "scene0353_00|desc|bookshelf", "answer": "Brown"}
+{"system": "gemini", "key": "scene0353_00|desc|bottle", "answer": "White"}
+{"system": "gemini", "key": "scene0353_00|desc|bowl", "answer": "Green, white"}
+{"system": "gemini", "key": "scene0353_00|desc|box", "answer": "Brown"}
+{"system": "gemini", "key": "scene0353_00|desc|chair#2", "answer": "Black, Blue"}
+{"system": "gemini", "key": "scene0353_00|desc|calendar", "answer": "Blue, white"}
+{"system": "gemini", "key": "scene0353_00|desc|chair#1", "answer": "Black, blue"}
+{"system": "gemini", "key": "scene0353_00|desc|chair#3", "answer": "Black, blue"}
+{"system": "gemini", "key": "scene0353_00|desc|closet", "answer": "Brown"}
+{"system": "gemini", "key": "scene0426_00|desc|backpack", "answer": "Black"}
+{"system": "gemini", "key": "scene0426_00|desc|bed", "answer": "White, pink"}
+{"system": "gemini", "key": "scene0426_00|desc|box#2", "answer": "Brown, white"}
+{"system": "gemini", "key": "scene0426_00|desc|box#1", "answer": "Brown, white"}
+{"system": "gemini", "key": "scene0426_00|desc|box#3", "answer": "Brown, white"}
+{"system": "gemini", "key": "scene0426_00|desc|box#4", "answer": "Brown, white"}
+{"system": "gemini", "key": "scene0426_00|desc|case_of_water_bottles", "answer": "Blue"}
+{"system": "gemini", "key": "scene0426_00|desc|chair#1", "answer": "Black, patterned"}
+{"system": "gemini", "key": "scene0426_00|desc|chair#2", "answer": "Black, patterned"}
+{"system": "gemini", "key": "scene0426_00|desc|chair#3", "answer": "Black, patterned"}
+{"system": "gemini", "key": "scene0426_00|desc|coatrack", "answer": "Black"}
+{"system": "gemini", "key": "scene0426_00|desc|closet_doors", "answer": "White"}
+{"system": "gemini", "key": "scene0426_00|desc|desk", "answer": "Brown"}
+{"system": "gemini", "key": "scene0426_00|desc|dresser", "answer": "White"}
+{"system": "gemini", "key": "scene0426_00|desc|folded_ladder", "answer": "Gray"}
+{"system": "gemini", "key": "scene0580_01|desc|backpack#1", "answer": "Black, red"}
+{"system": "gemini", "key": "scene0580_01|desc|backpack#2", "answer": "Black, red"}
+{"system": "gemini", "key": "scene0580_01|desc|bookshelf", "answer": "Brown, wooden"}
+{"system": "gemini", "key": "scene0580_01|desc|cabinet", "answer": "Brown, Wood"}
+{"system": "gemini", "key": "scene0580_01|desc|ceiling_fan", "answer": "There is no ceiling fan visible in these images."}
+{"system": "gemini", "key": "scene0580_01|desc|chair", "answer": "Brown, beige"}
+{"system": "gemini", "key": "scene0580_01|desc|curtain", "answer": "Black, white"}
+{"system": "gemini", "key": "scene0580_01|desc|hat", "answer": "Red, black"}
+{"system": "gemini", "key": "scene0580_01|desc|jar", "answer": "Yellow, red"}
+{"system": "gemini", "key": "scene0580_01|desc|lamp", "answer": "Purple"}
+{"system": "gemini", "key": "scene0580_01|desc|mirror", "answer": "Brown"}
+{"system": "gemini", "key": "scene0580_01|desc|paper_bag", "answer": "White"}
+{"system": "gemini", "key": "scene0580_01|desc|nightstand", "answer": "Brown"}
+{"system": "gemini", "key": "scene0591_01|desc|backpack", "answer": "There is no backpack visible in these images."}
+{"system": "gemini", "key": "scene0591_01|desc|cabinet#1", "answer": "White, wood"}
+{"system": "gemini", "key": "scene0580_01|desc|pillow#1", "answer": "Blue, white"}
+{"system": "gemini", "key": "scene0591_01|desc|cabinet#3", "answer": "White, wood"}
+{"system": "gemini", "key": "scene0591_01|desc|cabinet#2", "answer": "White, wood"}
+{"system": "gemini", "key": "scene0591_01|desc|chair#1", "answer": "Black"}
+{"system": "gemini", "key": "scene0591_01|desc|chair#2", "answer": "Black"}
+{"system": "gemini", "key": "scene0591_01|desc|desk#1", "answer": "Light brown"}
+{"system": "gemini", "key": "scene0591_01|desc|couch", "answer": "Black"}
+{"system": "gemini", "key": "scene0591_01|desc|desk#2", "answer": "Light brown"}
+{"system": "gemini", "key": "scene0591_01|desc|file_cabinet#1", "answer": "White, light brown"}
+{"system": "gemini", "key": "scene0591_01|desc|file_cabinet#2", "answer": "White, light brown"}
+{"system": "gemini", "key": "scene0591_01|desc|keyboard#1", "answer": "Black"}
+{"system": "gemini", "key": "scene0591_01|desc|keyboard#2", "answer": "Black"}
+{"system": "gemini", "key": "scene0591_01|desc|legs", "answer": "Grey"}
+{"system": "gemini", "key": "scene0591_01|desc|monitor#1", "answer": "White, black"}
+{"system": "gemini", "key": "scene0593_00|desc|box", "answer": "Green"}
+{"system": "gemini", "key": "scene0593_00|desc|backpack", "answer": "Red, black"}
+{"system": "gemini", "key": "scene0593_00|desc|bulletin_board", "answer": "Green, white"}
+{"system": "gemini", "key": "scene0593_00|desc|cabinet#1", "answer": "Green, white"}
+{"system": "gemini", "key": "scene0593_00|desc|cabinet#2", "answer": "Green, white"}
+{"system": "gemini", "key": "scene0593_00|desc|cabinet#4", "answer": "Green, white"}
+{"system": "gemini", "key": "scene0593_00|desc|copier", "answer": "Gray"}
+{"system": "gemini", "key": "scene0593_00|desc|cabinet#3", "answer": "Green, white"}
+{"system": "gemini", "key": "scene0593_00|desc|doorframe", "answer": "Brown"}
+{"system": "gemini", "key": "scene0593_00|desc|fan", "answer": "White"}
+{"system": "gemini", "key": "scene0593_00|desc|mailbox", "answer": "Green, White"}
+{"system": "gemini", "key": "scene0593_00|desc|paper_cutter", "answer": "Black"}
+{"system": "gemini", "key": "scene0593_00|desc|mailboxes", "answer": "White, green"}
+{"system": "gemini", "key": "scene0593_00|desc|printer", "answer": "White, blue"}
+{"system": "gemini", "key": "scene0608_00|desc|banner", "answer": "Green, White"}
+{"system": "gemini", "key": "scene0608_00|desc|beanbag_chair", "answer": "Brown"}
+{"system": "gemini", "key": "scene0608_00|desc|bike_lock", "answer": "Pink, black"}
+{"system": "gemini", "key": "scene0608_00|desc|clock", "answer": "There is no clock visible in any of the provided images."}
+{"system": "gemini", "key": "scene0608_00|desc|coffee_table", "answer": "Brown"}
+{"system": "gemini", "key": "scene0608_00|desc|curtain", "answer": "Beige, Cream"}
+{"system": "gemini", "key": "scene0608_00|desc|couch", "answer": "Green"}
+{"system": "gemini", "key": "scene0608_00|desc|end_table", "answer": "Brown"}
+{"system": "gemini", "key": "scene0608_00|desc|guitar", "answer": "Brown, tan"}
+{"system": "gemini", "key": "scene0608_00|desc|keyboard_piano", "answer": "Black, white"}
+{"system": "gemini", "key": "scene0608_00|desc|lamp", "answer": "Green"}
+{"system": "gemini", "key": "scene0608_00|desc|ottoman#1", "answer": "Brown"}
+{"system": "gemini", "key": "scene0608_00|desc|ottoman#2", "answer": "Brown"}
+{"system": "gemini", "key": "scene0608_00|desc|picture#1", "answer": "Brown, Green"}
+{"system": "gemini", "key": "scene0643_00|desc|bag", "answer": "Yellow"}
+{"system": "gemini", "key": "scene0643_00|desc|book#1", "answer": "Red"}
+{"system": "gemini", "key": "scene0643_00|desc|book#2", "answer": "Red"}
+{"system": "gemini", "key": "scene0643_00|desc|book#3", "answer": "Red"}
+{"system": "gemini", "key": "scene0643_00|desc|bookshelf", "answer": "White, Grey"}
+{"system": "gemini", "key": "scene0643_00|desc|box", "answer": "White"}
+{"system": "gemini", "key": "scene0643_00|desc|chair#1", "answer": "Blue, Black, Brown"}
+{"system": "gemini", "key": "scene0643_00|desc|chair#2", "answer": "Blue, Black, Brown"}
+{"system": "gemini", "key": "scene0643_00|desc|chair#3", "answer": "Blue, Black, Brown"}
+{"system": "gemini", "key": "scene0643_00|desc|chair#4", "answer": "Blue, Black, Brown"}
+{"system": "gemini", "key": "scene0643_00|desc|desk#1", "answer": "Brown"}
+{"system": "gemini", "key": "scene0643_00|desc|desk#2", "answer": "Brown"}
+{"system": "gemini", "key": "scene0643_00|desc|chair#5", "answer": "Blue, Black, Brown"}
+{"system": "gemini", "key": "scene0643_00|desc|desk#3", "answer": "Brown"}
+{"system": "gemini", "key": "scene0643_00|desc|desk#4", "answer": "Brown"}
+{"system": "gemini", "key": "scene0645_00|desc|armchair#2", "answer": "Beige"}
+{"system": "gemini", "key": "scene0645_00|desc|backpack#2", "answer": "Black"}
+{"system": "gemini", "key": "scene0645_00|desc|bathtub", "answer": "White"}
+{"system": "gemini", "key": "scene0645_00|desc|bag", "answer": "Black, gray"}
+{"system": "gemini", "key": "scene0645_00|desc|bed#1", "answer": "White, brown"}
+{"system": "gemini", "key": "scene0645_00|desc|cabinet", "answer": "Dark brown"}
+{"system": "gemini", "key": "scene0645_00|desc|chair", "answer": "Beige, brown"}
+{"system": "gemini", "key": "scene0645_00|desc|coffee_table", "answer": "Brown, gold"}
+{"system": "gemini", "key": "scene0645_00|desc|couch", "answer": "Brown"}
+{"system": "gemini", "key": "scene0645_00|desc|curtain#3", "answer": "White"}
+{"system": "gemini", "key": "scene0645_00|desc|desk", "answer": "Brown"}
+{"system": "gemini", "key": "scene0645_00|desc|doorframe", "answer": "White"}
+{"system": "gemini", "key": "scene0645_00|desc|end_table", "answer": "Brown"}
+{"system": "gemini", "key": "scene0645_00|desc|grab_bar", "answer": "Silver"}
+{"system": "gemini", "key": "scene0653_00|desc|backpack#1", "answer": "Grey"}
+{"system": "gemini", "key": "scene0653_00|desc|backpack#2", "answer": "Grey"}
+{"system": "gemini", "key": "scene0653_00|desc|board#1", "answer": "Brown"}
+{"system": "gemini", "key": "scene0653_00|desc|board#2", "answer": "Brown"}
+{"system": "gemini", "key": "scene0653_00|desc|box#1", "answer": "Black"}
+{"system": "gemini", "key": "scene0653_00|desc|box#2", "answer": "Black"}
+{"system": "gemini", "key": "scene0653_00|desc|box#3", "answer": "Black"}
+{"system": "gemini", "key": "scene0653_00|desc|box#4", "answer": "Black"}
+{"system": "gemini", "key": "scene0653_00|desc|chair", "answer": "Black, gray"}
+{"system": "gemini", "key": "scene0653_00|desc|clock", "answer": "There is no clock visible in these images."}
+{"system": "gemini", "key": "scene0653_00|desc|computer_tower", "answer": "Black"}
+{"system": "gemini", "key": "scene0653_00|desc|cup", "answer": "White"}
+{"system": "gemini", "key": "scene0653_00|desc|desk#1", "answer": "Brown"}
+{"system": "gemini", "key": "scene0653_00|desc|desk#2", "answer": "Brown"}
+{"system": "gemini", "key": "scene0653_00|desc|desk#4", "answer": "Brown"}
+{"system": "gemini", "key": "scene0697_01|desc|blinds", "answer": "White, Beige"}
+{"system": "gemini", "key": "scene0697_01|desc|book", "answer": "Green, brown"}
+{"system": "gemini", "key": "scene0697_01|desc|closet", "answer": "White"}
+{"system": "gemini", "key": "scene0697_01|desc|dollhouse", "answer": "Pink, brown"}
+{"system": "gemini", "key": "scene0697_01|desc|books", "answer": "Green, Pink"}
+{"system": "gemini", "key": "scene0697_01|desc|dresser#1", "answer": "Brown, wood"}
+{"system": "gemini", "key": "scene0697_01|desc|lamp", "answer": "Brown, Gold"}
+{"system": "gemini", "key": "scene0697_01|desc|dresser#2", "answer": "Brown, wood"}
+{"system": "gemini", "key": "scene0697_01|desc|mirror", "answer": "Brown"}
+{"system": "gemini", "key": "scene0697_01|desc|mattress", "answer": "White"}
+{"system": "gemini", "key": "scene0697_01|desc|nightstand#1", "answer": "Brown, wood"}
+{"system": "gemini", "key": "scene0697_01|desc|nightstand#2", "answer": "Brown, wood"}
+{"system": "gemini", "key": "scene0697_01|desc|picture", "answer": "Beige, Brown"}
+{"system": "gemini", "key": "scene0697_01|desc|pillow#1", "answer": "White, pink"}
+{"system": "qwen", "key": "scene0207_02|desc|blanket", "answer": "\nGreen white"}
+{"system": "qwen", "key": "scene0207_02|desc|backpack#1", "answer": "Black blue"}
+{"system": "qwen", "key": "scene0207_02|desc|bathtub", "answer": "\nWhite cream"}
+{"system": "qwen", "key": "scene0207_02|desc|bed", "answer": "White green"}
+{"system": "qwen", "key": "scene0207_02|desc|book", "answer": "Blue"}
+{"system": "qwen", "key": "scene0207_02|desc|bathroom_vanity", "answer": "White cream"}
+{"system": "qwen", "key": "scene0207_02|desc|bottle#1", "answer": "\nblack yellow"}
+{"system": "qwen", "key": "scene0207_02|desc|bowl", "answer": "Brown wooden"}
+{"system": "qwen", "key": "scene0207_02|desc|breakfast_bar", "answer": "White"}
+{"system": "qwen", "key": "scene0207_02|desc|ceiling_light", "answer": "White yellow"}
+{"system": "qwen", "key": "scene0207_02|desc|chair", "answer": "black"}
+{"system": "qwen", "key": "scene0207_02|desc|couch", "answer": "Green"}
+{"system": "qwen", "key": "scene0207_02|desc|cabinet#2", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0207_02|desc|clothing", "answer": "Red black"}
+{"system": "qwen", "key": "scene0207_02|desc|dresser", "answer": "Brown"}
+{"system": "qwen", "key": "scene0231_00|desc|backpack", "answer": "Blue black"}
+{"system": "qwen", "key": "scene0231_00|desc|armchair#2", "answer": "Green brown"}
+{"system": "qwen", "key": "scene0231_00|desc|book#1", "answer": "Red"}
+{"system": "qwen", "key": "scene0231_00|desc|bag", "answer": "White blue"}
+{"system": "qwen", "key": "scene0231_00|desc|banana_holder", "answer": "Yellow green"}
+{"system": "qwen", "key": "scene0231_00|desc|box", "answer": "White grey"}
+{"system": "qwen", "key": "scene0231_00|desc|breakfast_bar", "answer": "\nBrown beige"}
+{"system": "qwen", "key": "scene0231_00|desc|chair#3", "answer": "Red Brown"}
+{"system": "qwen", "key": "scene0231_00|desc|closet_door", "answer": "White"}
+{"system": "qwen", "key": "scene0231_00|desc|clock", "answer": "White black"}
+{"system": "qwen", "key": "scene0231_00|desc|couch", "answer": "Brown green"}
+{"system": "qwen", "key": "scene0231_00|desc|desk", "answer": "Brown marble"}
+{"system": "qwen", "key": "scene0231_00|desc|doorframe", "answer": "\nWhite"}
+{"system": "qwen", "key": "scene0231_00|desc|dishwasher", "answer": "Silver stainless"}
+{"system": "qwen", "key": "scene0353_00|desc|backpack#1", "answer": "\nblack blue"}
+{"system": "qwen", "key": "scene0353_00|desc|backpack#2", "answer": "black blue"}
+{"system": "qwen", "key": "scene0353_00|desc|bed", "answer": "Blue white"}
+{"system": "qwen", "key": "scene0231_00|desc|fireplace", "answer": "Brown black"}
+{"system": "qwen", "key": "scene0353_00|desc|blanket", "answer": "Blue white"}
+{"system": "qwen", "key": "scene0353_00|desc|book#2", "answer": "orange white"}
+{"system": "qwen", "key": "scene0353_00|desc|book#3", "answer": "orange white"}
+{"system": "qwen", "key": "scene0353_00|desc|bookshelf", "answer": "brown"}
+{"system": "qwen", "key": "scene0353_00|desc|bottle", "answer": "\nOrange green"}
+{"system": "qwen", "key": "scene0353_00|desc|box", "answer": "\nBrown white"}
+{"system": "qwen", "key": "scene0353_00|desc|chair#1", "answer": "Blue black"}
+{"system": "qwen", "key": "scene0353_00|desc|calendar", "answer": "White blue"}
+{"system": "qwen", "key": "scene0353_00|desc|chair#3", "answer": "Blue black"}
+{"system": "qwen", "key": "scene0353_00|desc|chair#2", "answer": "Blue black"}
+{"system": "qwen", "key": "scene0353_00|desc|closet", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0426_00|desc|backpack", "answer": "\nGreen black"}
+{"system": "qwen", "key": "scene0353_00|desc|bowl", "answer": "Green white"}
+{"system": "qwen", "key": "scene0426_00|desc|box#1", "answer": "\nBlue"}
+{"system": "qwen", "key": "scene0426_00|desc|box#2", "answer": "\nBlue"}
+{"system": "qwen", "key": "scene0426_00|desc|box#3", "answer": "\nBlue"}
+{"system": "qwen", "key": "scene0426_00|desc|box#4", "answer": "\nBlue"}
+{"system": "qwen", "key": "scene0426_00|desc|case_of_water_bottles", "answer": "Blue white"}
+{"system": "qwen", "key": "scene0426_00|desc|bed", "answer": "red white"}
+{"system": "qwen", "key": "scene0426_00|desc|chair#2", "answer": "black grey"}
+{"system": "qwen", "key": "scene0426_00|desc|chair#1", "answer": "black purple"}
+{"system": "qwen", "key": "scene0426_00|desc|chair#3", "answer": "\nblack grey"}
+{"system": "qwen", "key": "scene0426_00|desc|closet_doors", "answer": "White"}
+{"system": "qwen", "key": "scene0426_00|desc|coatrack", "answer": "White black"}
+{"system": "qwen", "key": "scene0580_01|desc|backpack#1", "answer": "\nBlack red"}
+{"system": "qwen", "key": "scene0580_01|desc|backpack#2", "answer": "\nBlack red"}
+{"system": "qwen", "key": "scene0426_00|desc|desk", "answer": "Dark brown"}
+{"system": "qwen", "key": "scene0580_01|desc|bookshelf", "answer": "brown wooden"}
+{"system": "qwen", "key": "scene0426_00|desc|folded_ladder", "answer": "Gray white"}
+{"system": "qwen", "key": "scene0426_00|desc|dresser", "answer": "beige white"}
+{"system": "qwen", "key": "scene0580_01|desc|chair", "answer": "\nBrown white"}
+{"system": "qwen", "key": "scene0580_01|desc|cabinet", "answer": "Brown wood"}
+{"system": "qwen", "key": "scene0580_01|desc|curtain", "answer": "\nblack white"}
+{"system": "qwen", "key": "scene0580_01|desc|hat", "answer": "\nPurple"}
+{"system": "qwen", "key": "scene0580_01|desc|jar", "answer": "\nYellow Brown"}
+{"system": "qwen", "key": "scene0580_01|desc|nightstand", "answer": "Brown wood"}
+{"system": "qwen", "key": "scene0580_01|desc|ceiling_fan", "answer": "no fan"}
+{"system": "qwen", "key": "scene0591_01|desc|backpack", "answer": "\nBrown black"}
+{"system": "qwen", "key": "scene0591_01|desc|cabinet#1", "answer": "White brown"}
+{"system": "qwen", "key": "scene0580_01|desc|lamp", "answer": "White yellow"}
+{"system": "qwen", "key": "scene0580_01|desc|mirror", "answer": "Brown black"}
+{"system": "qwen", "key": "scene0591_01|desc|cabinet#2", "answer": "White brown"}
+{"system": "qwen", "key": "scene0580_01|desc|paper_bag", "answer": "white"}
+{"system": "qwen", "key": "scene0591_01|desc|cabinet#3", "answer": "White brown"}
+{"system": "qwen", "key": "scene0580_01|desc|pillow#1", "answer": "Blue white"}
+{"system": "qwen", "key": "scene0591_01|desc|chair#2", "answer": "black"}
+{"system": "qwen", "key": "scene0591_01|desc|couch", "answer": "black orange"}
+{"system": "qwen", "key": "scene0591_01|desc|desk#2", "answer": "light brown"}
+{"system": "qwen", "key": "scene0591_01|desc|chair#1", "answer": "black"}
+{"system": "qwen", "key": "scene0591_01|desc|desk#1", "answer": "light brown"}
+{"system": "qwen", "key": "scene0591_01|desc|file_cabinet#1", "answer": "White brown"}
+{"system": "qwen", "key": "scene0591_01|desc|file_cabinet#2", "answer": "White brown"}
+{"system": "qwen", "key": "scene0591_01|desc|keyboard#1", "answer": "black"}
+{"system": "qwen", "key": "scene0591_01|desc|legs", "answer": "Silver black"}
+{"system": "qwen", "key": "scene0591_01|desc|monitor#1", "answer": "\nBlack white"}
+{"system": "qwen", "key": "scene0593_00|desc|backpack", "answer": "\nRed black"}
+{"system": "qwen", "key": "scene0593_00|desc|box", "answer": "Green white"}
+{"system": "qwen", "key": "scene0593_00|desc|bulletin_board", "answer": "Blue green"}
+{"system": "qwen", "key": "scene0591_01|desc|keyboard#2", "answer": "black"}
+{"system": "qwen", "key": "scene0593_00|desc|cabinet#3", "answer": "Green white"}
+{"system": "qwen", "key": "scene0593_00|desc|cabinet#2", "answer": "Green white"}
+{"system": "qwen", "key": "scene0593_00|desc|doorframe", "answer": "\nBrown wood"}
+{"system": "qwen", "key": "scene0593_00|desc|cabinet#1", "answer": "Green white"}
+{"system": "qwen", "key": "scene0593_00|desc|cabinet#4", "answer": "Green white"}
+{"system": "qwen", "key": "scene0593_00|desc|copier", "answer": "Blue white"}
+{"system": "qwen", "key": "scene0593_00|desc|fan", "answer": "White"}
+{"system": "qwen", "key": "scene0593_00|desc|mailbox", "answer": "White black"}
+{"system": "qwen", "key": "scene0593_00|desc|mailboxes", "answer": "White green"}
+{"system": "qwen", "key": "scene0593_00|desc|printer", "answer": "Blue white"}
+{"system": "qwen", "key": "scene0593_00|desc|paper_cutter", "answer": "Black white"}
+{"system": "qwen", "key": "scene0608_00|desc|banner", "answer": "Green blue"}
+{"system": "qwen", "key": "scene0608_00|desc|beanbag_chair", "answer": "Brown beige"}
+{"system": "qwen", "key": "scene0608_00|desc|coffee_table", "answer": "\nBrown glass"}
+{"system": "qwen", "key": "scene0608_00|desc|clock", "answer": "\nWhite black"}
+{"system": "qwen", "key": "scene0608_00|desc|bike_lock", "answer": "Pink black"}
+{"system": "qwen", "key": "scene0608_00|desc|curtain", "answer": "Beige cream"}
+{"system": "qwen", "key": "scene0608_00|desc|couch", "answer": "Green Brown"}
+{"system": "qwen", "key": "scene0608_00|desc|end_table", "answer": "Brown wood"}
+{"system": "qwen", "key": "scene0608_00|desc|guitar", "answer": "Brown black"}
+{"system": "qwen", "key": "scene0608_00|desc|ottoman#1", "answer": "Brown beige"}
+{"system": "qwen", "key": "scene0608_00|desc|lamp", "answer": "White cream"}
+{"system": "qwen", "key": "scene0608_00|desc|picture#1", "answer": "Brown green"}
+{"system": "qwen", "key": "scene0643_00|desc|bag", "answer": "Black red"}
+{"system": "qwen", "key": "scene0643_00|desc|book#1", "answer": "Black red"}
+{"system": "qwen", "key": "scene0643_00|desc|book#2", "answer": "Black red"}
+{"system": "qwen", "key": "scene0608_00|desc|ottoman#2", "answer": "Brown beige"}
+{"system": "qwen", "key": "scene0643_00|desc|book#3", "answer": "\nBlack red"}
+{"system": "qwen", "key": "scene0643_00|desc|box", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0643_00|desc|chair#2", "answer": "Brown blue black"}
+{"system": "qwen", "key": "scene0608_00|desc|keyboard_piano", "answer": "Black white"}
+{"system": "qwen", "key": "scene0643_00|desc|chair#4", "answer": "Blue black"}
+{"system": "qwen", "key": "scene0643_00|desc|chair#5", "answer": "Blue black"}
+{"system": "qwen", "key": "scene0643_00|desc|desk#1", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0643_00|desc|desk#2", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0643_00|desc|desk#3", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0643_00|desc|bookshelf", "answer": "White"}
+{"system": "qwen", "key": "scene0643_00|desc|chair#1", "answer": "Blue black"}
+{"system": "qwen", "key": "scene0643_00|desc|chair#3", "answer": "Blue black"}
+{"system": "qwen", "key": "scene0645_00|desc|backpack#2", "answer": "\nBlack red"}
+{"system": "qwen", "key": "scene0645_00|desc|armchair#2", "answer": "Beige brown"}
+{"system": "qwen", "key": "scene0645_00|desc|bag", "answer": "Black red"}
+{"system": "qwen", "key": "scene0645_00|desc|bathtub", "answer": "\nwhite cream"}
+{"system": "qwen", "key": "scene0645_00|desc|cabinet", "answer": "\nDark brown"}
+{"system": "qwen", "key": "scene0643_00|desc|desk#4", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0645_00|desc|chair", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0645_00|desc|coffee_table", "answer": "Black brown"}
+{"system": "qwen", "key": "scene0645_00|desc|couch", "answer": "Brown grey"}
+{"system": "qwen", "key": "scene0645_00|desc|curtain#3", "answer": "\nWhite cream"}
+{"system": "qwen", "key": "scene0645_00|desc|doorframe", "answer": "\nWhite cream"}
+{"system": "qwen", "key": "scene0645_00|desc|desk", "answer": "Dark brown"}
+{"system": "qwen", "key": "scene0645_00|desc|bed#1", "answer": "white brown"}
+{"system": "qwen", "key": "scene0645_00|desc|grab_bar", "answer": "Silver chrome"}
+{"system": "qwen", "key": "scene0653_00|desc|backpack#1", "answer": "Black white"}
+{"system": "qwen", "key": "scene0653_00|desc|backpack#2", "answer": "Black white"}
+{"system": "qwen", "key": "scene0645_00|desc|end_table", "answer": "Dark brown"}
+{"system": "qwen", "key": "scene0653_00|desc|board#2", "answer": "White black"}
+{"system": "qwen", "key": "scene0653_00|desc|box#1", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0653_00|desc|board#1", "answer": "White black"}
+{"system": "qwen", "key": "scene0653_00|desc|box#2", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0653_00|desc|box#3", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0653_00|desc|box#4", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0653_00|desc|clock", "answer": "\nBlack white"}
+{"system": "qwen", "key": "scene0653_00|desc|chair", "answer": "Black grey"}
+{"system": "qwen", "key": "scene0653_00|desc|computer_tower", "answer": "Black"}
+{"system": "qwen", "key": "scene0653_00|desc|cup", "answer": "Brown white"}
+{"system": "qwen", "key": "scene0653_00|desc|desk#2", "answer": "Brown wooden"}
+{"system": "qwen", "key": "scene0653_00|desc|desk#1", "answer": "Brown wooden"}
+{"system": "qwen", "key": "scene0653_00|desc|desk#4", "answer": "Brown wooden"}
+{"system": "qwen", "key": "scene0697_01|desc|blinds", "answer": "\nWhite beige"}
+{"system": "qwen", "key": "scene0697_01|desc|book", "answer": "\nGreen white"}
+{"system": "qwen", "key": "scene0697_01|desc|closet", "answer": "White"}
+{"system": "qwen", "key": "scene0697_01|desc|books", "answer": "Green white"}
+{"system": "qwen", "key": "scene0697_01|desc|dollhouse", "answer": "Pink white"}
+{"system": "qwen", "key": "scene0697_01|desc|dresser#1", "answer": "Brown wood"}
+{"system": "qwen", "key": "scene0697_01|desc|dresser#2", "answer": "Brown wood"}
+{"system": "qwen", "key": "scene0697_01|desc|mirror", "answer": "\nSilver white"}
+{"system": "qwen", "key": "scene0697_01|desc|lamp", "answer": "Gold white"}
+{"system": "qwen", "key": "scene0697_01|desc|mattress", "answer": "White green"}
+{"system": "qwen", "key": "scene0697_01|desc|nightstand#1", "answer": "Brown wood"}
+{"system": "qwen", "key": "scene0697_01|desc|nightstand#2", "answer": "Brown wood"}
+{"system": "qwen", "key": "scene0697_01|desc|pillow#1", "answer": "White pink"}
+{"system": "qwen", "key": "scene0697_01|desc|picture", "answer": "Brown white"}
+{"system": "gpt4omini", "key": "scene0207_02|desc|backpack#1", "answer": "I don't see a backpack in the images."}
+{"system": "gpt4omini", "key": "scene0207_02|desc|bathtub", "answer": "White"}
+{"system": "gpt4omini", "key": "scene0207_02|desc|bed", "answer": "White, green."}
+{"system": "gpt4omini", "key": "scene0207_02|desc|bathroom_vanity", "answer": "White."}
+{"system": "gpt4omini", "key": "scene0207_02|desc|blanket", "answer": "Teal, white."}
+{"system": "gpt4omini", "key": "scene0207_02|desc|book", "answer": "Blue"}
+{"system": "gpt4omini", "key": "scene0207_02|desc|bowl", "answer": "Brown, tan."}
+{"system": "gpt4omini", "key": "scene0207_02|desc|chair", "answer": "Black."}
+{"system": "gpt4omini", "key": "scene0207_02|desc|breakfast_bar", "answer": "White, beige."}
+{"system": "gpt4omini", "key": "scene0207_02|desc|bottle#1", "answer": "Red, brown."}
+{"system": "gpt4omini", "key": "scene0207_02|desc|ceiling_light", "answer": "White"}
+{"system": "gpt4omini", "key": "scene0207_02|desc|couch", "answer": "Green, gray."}
+{"system": "gpt4omini", "key": "scene0207_02|desc|cabinet#2", "answer": "Brown, beige."}
+{"system": "gpt4omini", "key": "scene0207_02|desc|clothing", "answer": "Green, red."}
+{"system": "gpt4omini", "key": "scene0207_02|desc|dresser", "answer": "Light brown."}
+{"system": "gpt4omini", "key": "scene0231_00|desc|armchair#2", "answer": "Beige, patterned."}
+{"system": "gpt4omini", "key": "scene0231_00|desc|backpack", "answer": "I don't see a backpack in the images provided."}
+{"system": "gpt4omini", "key": "scene0231_00|desc|bag", "answer": "Pink"}
+{"system": "gpt4omini", "key": "scene0231_00|desc|book#1", "answer": "Red, pink."}
+{"system": "gpt4omini", "key": "scene0231_00|desc|banana_holder", "answer": "Yellow, brown."}
+{"system": "gpt4omini", "key": "scene0231_00|desc|box", "answer": "Gray, white."}
+{"system": "gpt4omini", "key": "scene0231_00|desc|breakfast_bar", "answer": "Beige, brown."}
+{"system": "gpt4omini", "key": "scene0231_00|desc|clock", "answer": "Black, white."}
+{"system": "gpt4omini", "key": "scene0231_00|desc|closet_door", "answer": "White, beige."}
+{"system": "gpt4omini", "key": "scene0231_00|desc|couch", "answer": "Multicolored"}
+{"system": "gpt4omini", "key": "scene0231_00|desc|chair#3", "answer": "Brown, red."}
+{"system": "gpt4omini", "key": "scene0231_00|desc|desk", "answer": "Brown, beige."}
+{"system": "gpt4omini", "key": "scene0231_00|desc|dishwasher", "answer": "Silver, gray."}
+{"system": "gpt4omini", "key": "scene0231_00|desc|fireplace", "answer": "Red, brown."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|backpack#1", "answer": "Red, black."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|backpack#2", "answer": "Red, black."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|blanket", "answer": "Blue, gray."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|bed", "answer": "Gray, blue."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|book#3", "answer": "Orange, yellow."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|book#2", "answer": "Orange, yellow."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|bottle", "answer": "White, orange."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|bookshelf", "answer": "Brown, black."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|bowl", "answer": "Green, white."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|calendar", "answer": "Blue, white."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|box", "answer": "Brown, beige."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|chair#2", "answer": "Gray, black."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|closet", "answer": "Brown"}
+{"system": "gpt4omini", "key": "scene0231_00|desc|doorframe", "answer": "White, beige."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|bed", "answer": "White, pink."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|backpack", "answer": "Black."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|box#1", "answer": "Brown."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|box#2", "answer": "Brown, beige."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|box#3", "answer": "Brown, beige."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|case_of_water_bottles", "answer": "Clear, blue."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|chair#2", "answer": "Black, patterned."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|box#4", "answer": "Brown, beige."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|chair#1", "answer": "Gray, black."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|chair#1", "answer": "Black, patterned."}
+{"system": "gpt4omini", "key": "scene0353_00|desc|chair#3", "answer": "Gray, black."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|coatrack", "answer": "Black."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|chair#3", "answer": "Black, patterned."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|closet_doors", "answer": "White, beige."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|desk", "answer": "Brown, black."}
+{"system": "gpt4omini", "key": "scene0426_00|desc|folded_ladder", "answer": "I don't see a folded ladder in the images provided."}
+{"system": "gpt4omini", "key": "scene0580_01|desc|backpack#2", "answer": "Black"}
+{"system": "gpt4omini", "key": "scene0580_01|desc|bookshelf", "answer": "Brown"}
+{"system": "gpt4omini", "key": "scene0426_00|desc|dresser", "answer": "White, brown."}
+{"system": "gpt4omini", "key": "scene0580_01|desc|backpack#1", "answer": "Black"}
+{"system": "gpt4omini", "key": "scene0580_01|desc|ceiling_fan", "answer": "I can't determine the color of the ceiling fan from the images provided."}
+{"system": "gpt4omini", "key": "scene0580_01|desc|chair", "answer": "Beige, brown."}
+{"system": "gpt4omini", "key": "scene0580_01|desc|curtain", "answer": "Black and white."}
+{"system": "gpt4omini", "key": "scene0580_01|desc|hat", "answer": "Purple"}
+{"system": "gpt4omini", "key": "scene0580_01|desc|cabinet", "answer": "Brown"}
+{"system": "gpt4omini", "key": "scene0580_01|desc|jar", "answer": "I don't see a jar in the images."}
+{"system": "gpt4omini", "key": "scene0580_01|desc|paper_bag", "answer": "White, green."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|backpack", "answer": "I don't see a backpack in the images provided."}
+{"system": "gpt4omini", "key": "scene0580_01|desc|nightstand", "answer": "Brown, tan."}
+{"system": "gpt4omini", "key": "scene0580_01|desc|lamp", "answer": "I don't see a lamp in the images provided."}
+{"system": "gpt4omini", "key": "scene0580_01|desc|mirror", "answer": "Silver, reflective."}
+{"system": "gpt4omini", "key": "scene0580_01|desc|pillow#1", "answer": "White, blue."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|cabinet#1", "answer": "White, beige."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|cabinet#2", "answer": "White, beige."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|cabinet#3", "answer": "White, beige."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|chair#1", "answer": "Black."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|chair#2", "answer": "Black."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|desk#2", "answer": "Light wood"}
+{"system": "gpt4omini", "key": "scene0591_01|desc|file_cabinet#1", "answer": "White, beige."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|file_cabinet#2", "answer": "White, gray."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|couch", "answer": "Dark blue."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|desk#1", "answer": "Light wood."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|keyboard#2", "answer": "Black"}
+{"system": "gpt4omini", "key": "scene0593_00|desc|bulletin_board", "answer": "Green, white."}
+{"system": "gpt4omini", "key": "scene0593_00|desc|backpack", "answer": "Red and black."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|monitor#1", "answer": "Black"}
+{"system": "gpt4omini", "key": "scene0593_00|desc|box", "answer": "Green, white."}
+{"system": "gpt4omini", "key": "scene0593_00|desc|cabinet#1", "answer": "Green, brown."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|legs", "answer": "Silver, white."}
+{"system": "gpt4omini", "key": "scene0593_00|desc|cabinet#3", "answer": "Green, brown."}
+{"system": "gpt4omini", "key": "scene0593_00|desc|cabinet#2", "answer": "Green, brown."}
+{"system": "gpt4omini", "key": "scene0593_00|desc|cabinet#4", "answer": "Green, brown."}
+{"system": "gpt4omini", "key": "scene0593_00|desc|copier", "answer": "Blue, gray."}
+{"system": "gpt4omini", "key": "scene0591_01|desc|keyboard#1", "answer": "Black"}
+{"system": "gpt4omini", "key": "scene0593_00|desc|doorframe", "answer": "Brown."}
+{"system": "gpt4omini", "key": "scene0593_00|desc|fan", "answer": "White"}
+{"system": "gpt4omini", "key": "scene0593_00|desc|mailboxes", "answer": "White and green."}
+{"system": "gpt4omini", "key": "scene0593_00|desc|printer", "answer": "Blue, gray."}
+{"system": "gpt4omini", "key": "scene0593_00|desc|mailbox", "answer": "Gray."}
+{"system": "gpt4omini", "key": "scene0593_00|desc|paper_cutter", "answer": "Black."}
+{"system": "gpt4omini", "key": "scene0608_00|desc|beanbag_chair", "answer": "Brown"}
+{"system": "gpt4omini", "key": "scene0608_00|desc|bike_lock", "answer": "Pink and black."}
+{"system": "gpt4omini", "key": "scene0608_00|desc|clock", "answer": "I don't see a clock in the images provided."}
+{"system": "gpt4omini", "key": "scene0608_00|desc|banner", "answer": "Green, blue."}
+{"system": "gpt4omini", "key": "scene0608_00|desc|coffee_table", "answer": "Brown, black."}
+{"system": "gpt4omini", "key": "scene0608_00|desc|couch", "answer": "Dark green."}
+{"system": "gpt4omini", "key": "scene0608_00|desc|guitar", "answer": "Brown, tan."}
+{"system": "gpt4omini", "key": "scene0608_00|desc|keyboard_piano", "answer": "Black"}
+{"system": "gpt4omini", "key": "scene0608_00|desc|curtain", "answer": "Beige."}
+{"system": "gpt4omini", "key": "scene0608_00|desc|end_table", "answer": "Brown, black."}
+{"system": "gpt4omini", "key": "scene0608_00|desc|lamp", "answer": "White."}
+{"system": "gpt4omini", "key": "scene0608_00|desc|ottoman#1", "answer": "Brown."}
+{"system": "gpt4omini", "key": "scene0608_00|desc|picture#1", "answer": "Brown, green."}
+{"system": "gpt4omini", "key": "scene0608_00|desc|ottoman#2", "answer": "Brown."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|bag", "answer": "Blue."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|book#2", "answer": "Red."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|book#1", "answer": "Red, white."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|book#3", "answer": "Red, white."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|chair#1", "answer": "Blue, black."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|chair#2", "answer": "Blue, black."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|bookshelf", "answer": "White"}
+{"system": "gpt4omini", "key": "scene0643_00|desc|chair#3", "answer": "Blue, black."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|box", "answer": "Black."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|chair#4", "answer": "Blue, black."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|chair#5", "answer": "Blue, black."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|desk#1", "answer": "Brown."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|desk#2", "answer": "Brown."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|desk#3", "answer": "Brown."}
+{"system": "gpt4omini", "key": "scene0643_00|desc|desk#4", "answer": "Brown."}
+{"system": "gpt4omini", "key": "scene0645_00|desc|armchair#2", "answer": "Beige, cream."}
+{"system": "gpt4omini", "key": "scene0645_00|desc|backpack#2", "answer": "I don't see a backpack in the images provided."}
+{"system": "gpt4omini", "key": "scene0645_00|desc|bag", "answer": "White."}
+{"system": "gpt4omini", "key": "scene0645_00|desc|bed#1", "answer": "White, purple."}
+{"system": "gpt4omini", "key": "scene0645_00|desc|cabinet", "answer": "Brown."}
+{"system": "gpt4omini", "key": "scene0645_00|desc|chair", "answer": "Beige, brown."}
+{"system": "gpt4omini", "key": "scene0645_00|desc|bathtub", "answer": "White, cream"}
+{"system": "gpt4omini", "key": "scene0645_00|desc|coffee_table", "answer": "Brown, beige."}
+{"system": "gpt4omini", "key": "scene0645_00|desc|couch", "answer": "Beige, brown."}
+{"system": "gpt4omini", "key": "scene0645_00|desc|curtain#3", "answer": "Dark blue"}
+{"system": "gpt4omini", "key": "scene0645_00|desc|desk", "answer": "Brown, dark."}
+{"system": "gpt4omini", "key": "scene0645_00|desc|doorframe", "answer": "White, gold."}
+{"system": "gpt4omini", "key": "scene0645_00|desc|grab_bar", "answer": "I don't see a grab bar in the images provided."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|backpack#1", "answer": "Gray, black."}
+{"system": "gpt4omini", "key": "scene0645_00|desc|end_table", "answer": "Brown, black."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|backpack#2", "answer": "Gray, black."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|board#1", "answer": "Brown, black."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|box#2", "answer": "White, black."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|board#2", "answer": "Brown, black."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|box#1", "answer": "White, brown."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|box#3", "answer": "White, black."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|box#4", "answer": "White, brown."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|chair", "answer": "Black and gray."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|desk#1", "answer": "Brown, black."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|desk#2", "answer": "Brown, black."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|clock", "answer": "There is no visible clock in the images provided."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|desk#4", "answer": "Brown, black."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|cup", "answer": "White."}
+{"system": "gpt4omini", "key": "scene0653_00|desc|computer_tower", "answer": "Black."}
+{"system": "gpt4omini", "key": "scene0697_01|desc|book", "answer": "Green, blue."}
+{"system": "gpt4omini", "key": "scene0697_01|desc|blinds", "answer": "Beige, cream."}
+{"system": "gpt4omini", "key": "scene0697_01|desc|closet", "answer": "White"}
+{"system": "gpt4omini", "key": "scene0697_01|desc|books", "answer": "Green, pink."}
+{"system": "gpt4omini", "key": "scene0697_01|desc|dollhouse", "answer": "Pink, white."}
+{"system": "gpt4omini", "key": "scene0697_01|desc|dresser#1", "answer": "Light brown."}
+{"system": "gpt4omini", "key": "scene0697_01|desc|lamp", "answer": "Yellow."}
+{"system": "gpt4omini", "key": "scene0697_01|desc|dresser#2", "answer": "Light brown."}
+{"system": "gpt4omini", "key": "scene0697_01|desc|mirror", "answer": "Silver"}
+{"system": "gpt4omini", "key": "scene0697_01|desc|nightstand#2", "answer": "Brown."}
+{"system": "gpt4omini", "key": "scene0697_01|desc|pillow#1", "answer": "Pink, white."}
+{"system": "gpt4omini", "key": "scene0697_01|desc|mattress", "answer": "White, floral."}
+{"system": "gpt4omini", "key": "scene0697_01|desc|nightstand#1", "answer": "Brown."}
+{"system": "gpt4omini", "key": "scene0697_01|desc|picture", "answer": "Beige, brown"}
